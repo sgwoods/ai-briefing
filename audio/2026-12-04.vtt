@@ -1,0 +1,733 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.200
+On today's AI briefing, we think drafts like SAFE are the rules we expected only after an incident, written early and likely parked until one arrives.
+
+00:00:14.880 --> 00:00:24.280
+This is the AI briefing for Friday, December 4. I'm Michael. Like everything here, this briefing is written and read by AI from public sources.
+
+00:00:24.280 --> 00:00:28.280
+Today, Congress has its toughest AI proposals yet.
+
+00:00:28.280 --> 00:00:36.280
+One discussion draft would embed government evaluators and let an agency called CAISI cap how fast model capability grows.
+
+00:00:36.280 --> 00:00:46.280
+OpenAI is giving California state and local agencies ChatGPT Enterprise with no per-user fee and 50% off usage.
+
+00:00:46.280 --> 00:00:51.280
+That changes the maths for anyone selling AI seats to government.
+
+00:00:51.280 --> 00:01:05.320
+Mistral has moved beyond language models with CrashTrol, a 1.5 billion model that simulates vehicle crashes in seconds, and Harvey has tuned its own legal search models to find better case citations.
+
+00:01:05.960 --> 00:01:08.860
+The main stories first, then a few quick hits.
+
+00:01:11.680 --> 00:01:14.620
+First up, a story about AI rules.
+
+00:01:15.240 --> 00:01:22.100
+Yesterday, Shaquille Hashim at Transformer reported on what the outlet calls the strongest AI bills yet introduced in Congress.
+
+00:01:22.540 --> 00:01:23.100
+There are two.
+
+00:01:23.700 --> 00:01:27.840
+The Safe AI Act is a discussion draft from Bayer, Jacobs, and Malley.
+
+00:01:28.260 --> 00:01:30.320
+The second is SCIF's Monitor Act.
+
+00:01:30.800 --> 00:01:32.800
+What is new is how far safe goes.
+
+00:01:32.800 --> 00:01:38.500
+It would embed government evaluators, and it would let CAISI cap capability growth.
+
+00:01:39.080 --> 00:01:40.540
+The case for that is simple.
+
+00:01:40.540 --> 00:01:48.040
+Regulators would get direct visibility and a break, instead of relying on labs on safety claims.
+
+00:01:48.860 --> 00:01:50.520
+How well does it hold up?
+
+00:01:50.880 --> 00:01:59.660
+The comparison of the bill provisions looks accurate, but calling them the strongest is a safety-leaning editorial call, and it comes from one outlet.
+
+00:02:00.400 --> 00:02:04.900
+SAFE is also only a discussion draft, not a bill moving through committee.
+
+00:02:05.620 --> 00:02:08.980
+No cost sponsor count or path to passage is stated.
+
+00:02:08.980 --> 00:02:16.820
+Our read is that drafts like SAFE are the rules we expected only after an incident, just written early.
+
+00:02:17.360 --> 00:02:20.420
+We think they are likely parked until an incident arrives.
+
+00:02:20.920 --> 00:02:28.280
+So the question worth watching is whether SAFE gains cost sponsors and a committee markup or stays a discussion draft.
+
+00:02:28.280 --> 00:02:30.600
+A markup would weaken our view.
+
+00:02:31.900 --> 00:02:34.940
+For early-stage companies, the exposure is uneven.
+
+00:02:34.940 --> 00:02:41.640
+A CAISI capability cap would bind model trainers first, not application layer companies.
+
+00:02:42.280 --> 00:02:49.720
+For seed companies training their own foundation models, an agency able to cap capability growth becomes a roadmap risk.
+
+00:02:50.400 --> 00:02:52.920
+Application layer companies look less exposed.
+
+00:02:53.700 --> 00:03:00.580
+For a team training its own models, one question worth asking is how its roadmap would hold up under that kind of cap.
+
+00:03:00.580 --> 00:03:06.460
+The second story comes from OpenAI itself.
+
+00:03:07.160 --> 00:03:10.380
+Yesterday, it announced a statewide agreement in California.
+
+00:03:11.160 --> 00:03:19.980
+Eligible state and local agencies can now use ChatGPT Enterprise with no per-user platform fee and 50% off usage.
+
+00:03:19.980 --> 00:03:23.300
+There are no minimum seats and no minimum spend.
+
+00:03:24.640 --> 00:03:29.520
+This is OpenAI describing its own deal with no independent verification.
+
+00:03:29.520 --> 00:03:33.100
+The pricing terms are credible coming from the vendor.
+
+00:03:33.620 --> 00:03:35.060
+What's left out matters, though.
+
+00:03:35.760 --> 00:03:41.540
+OpenAI doesn't disclose the usage base price, the term length, or any adoption numbers.
+
+00:03:42.160 --> 00:03:45.060
+Half off an undisclosed price is hard to judge.
+
+00:03:46.020 --> 00:03:47.520
+Here's how we read it.
+
+00:03:47.940 --> 00:03:54.240
+A lab is buying public sector distribution with price, and the general assistant becomes a loss leader.
+
+00:03:54.700 --> 00:03:57.800
+That's a threat to some startups and an opening for others.
+
+00:03:57.800 --> 00:04:03.800
+The threat is to vendors selling seat-priced AI assistants to California agencies.
+
+00:04:04.380 --> 00:04:06.140
+They now compete with a free seat.
+
+00:04:06.740 --> 00:04:11.720
+The opening is for startups selling a measured outcome inside one agency workflow.
+
+00:04:12.420 --> 00:04:18.020
+A vendor priced per resolved case or per processed form keeps a pitch the free tier lacks.
+
+00:04:18.640 --> 00:04:24.480
+A question worth asking of a company selling into this market might be which of those two it really is.
+
+00:04:25.280 --> 00:04:27.460
+There's a policy reading as well.
+
+00:04:27.800 --> 00:04:29.220
+And it isn't about startups.
+
+00:04:29.780 --> 00:04:40.280
+A statewide agreement that steers agencies to one vendor's platform at subsidized prices raises lock-in and procurement competition questions for public buyers.
+
+00:04:40.860 --> 00:04:44.040
+That holds whatever the per-seat savings turn out to be.
+
+00:04:44.820 --> 00:04:52.480
+From a lab pushing its general tool into government, we turn to a lab pushing a narrow model into heavy engineering.
+
+00:04:52.480 --> 00:05:00.800
+Our third story is from Mistral, the French lab known for open-weight language models.
+
+00:05:00.800 --> 00:05:09.240
+It has released Crashtrol, formerly Mistral Crash Dynamics, a physics foundation model for vehicle crash simulation.
+
+00:05:10.000 --> 00:05:13.420
+The neuron covered it alongside Mistral's own announcement.
+
+00:05:14.800 --> 00:05:19.800
+Crashtrol was trained on 40,000 crash simulations across eight vehicle designs.
+
+00:05:19.800 --> 00:05:26.120
+designs. Mistral says it predicts vehicle deformation in seconds. The company also
+
+00:05:26.120 --> 00:05:32.800
+claims full vehicle crash trajectories at millimeter-scale accuracy. The most concrete
+
+00:05:32.800 --> 00:05:39.340
+result is on an unseen truck. Crash-troll reached target accuracy with 44 simulations.
+
+00:05:40.120 --> 00:05:47.900
+The best model per-trained on a single vehicle needed 108. Now to the evidence. Every result
+
+00:05:47.900 --> 00:05:54.880
+here is self-reported. There's no independent validation, no cost data, and no testing beyond
+
+00:05:54.880 --> 00:06:02.680
+frontal impacts. The headline speed and accuracy claims aren't quantified. In our view, the number
+
+00:06:02.680 --> 00:06:09.880
+that matters is that comparison of 44 against 108. It's really a claim about cost per new vehicle,
+
+00:06:10.360 --> 00:06:16.740
+how many simulations it takes to model a new design. We treat it as a demo until an automaker
+
+00:06:16.740 --> 00:06:22.760
+checks it against its own crash data. For startups building simulation surrogates in
+
+00:06:22.760 --> 00:06:29.900
+automotive engineering, the picture shifts. They now face a model lab trained on 40K simulations.
+
+00:06:30.640 --> 00:06:37.440
+Their defensible edge moves to proprietary OEM test data and solver integration. Looking at one
+
+00:06:37.440 --> 00:06:44.040
+of those companies, we'd want to know how much of that data it actually holds. Proprietary data,
+
+00:06:44.040 --> 00:06:49.040
+as the real moat comes up again in the last of our main stories, this time in law.
+
+00:06:51.920 --> 00:06:55.900
+Our fourth story and the last of the main ones is about legal search.
+
+00:06:56.540 --> 00:07:00.440
+Earlier this week, Harvey published results on its own retrieval stack.
+
+00:07:00.980 --> 00:07:05.140
+Working with Trajectory and NVIDIA, Harvey fine-tuned two open models,
+
+00:07:05.620 --> 00:07:10.700
+Nemetron 3.5 Embed 8 Billion and Rerank 8 Billion, on synthetic questions.
+
+00:07:10.700 --> 00:07:21.780
+The test set was a subset of Delaware case law. According to Harvey, recall rose 12.7% in relative terms, or 6.1 percentage points.
+
+00:07:22.960 --> 00:07:32.020
+A ranking measure called NDCG at 10 rows 13.6%, from 0.317 to 0.360.
+
+00:07:33.220 --> 00:07:38.060
+How well does that hold up? These are Harvey's own numbers about its own product.
+
+00:07:38.060 --> 00:07:43.620
+They are specific and the arithmetic checks out, but the gains are relative and modest.
+
+00:07:44.320 --> 00:07:46.080
+The evaluation is also narrow.
+
+00:07:46.780 --> 00:07:51.120
+Delaware case law only, scored against labels Harvey built in-house.
+
+00:07:51.680 --> 00:07:57.920
+What we would want to know is whether the gain holds outside Delaware and against labels nobody at Harvey Road.
+
+00:07:59.180 --> 00:08:05.680
+Our read is that legal AI is moving below the frontier model, into retrieval the company owns.
+
+00:08:05.680 --> 00:08:09.820
+That shift matters more than the size of this particular gain.
+
+00:08:09.820 --> 00:08:17.640
+And because the recipe uses open models, any moat sits in the data and the labels, not in the models themselves.
+
+00:08:18.460 --> 00:08:22.220
+For early-stage companies, that has a clear consequence.
+
+00:08:22.940 --> 00:08:30.420
+Vertical AI startups can likely reproduce this with the open Nemetron embed and re-rank models plus synthetic queries.
+
+00:08:31.000 --> 00:08:34.900
+So a pitch that rests on retrieval quality alone looks thin.
+
+00:08:34.900 --> 00:08:42.200
+A question worth asking in diligence. Where do the labels come from, and how hard would they be for someone else to build?
+
+00:08:44.980 --> 00:08:49.980
+Two quick hits. First, a developing story we've followed since Monday.
+
+00:08:50.640 --> 00:08:55.880
+The rundown AI reports that Apple, Google, and OpenAI urged quantum-proof encryption.
+
+00:08:56.400 --> 00:09:04.200
+That came after U.S. agencies reported AI labs' discoveries affecting, in the report's word, some current encryption.
+
+00:09:04.880 --> 00:09:08.240
+Anthropic reports faster attacks on Lattice Crypto.
+
+00:09:08.240 --> 00:09:12.100
+It matters for any product that depends on today's encryption.
+
+00:09:13.540 --> 00:09:17.180
+And NVIDIA is likely to delay its quarterly earnings filing.
+
+00:09:17.820 --> 00:09:22.980
+After its C, FO had reassured investors it would meet yesterday's deadline.
+
+00:09:23.680 --> 00:09:25.240
+The stock fell over 7%.
+
+00:09:26.160 --> 00:09:32.000
+When the company at the center of AI Compute spending may miss a filing, the reason matters.
+
+00:09:32.000 --> 00:09:36.960
+One question worth asking in diligence this week.
+
+00:09:37.460 --> 00:09:40.720
+If a Frontier Lab gave your buyer the general tool free,
+
+00:09:41.180 --> 00:09:44.120
+which line in the buyer's books would your product still move?
+
+00:09:44.680 --> 00:09:45.220
+To watch.
+
+00:09:45.740 --> 00:09:48.000
+Does SAFE move past a discussion draft?
+
+00:09:48.400 --> 00:09:51.900
+And how would CAISI define the capability it can cap?
+
+00:09:52.340 --> 00:09:55.400
+A cost sponsor list and markup text would settle it.
+
+00:09:57.120 --> 00:09:58.260
+That's the briefing.
+
+00:09:58.920 --> 00:09:59.640
+Stay with me.
+
+00:09:59.640 --> 00:10:04.800
+Right after this, Bella takes you through today's deep dive on Anthropics S1.
+
+00:10:05.360 --> 00:10:07.420
+Does serving frontier models make money?
+
+00:10:07.860 --> 00:10:12.140
+You can also read it or listen to it on its own on the AI Briefing webpage,
+
+00:10:12.720 --> 00:10:15.740
+where you'll find the written edition in every past episode.
+
+00:10:16.280 --> 00:10:17.980
+The link is in the show notes.
+
+00:10:25.520 --> 00:10:26.560
+Thanks, Michael.
+
+00:10:26.560 --> 00:10:30.880
+This is the AI briefing deep dive for Friday, December 4
+
+00:10:30.880 --> 00:10:32.480
+Anthropics S1
+
+00:10:32.480 --> 00:10:34.900
+Does serving frontier models make money?
+
+00:10:35.400 --> 00:10:35.820
+I'm Bella
+
+00:10:35.820 --> 00:10:40.460
+Like the briefing, it is written and read by AI from public sources
+
+00:10:40.460 --> 00:10:47.420
+Anthropic has filed its S1 to list on NASDAQ under the ticker INT
+
+00:10:47.420 --> 00:10:51.220
+It is the first audited look inside the books of a frontier lab
+
+00:10:51.480 --> 00:10:54.480
+Most people saw the headline net loss for the first half
+
+00:10:54.480 --> 00:10:55.900
+Roughly $80 billion
+
+00:10:55.900 --> 00:10:59.800
+That number is mostly an accounting mark on convertible notes,
+
+00:11:00.000 --> 00:11:01.920
+and an earlier episode covered it.
+
+00:11:02.460 --> 00:11:03.980
+Today's question is a different one.
+
+00:11:04.460 --> 00:11:06.860
+Does serving frontier models actually make money?
+
+00:11:07.400 --> 00:11:11.100
+The filing shows second quarter revenue of $11.6 billion.
+
+00:11:12.620 --> 00:11:17.640
+Latent Space reports a second quarter operating profit of $974 million.
+
+00:11:18.440 --> 00:11:19.640
+The timing matters.
+
+00:11:20.260 --> 00:11:25.200
+Between June and October, OpenAI and Anthropic Cutlist prices again and again,
+
+00:11:25.200 --> 00:11:28.420
+by as much as 80% on one open AI model.
+
+00:11:29.080 --> 00:11:32.080
+The profit question and the pricing question have arrived together.
+
+00:11:32.700 --> 00:11:35.040
+If the labs make money at the operating line,
+
+00:11:35.420 --> 00:11:39.060
+the old claim that they sell intelligence below cost gets weaker.
+
+00:11:39.980 --> 00:11:43.240
+If that profit depends on prices that have since fallen,
+
+00:11:43.660 --> 00:11:44.980
+it gets weaker by less.
+
+00:11:46.720 --> 00:11:48.380
+Start with where costs sit,
+
+00:11:48.700 --> 00:11:51.360
+because that decides what each headline number can prove.
+
+00:11:51.900 --> 00:11:52.680
+Think of a restaurant.
+
+00:11:53.320 --> 00:11:56.880
+Gross margin counts the ingredients and the cooking for each plate served.
+
+00:11:57.360 --> 00:12:00.460
+It leaves out the test kitchen developing next season's menu.
+
+00:12:01.020 --> 00:12:03.120
+It leaves out the fee the delivery app takes.
+
+00:12:03.640 --> 00:12:05.960
+And it leaves out the 10-year lease on the bigger building.
+
+00:12:06.520 --> 00:12:09.160
+In Anthropik's case, the plate is a served request.
+
+00:12:09.640 --> 00:12:12.900
+That works out to a gross margin of about 85%.
+
+00:12:12.900 --> 00:12:19.380
+The filing describes cost of revenue as substantially all compute and infrastructure for customer
+
+00:12:19.380 --> 00:12:19.940
+workloads.
+
+00:12:19.940 --> 00:12:26.280
+so roughly 15 cents of each customer dollar paid for the compute that answered it the test kitchen
+
+00:12:26.280 --> 00:12:32.320
+is training fortune reports the company also spent 9.7 billion dollars on computing and
+
+00:12:32.320 --> 00:12:38.400
+infrastructure costs for research and development of future models the delivery app is the cloud
+
+00:12:38.400 --> 00:12:44.780
+marketplaces latent space reports that 48 of first half revenue came through bedrock
+
+00:12:44.780 --> 00:12:51.340
+vertex and azure marketplace those channel fees sit in sales marketing and partnerships and they
+
+00:12:51.340 --> 00:12:56.880
+never touch the headline 85 gross margin the lease is the compute commitments which mostly
+
+00:12:56.880 --> 00:13:02.760
+show up in future years the operating line is where training channel fees salaries and stock
+
+00:13:02.760 --> 00:13:09.340
+pay all land crunchbase news reports a first half operating loss of 693 million dollars
+
+00:13:09.340 --> 00:13:13.240
+Latent Space's framing of that profitable quarter
+
+00:13:13.240 --> 00:13:16.980
+refers to roughly $1 billion a quarter of stock pay.
+
+00:13:17.540 --> 00:13:21.580
+Whether $974 million is before or after that charge
+
+00:13:21.580 --> 00:13:24.160
+is the first thing we would check in the filing itself.
+
+00:13:24.860 --> 00:13:27.120
+Put plainly, the plates are very profitable.
+
+00:13:27.840 --> 00:13:30.400
+The whole restaurant became profitable for one quarter,
+
+00:13:30.840 --> 00:13:32.620
+possibly only before stock pay.
+
+00:13:33.180 --> 00:13:34.280
+The lease is enormous.
+
+00:13:36.220 --> 00:13:37.900
+Some things are now established
+
+00:13:37.900 --> 00:13:40.060
+because they come from an audited filing.
+
+00:13:40.780 --> 00:13:43.780
+Revenue grew from $41 million in 2023
+
+00:13:43.780 --> 00:13:48.060
+to $16.3 billion in the first half of 2026.
+
+00:13:48.740 --> 00:13:52.680
+Operating cash flow for the half was positive at $3.9 billion.
+
+00:13:53.360 --> 00:13:57.180
+The top five customers made up roughly 25% of revenue
+
+00:13:57.180 --> 00:13:59.020
+in the first nine months of this year.
+
+00:13:59.640 --> 00:14:02.020
+Serving cost per dollar of revenue is low.
+
+00:14:03.000 --> 00:14:05.360
+This is the strongest primary evidence,
+
+00:14:05.360 --> 00:14:09.360
+yet that inference, priced as it was in the first half, earns a real margin.
+
+00:14:10.000 --> 00:14:11.820
+Several important claims are not shown.
+
+00:14:12.420 --> 00:14:16.520
+First, the 85% margin comes from a period that ended June 30.
+
+00:14:17.080 --> 00:14:18.780
+The price cuts arrived after it.
+
+00:14:19.160 --> 00:14:22.780
+He also notes that Opus 5.5 needs less compute to serve,
+
+00:14:23.080 --> 00:14:25.380
+so cost may have fallen alongside price.
+
+00:14:25.820 --> 00:14:27.380
+We cannot yet tell by how much.
+
+00:14:28.000 --> 00:14:29.560
+Second, the retention figure.
+
+00:14:30.880 --> 00:14:34.240
+Reporting puts net revenue retention at about 900%.
+
+00:14:34.240 --> 00:14:40.100
+The filing counts any customer with at least $1 of prior year revenue and excludes consumer
+
+00:14:40.100 --> 00:14:46.820
+subscriptions. In a year of explosive growth, that mostly measures expansion. It does not show churn
+
+00:14:46.820 --> 00:14:53.600
+or how cohorts behave. Third, how durable the revenue is. The filing says customers can reduce
+
+00:14:53.600 --> 00:15:00.940
+usage or terminate with limited or no notice. Fortune reports $10.8 billion of remaining
+
+00:15:00.940 --> 00:15:05.480
+contracted obligations, 75% of it recognized within a year.
+
+00:15:06.060 --> 00:15:08.940
+It also reports a roughly 20% drop in customer,
+
+00:15:09.420 --> 00:15:12.140
+spent over two weeks in January that later recovered.
+
+00:15:13.000 --> 00:15:14.520
+Fourth, the third quarter.
+
+00:15:15.160 --> 00:15:20.380
+A $16.8 billion figure has been widely reported, but is not in the S1.
+
+00:15:21.360 --> 00:15:24.740
+Gary Marcus, a longtime skeptic of the labs,
+
+00:15:25.160 --> 00:15:29.740
+pointed to the gap and tied it to demand after what he called the decline of token maxing.
+
+00:15:29.740 --> 00:15:32.440
+His full argument is behind a paywall.
+
+00:15:33.120 --> 00:15:34.380
+Last, the commitments.
+
+00:15:35.140 --> 00:15:41.140
+Press estimates of the total run from about $475 billion to over $800 billion,
+
+00:15:41.860 --> 00:15:43.380
+depending on what gets counted.
+
+00:15:44.960 --> 00:15:47.480
+The same facts support different readings.
+
+00:15:48.160 --> 00:15:51.000
+The AGI forward reading sees operating leverage.
+
+00:15:51.680 --> 00:15:56.500
+Hacker Noon's analysis says second quarter revenue grew 1,368%,
+
+00:15:56.500 --> 00:15:58.740
+while compute costs grew 300%.
+
+00:15:59.740 --> 00:16:03.880
+On that view, price cuts pass falling serving costs onto customers,
+
+00:16:04.540 --> 00:16:06.880
+volume rises faster than price falls,
+
+00:16:07.340 --> 00:16:10.220
+and the commitments are capacity a growing business will fill.
+
+00:16:11.340 --> 00:16:13.960
+Latent space notes that measured at list prices,
+
+00:16:14.500 --> 00:16:19.700
+Anthropic's internal use of Claude grew more than 250 times between January and September.
+
+00:16:20.480 --> 00:16:23.500
+Believers take that as a sign of what customers will do next.
+
+00:16:24.080 --> 00:16:27.600
+The A. Realist reading says one strong quarter is not a business model.
+
+00:16:28.260 --> 00:16:31.960
+Training is the cost of staying at the frontier, not an optional extra,
+
+00:16:32.400 --> 00:16:34.100
+and it sits below the gross line.
+
+00:16:34.780 --> 00:16:37.860
+Revenue can walk away on short notice while the commitments cannot.
+
+00:16:39.320 --> 00:16:42.060
+Margins were measured at peak demand and pre-cut prices.
+
+00:16:42.740 --> 00:16:46.000
+The filing itself mentions a recently delayed pre-training run.
+
+00:16:46.500 --> 00:16:48.200
+The market reading falls in between.
+
+00:16:48.920 --> 00:16:51.880
+Grady Boots shared a line he called the best summary he had read.
+
+00:16:51.880 --> 00:16:55.980
+An extraordinary business wrapped in a deeply troubling investment proposition.
+
+00:16:56.880 --> 00:17:01.420
+One analyst quoted by Latent Space adds that the hyperscalers get paid twice,
+
+00:17:01.840 --> 00:17:04.020
+once for compute and again for distribution.
+
+00:17:05.480 --> 00:17:09.600
+Altimeter, an existing shareholder, says it will buy heavily in the offering,
+
+00:17:09.600 --> 00:17:12.660
+so its confidence is not independent evidence.
+
+00:17:13.340 --> 00:17:15.120
+Each reading fits the first half.
+
+00:17:15.640 --> 00:17:19.740
+They differ on what happens once prices stop being set by a supply shortage.
+
+00:17:19.740 --> 00:17:26.600
+Our read is that the filing weakens the strong claim that frontier labs lose money on every
+
+00:17:26.600 --> 00:17:32.120
+request. At first half prices, serving was clearly profitable. It does not show that
+
+00:17:32.120 --> 00:17:36.820
+staying at the frontier pays for itself. Training compute and long commitments still
+
+00:17:36.820 --> 00:17:41.940
+dominate the economics. For founders building on these models, this cuts in an interesting
+
+00:17:41.940 --> 00:17:47.820
+direction. A lab earning around 85% on serving has room to keep cutting prices.
+
+00:17:47.820 --> 00:17:55.280
+wolf counts 29 providers hosting deep seek models so open weight competition gives the labs a reason
+
+00:17:55.280 --> 00:18:01.240
+to that is good news for application companies as long as their own customers don't capture every
+
+00:18:01.240 --> 00:18:07.260
+saving there is a second effect a lab with large fixed commitments will push hard on first party
+
+00:18:07.260 --> 00:18:13.640
+products sometimes into the same accounts its developers serve for investors one question worth
+
+00:18:13.640 --> 00:18:20.580
+exploring might be this. If your model costs fell another 50%, how much would reach your gross
+
+00:18:20.580 --> 00:18:26.200
+margin, and how much would customers or a lab's own app take? We would want to see that answered
+
+00:18:26.200 --> 00:18:32.640
+with real pricing data, not a slide. Three things would settle most of this.
+
+00:18:33.100 --> 00:18:37.540
+The first is the gross margin for the third and fourth quarters, after the September cuts.
+
+00:18:38.160 --> 00:18:42.520
+Anthropics' first quarterly reports as a public company would show whether serving costs fell
+
+00:18:42.520 --> 00:18:48.180
+as fast as prices. The second is an amended S1, expected before the offering is priced.
+
+00:18:48.700 --> 00:18:53.440
+It may fill the blanks on the third quarter and total commitments. The third is any retention
+
+00:18:53.440 --> 00:18:58.620
+figure on a stricter basis, such as cohort revenue or a higher qualifying threshold.
+
+00:18:59.500 --> 00:19:03.160
+That would show whether customers who arrived in the boom are staying.
+
+00:19:03.820 --> 00:19:10.080
+If the margin holds near 85% after the cuts, our view of the lab's economics gets more positive.
+
+00:19:10.080 --> 00:19:14.160
+If it falls sharply, the realist reading gains ground.
+
+00:19:15.900 --> 00:19:19.000
+That's the deep dive and today's AI briefing.
+
+00:19:19.740 --> 00:19:21.740
+Every source is linked in the show notes,
+
+00:19:22.180 --> 00:19:24.940
+and the AI briefing webpage has the written edition,
+
+00:19:25.420 --> 00:19:27.700
+this deep dive and every past episode.
+
+00:19:28.380 --> 00:19:30.140
+The daily briefing is back tomorrow.
