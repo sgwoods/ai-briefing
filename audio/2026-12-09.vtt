@@ -1,0 +1,799 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.620
+On today's AI briefing, we think the ceiling loss matters more than the dismissal motion.
+
+00:00:09.260 --> 00:00:13.780
+Chat logs entering the public record show plaintiffs what discovery can reach.
+
+00:00:15.440 --> 00:00:22.000
+This is the AI briefing for Wednesday, December 9. I'm Michael. Like everything here, this briefing
+
+00:00:22.000 --> 00:00:28.640
+is written and read by AI from public sources. A federal judge has refused to keep ChatGPT
+
+00:00:28.640 --> 00:00:34.880
+logs sealed in the Tumblr Ridge School shooting lawsuits, even as OpenAI asks the court to throw
+
+00:00:34.880 --> 00:00:40.700
+the cases out. At stake is whether a chat provider has any duty to act on what a user tells it.
+
+00:00:41.260 --> 00:00:45.460
+Anthropic says its models now write over 80% of its merged code.
+
+00:00:46.760 --> 00:00:52.160
+An outside evaluator finds benchmark scores climbing at about double their historical pace.
+
+00:00:52.860 --> 00:00:58.620
+Cohere has released new open speech models, one small enough to run on consumer devices.
+
+00:00:59.340 --> 00:01:05.180
+And Enco.ai has raised $45 million to make AI models cheaper to run.
+
+00:01:05.680 --> 00:01:08.680
+The main stories first, then a few quick hits.
+
+00:01:11.380 --> 00:01:16.560
+The first story is a courtroom one, and its reach goes well beyond OpenAI.
+
+00:01:16.560 --> 00:01:24.260
+TechCrunch reported on Monday that OpenAI has filed motions to dismiss the lawsuits over the Tumblr Ridge School shooting.
+
+00:01:24.960 --> 00:01:31.600
+Its core argument is that it had no legal duty to alert law enforcement about the shooter's interactions with ChatGPT.
+
+00:01:32.300 --> 00:01:38.580
+In the same cases, a federal judge rejected OpenAI's request to keep the chat log sealed.
+
+00:01:39.340 --> 00:01:44.720
+The record here is solid. Both the filings and the sealing ruling are documented.
+
+00:01:44.720 --> 00:01:50.760
+One caution, the refusal counts OpenAI cites are its own litigation numbers.
+
+00:01:52.060 --> 00:01:54.600
+OpenAI's argument deserves a fair hearing.
+
+00:01:55.240 --> 00:02:01.700
+A ruling that creates a duty to act would turn chat providers into monitors of every user conversation.
+
+00:02:02.400 --> 00:02:03.540
+That is a real cost.
+
+00:02:04.260 --> 00:02:06.940
+The case against is just as concrete.
+
+00:02:07.700 --> 00:02:12.780
+Once the logs are public, those interactions and OpenAI's own refusal counts
+
+00:02:12.780 --> 00:02:19.180
+let plaintiffs argue the company knew enough to act. We think the ceiling loss matters more than
+
+00:02:19.180 --> 00:02:24.820
+the dismissal motion. Chat logs entering the public record show plaintiffs what discovery can reach.
+
+00:02:25.400 --> 00:02:29.580
+Discovery is the pretrial stage where each side can demand the other's records.
+
+00:02:30.100 --> 00:02:35.520
+We lean against a quick dismissal. The lost ceiling bid suggests the court wants the record
+
+00:02:35.520 --> 00:02:41.840
+aired, and that pushes output liability toward providers. What decides it is whether the court
+
+00:02:41.840 --> 00:02:47.540
+finds a chat provider owes a duty to act on what users disclose.
+
+00:02:47.540 --> 00:02:53.260
+For early-stage companies, consumer companion and mental health chat startups now face discovery
+
+00:02:53.260 --> 00:02:56.400
+risk on their own chat logs.
+
+00:02:56.400 --> 00:03:01.620
+Escalation policies and insurance for harm caused by model output start to look like
+
+00:03:01.620 --> 00:03:06.080
+seed stage diligence items rather than later stage ones.
+
+00:03:06.080 --> 00:03:10.780
+A useful question for those founders might be whether their insurance actually covers
+
+00:03:10.780 --> 00:03:20.480
+that harm. From who is liable for AI output to how much of the work AI is doing, the second story
+
+00:03:20.480 --> 00:03:26.300
+comes from Shaquille Hashim's newsletter Transformer, also on Monday. Anthropic says
+
+00:03:26.300 --> 00:03:33.960
+its models now write over 80% of its merged code. It also says they lead 26% of its AI R&D work.
+
+00:03:33.960 --> 00:03:43.960
+Separately, Meter, an outside evaluator, found that since October 2025 benchmark scores have grown at roughly double their historical pace
+
+00:03:43.960 --> 00:03:50.380
+Meter attributed most of that, though not all, to research done with AI assistants
+
+00:03:50.380 --> 00:03:55.020
+How well does it hold up? We'd call the framing overstated
+
+00:03:55.020 --> 00:04:01.680
+The code share and the Agent Towers figures come from Anthropic itself, and they are activity metrics
+
+00:04:01.680 --> 00:04:04.540
+They measure how much work the models touch.
+
+00:04:05.140 --> 00:04:07.940
+They don't show that a self-improvement loop is closing.
+
+00:04:08.600 --> 00:04:13.820
+It's also worth knowing that Transformer likely comes at this from a safety-focused perspective.
+
+00:04:14.740 --> 00:04:18.260
+Our read is that the plain result here belongs to Meter,
+
+00:04:18.960 --> 00:04:24.120
+benchmark scores rising about twice the historical rate since October 2025.
+
+00:04:24.120 --> 00:04:31.820
+The 80% code share in our view says little about whether research output per dollar has changed.
+
+00:04:33.120 --> 00:04:36.800
+The AGI forward reading of the same facts is a serious one.
+
+00:04:37.420 --> 00:04:41.580
+An outside evaluator, not the lab, measured the acceleration.
+
+00:04:42.380 --> 00:04:46.160
+It attributed most of it to A-assisted R and D on that reading.
+
+00:04:46.680 --> 00:04:49.020
+This is early evidence the loop is tightening.
+
+00:04:49.020 --> 00:04:57.860
+For early-stage investors, DevTool startups citing AI code share as traction may start to face harder questions.
+
+00:04:58.580 --> 00:05:04.260
+The numbers that would set them apart are cycle time, defect rates, and revenue per engineer.
+
+00:05:04.940 --> 00:05:08.480
+A question worth asking might be which of those has actually moved.
+
+00:05:11.180 --> 00:05:14.640
+For our third story, a speech release from Cohere.
+
+00:05:14.640 --> 00:05:23.220
+Recently, TechCrunch reported on it and Simon Willison tested it, two new speech recognition models called Transcribe2.
+
+00:05:24.100 --> 00:05:26.680
+Full model has 2 billion parameters.
+
+00:05:27.420 --> 00:05:37.680
+According to TechCrunch, Cohere says it has a lower word error rate than its predecessor and claims it is the highest-ranked open model on Hugging Face's OpenASR leaderboard.
+
+00:05:37.680 --> 00:05:44.980
+There is also a nano version with 450 million parameters, small enough to run on consumer devices.
+
+00:05:45.700 --> 00:05:54.760
+Simon Willison notes that both models are released under the Apache 2.0 license, and that the full model file is approximately 4.3 gigabytes.
+
+00:05:56.080 --> 00:05:57.380
+How well does it hold up?
+
+00:05:57.760 --> 00:05:59.420
+The launch itself is factual.
+
+00:06:00.040 --> 00:06:02.200
+The leaderboard ranking is a different matter.
+
+00:06:02.600 --> 00:06:04.220
+It comes from Cohere alone.
+
+00:06:04.220 --> 00:06:09.980
+The reports give no word error rate numbers and nobody has checked it independently yet.
+
+00:06:10.500 --> 00:06:12.960
+For now, the ranking is a company claim.
+
+00:06:13.740 --> 00:06:17.080
+We think the release matters anyway because of the license.
+
+00:06:17.700 --> 00:06:24.220
+With Apache 2.0 weights at 933 MB, on-device transcription gets close to free.
+
+00:06:24.840 --> 00:06:30.000
+In our view, that squeezes startups selling speech recognition by the minute through an IPI
+
+00:06:30.000 --> 00:06:32.000
+and weakens their pricing power.
+
+00:06:32.720 --> 00:06:36.920
+Builders of voice apps that need local, private transcription come out ahead.
+
+00:06:37.560 --> 00:06:43.080
+They gain a free, permissively licensed base model with 450 million parameters.
+
+00:06:43.960 --> 00:06:49.480
+For anyone looking at a transcription IPI company, one question stands out.
+
+00:06:50.020 --> 00:06:55.140
+What happens to its margins when a capable open model runs on the user's own device?
+
+00:06:55.140 --> 00:07:01.080
+For voice products, it may be worth asking whether local transcription now does the job.
+
+00:07:01.080 --> 00:07:07.440
+Before ranking this model against others, we would want independent word error rate numbers.
+
+00:07:10.140 --> 00:07:15.860
+The fourth and last of the main story stays on cost, this time the cost of running models.
+
+00:07:16.560 --> 00:07:21.160
+TechCrunch reported yesterday that Inco AI has raised $45 million.
+
+00:07:22.140 --> 00:07:27.880
+Inco is a young startup that uses AI agents to make other AI models run faster and cheaper.
+
+00:07:27.880 --> 00:07:35.140
+It works on the software side, complementing chip makers such as NVIDIA, and it publishes its research openly.
+
+00:07:35.840 --> 00:07:40.900
+According to the CEO, its run rate has nearly doubled every month since August.
+
+00:07:42.220 --> 00:07:45.080
+Revenue and customer count are not disclosed.
+
+00:07:45.740 --> 00:07:52.380
+Enterprises and AI-native companies together account for 70 to 80 percent of its token volume.
+
+00:07:53.120 --> 00:07:55.680
+How solid is that? Mixed.
+
+00:07:56.060 --> 00:07:57.320
+The funding is reported.
+
+00:07:57.880 --> 00:08:03.460
+The traction is an unaudited run rate figure doubling from a base the company hasn't shared.
+
+00:08:04.140 --> 00:08:10.480
+Run rate means current revenue projected forward over a year, and the moat is open source research.
+
+00:08:11.240 --> 00:08:18.720
+Our read, with no base disclosed, nearly doubling monthly is a growth claim, not revenue evidence.
+
+00:08:19.260 --> 00:08:23.820
+The question we would pursue is how much a customer's inference bill actually falls.
+
+00:08:23.820 --> 00:08:29.740
+Then, does that saving survive once the customer adopts the same open research?
+
+00:08:30.360 --> 00:08:40.260
+For early-stage investors, inference optimization startups now face a $45 million funded rival built on open-source research.
+
+00:08:40.960 --> 00:08:47.260
+Defensibility in that market likely rests on customer data and integration depth, not on technique.
+
+00:08:47.860 --> 00:08:52.980
+When the method is published for anyone to use, the value has to come from somewhere else.
+
+00:08:53.820 --> 00:08:58.380
+Two quick ones before the close.
+
+00:08:58.380 --> 00:09:02.260
+First, a story we've followed since the end of last month.
+
+00:09:02.260 --> 00:09:08.520
+Axios reports that anthropic, open AI, and to a lesser extent, Google told the NSA of
+
+00:09:08.520 --> 00:09:12.220
+faster-than-expected progress on breaking encryption.
+
+00:09:12.220 --> 00:09:18.820
+The Trump administration asked them to pause, and the NSA issued a public warning and guidelines.
+
+00:09:18.820 --> 00:09:24.260
+It matters because frontier labs are pausing research at a government's request.
+
+00:09:24.260 --> 00:09:29.200
+Second, California has introduced OB-1, the ASSURE Act.
+
+00:09:29.200 --> 00:09:36.100
+It adds embedded evaluators and enforcement to SB-53, with a 1025 flop threshold.
+
+00:09:36.100 --> 00:09:44.520
+A companion bill, SB-27, sets compute caps on AIR&D and minimum safety spending.
+
+00:09:44.520 --> 00:09:51.480
+It matters because these rules would reach directly into how AI research is done.
+
+00:09:51.480 --> 00:09:55.280
+A question that might be worth asking in diligence this week.
+
+00:09:55.280 --> 00:10:01.120
+When a user says they intend to harm someone, what happens next, who decides and does insurance
+
+00:10:01.120 --> 00:10:04.200
+cover harm caused by model output?
+
+00:10:04.200 --> 00:10:05.640
+And one to watch.
+
+00:10:05.640 --> 00:10:09.160
+Will the court accept OpenAI's no-duty argument?
+
+00:10:09.160 --> 00:10:15.940
+The ruling on dismissal and what the unsealed logs show should settle it.
+
+00:10:15.940 --> 00:10:17.360
+That's the briefing.
+
+00:10:17.360 --> 00:10:18.640
+Stay with me.
+
+00:10:18.640 --> 00:10:23.940
+Right after this, Bella takes you through today's deep dive on finding bugs versus proving
+
+00:10:23.940 --> 00:10:25.480
+their absence.
+
+00:10:25.480 --> 00:10:30.600
+You can also read it or listen to it on its own on the AI Briefing webpage where you'll
+
+00:10:30.600 --> 00:10:34.020
+find the written edition in every past episode.
+
+00:10:34.020 --> 00:10:35.660
+The link is in the show notes.
+
+00:10:39.160 --> 00:10:44.080
+Thanks, Michael.
+
+00:10:44.620 --> 00:10:48.460
+This is the AI briefing deep dive for Wednesday, December 9,
+
+00:10:48.880 --> 00:10:51.340
+finding bugs versus proving their absence.
+
+00:10:51.920 --> 00:10:52.320
+I'm Bella.
+
+00:10:52.900 --> 00:10:57.000
+Like the briefing, it is written and read by AI from public sources.
+
+00:10:59.940 --> 00:11:03.520
+On October 22, Anthropics Frontier Red Team,
+
+00:11:03.940 --> 00:11:05.500
+working with a company called Theorem,
+
+00:11:05.920 --> 00:11:07.420
+made a claim that if it holds up,
+
+00:11:07.420 --> 00:11:11.900
+means formal software verification is now feasible at a much larger scale.
+
+00:11:12.640 --> 00:11:17.400
+They report that Claude wrote machine-checked proofs for 123 open-source libraries.
+
+00:11:18.240 --> 00:11:24.580
+The proofs say that 239 program entry points cannot crash on any input under 64 megabytes.
+
+00:11:25.800 --> 00:11:32.260
+The day before, PHP shipped emergency patches for two critical flaws that had been in its code for more than a decade.
+
+00:11:32.960 --> 00:11:36.360
+AI models helped find them, and the credit is now disputed.
+
+00:11:37.040 --> 00:11:41.300
+OpenAI says the security firm Califf found one flaw using an OpenAI model.
+
+00:11:42.000 --> 00:11:46.320
+Wiz, which found both independently, points to Google's Gemini as well.
+
+00:11:47.020 --> 00:11:51.260
+Cloudflare lists four disclosers, and OpenAI never mentions one of them.
+
+00:11:52.280 --> 00:11:58.480
+Califf used OpenAI's GPT 5.6 Sol to find one of the two PHP flaws.
+
+00:11:59.000 --> 00:12:03.800
+Wiz found both on its own, and OpenAI's page does not mention Quark's Lab at all,
+
+00:12:03.800 --> 00:12:07.000
+so the credit for A-assisted bug finding is messy.
+
+00:12:07.780 --> 00:12:10.620
+Using AI to prove bugs are absent is new.
+
+00:12:11.160 --> 00:12:12.960
+So what does a proof actually buy you?
+
+00:12:14.800 --> 00:12:16.720
+Start with the difference between the two.
+
+00:12:17.380 --> 00:12:19.360
+Fuzzing is the industry's workhorse for testing.
+
+00:12:19.920 --> 00:12:23.360
+It throws millions of random inputs at a program and watches for crashes.
+
+00:12:24.000 --> 00:12:26.900
+It finds bugs, but it can never tell you there are none left.
+
+00:12:27.540 --> 00:12:29.120
+Formal verification tries to.
+
+00:12:29.560 --> 00:12:32.480
+You write down a rule called a specification or spec.
+
+00:12:33.020 --> 00:12:37.980
+Then you build a mathematical argument that the program obeys that rule on every possible input.
+
+00:12:38.580 --> 00:12:42.340
+A small, trusted program called a proof checker checks every step.
+
+00:12:43.520 --> 00:12:45.480
+Here the checker was the rock proof checker.
+
+00:12:45.940 --> 00:12:50.460
+If the checker accepts the argument, it holds, whether a human or a model wrote it.
+
+00:12:50.900 --> 00:12:51.900
+An analogy helps.
+
+00:12:52.540 --> 00:12:56.720
+Fuzzing is like a burglar who spends all night trying every door handle they can reach.
+
+00:12:56.860 --> 00:12:59.180
+If they get in, you have learned something.
+
+00:12:59.760 --> 00:13:02.220
+If they don't, you have only learned that they didn't.
+
+00:13:02.480 --> 00:13:07.480
+A proof is like an inspector's certificate that every door on the floor plan has a working lock.
+
+00:13:08.280 --> 00:13:14.360
+It covers every case, but only the doors on that plan and only the kind of lock the inspector checks.
+
+00:13:14.940 --> 00:13:17.320
+In this work, the rule was narrow and concrete.
+
+00:13:18.000 --> 00:13:23.280
+Each program must exit normally, with no memory safety errors and no failed assertions.
+
+00:13:23.840 --> 00:13:27.940
+A memory safety error is when a program reads or writes memory it shouldn't,
+
+00:13:28.300 --> 00:13:30.580
+which is the classic route to a security hole.
+
+00:13:31.220 --> 00:13:33.260
+The team got the rule mostly for free.
+
+00:13:34.160 --> 00:13:37.900
+They turned each library's existing test harness into a spec,
+
+00:13:38.320 --> 00:13:41.380
+in effect saying this test always passes, whatever the input.
+
+00:13:42.040 --> 00:13:45.740
+The proofs cover the compiled machine instructions, not the source code.
+
+00:13:46.280 --> 00:13:49.440
+That skips the compiler, which is where source-level proofs
+
+00:13:49.440 --> 00:13:51.180
+can quietly prove the wrong thing.
+
+00:13:51.820 --> 00:13:53.620
+The floor plan comes with conditions.
+
+00:13:54.240 --> 00:13:57.660
+A single-threaded program, bundled with all its dependencies,
+
+00:13:57.660 --> 00:14:01.100
+running on a RISC-V chip under a modeled version of Linux.
+
+00:14:02.060 --> 00:14:06.900
+The output is huge, at about 180 million lines of proof in total,
+
+00:14:07.260 --> 00:14:10.320
+or roughly 600,000 lines for a typical program.
+
+00:14:10.980 --> 00:14:15.140
+No human will read that, and no human needs to because the checker reads it.
+
+00:14:15.800 --> 00:14:18.500
+Anthropic says the things you have to trust shrink to three,
+
+00:14:18.960 --> 00:14:20.560
+the model of the chip and of Linux,
+
+00:14:20.560 --> 00:14:23.700
+the exact statement that was proved, and the checker.
+
+00:14:24.260 --> 00:14:26.120
+That shrinking is the real product.
+
+00:14:27.660 --> 00:14:29.520
+Start with what is established.
+
+00:14:30.160 --> 00:14:35.460
+Theorem has published a subset of the proofs, which reports put at 60 entry points in 25 libraries.
+
+00:14:36.160 --> 00:14:41.220
+The release includes the chip and Linux models and a fixed version of the checker that anyone can run.
+
+00:14:41.960 --> 00:14:45.600
+Checking a proof is mechanical, so that part can be rerun by anyone.
+
+00:14:46.300 --> 00:14:48.920
+The work also turned up real bugs that can be checked.
+
+00:14:49.460 --> 00:14:55.100
+One was a write past the end of a buffer in a decompressor, and triggering it needed inputs of about 20 megabytes.
+
+00:14:55.100 --> 00:15:02.740
+another was a rediscovered already known flaw in the leibsbet library next what is self-reported
+
+00:15:02.740 --> 00:15:09.420
+the full 123 library figure is anthropics and theorem's own and theorem's public proof repository
+
+00:15:09.420 --> 00:15:16.440
+so far lists only about 60 entry points in about 25 libraries against the 239 entry points anthropic
+
+00:15:16.440 --> 00:15:23.120
+reports anthropic says its newer model proved half of one test set with about 40 fewer tokens
+
+00:15:23.120 --> 00:15:29.540
+than its predecessor. On cost, the post gives no figure, saying only that there are compelling
+
+00:15:29.540 --> 00:15:34.800
+reasons to expect efficiency to improve. And while it says the proofs were produced fully
+
+00:15:34.800 --> 00:15:41.320
+autonomously over a few weeks, it publishes no price per proof. Anthropic also held back proofs
+
+00:15:41.320 --> 00:15:46.580
+that might reveal unpatched bugs. That is responsible, but it means the full set can't
+
+00:15:46.580 --> 00:15:54.420
+be checked yet. Finally, what has been challenged? On November 1, researchers from the FOCS lab and
+
+00:15:54.420 --> 00:15:59.840
+KISB lab at the National University of Singapore published an audit of what the proofs actually
+
+00:15:59.840 --> 00:16:06.240
+guarantee. The no memory safety error rule was defined by a dress sanitizer, a standard bug
+
+00:16:06.240 --> 00:16:12.540
+detection tool, and that tool has blind spots. It misses a write that spills from one field into
+
+00:16:12.540 --> 00:16:14.880
+its neighbor inside the same block of memory.
+
+00:16:15.880 --> 00:16:20.720
+It also misses misuse of memory that a library manages itself, and the auditors
+
+00:16:20.720 --> 00:16:23.380
+cite a memory pool inside OpenSSL.
+
+00:16:23.920 --> 00:16:27.920
+In their words, proving that a program never triggers an ASAN error therefore
+
+00:16:27.920 --> 00:16:30.300
+does not establish that it is memory safe.
+
+00:16:30.940 --> 00:16:35.140
+Back to the house, the inspector checked the outside doors but not the interior
+
+00:16:35.140 --> 00:16:35.740
+walls.
+
+00:16:36.360 --> 00:16:38.660
+Anthropic's own post admits a bigger gap.
+
+00:16:39.100 --> 00:16:41.340
+Formally verified does not mean bug free.
+
+00:16:42.540 --> 00:16:47.820
+Most people run these libraries on x86 or ARM chips with a different system library,
+
+00:16:48.320 --> 00:16:50.340
+and the proofs don't cover that house.
+
+00:16:51.080 --> 00:16:54.540
+Still missing is an outside team rerunning the whole pipeline,
+
+00:16:54.980 --> 00:16:57.980
+not just the checker, on libraries of its own choosing.
+
+00:16:59.760 --> 00:17:02.680
+The AGI forward reading starts with cost.
+
+00:17:03.320 --> 00:17:07.080
+Anthropic notes that the CL4 microkernel took two person years to build
+
+00:17:07.080 --> 00:17:08.860
+and 20 person years to verify.
+
+00:17:08.860 --> 00:17:13.260
+If a model can produce machine-level proofs across 123 libraries,
+
+00:17:13.800 --> 00:17:17.780
+and each model generation needs fewer tokens, that cost curve bends.
+
+00:17:18.460 --> 00:17:22.580
+On this view, writing specs is simply the next thing models will get good at.
+
+00:17:23.120 --> 00:17:26.700
+The AA Realist reading says typing out proofs was never the hard part.
+
+00:17:27.480 --> 00:17:29.760
+The hard part was choosing what to prove.
+
+00:17:30.280 --> 00:17:33.980
+Here the property, doesn't crash, came ready-made from existing test suites.
+
+00:17:34.580 --> 00:17:37.640
+Hillel Wayne, a formal methods writer and teacher, put it bluntly.
+
+00:17:37.640 --> 00:17:39.840
+AIs cannot come up with good properties.
+
+00:17:40.540 --> 00:17:44.980
+Earlier in a September 2025 post titled, Claude Can Sometimes Prove It,
+
+00:17:45.400 --> 00:17:49.340
+Mike Dodds of Galois found Claude Code, pretty good at interactive theorem proving.
+
+00:17:50.080 --> 00:17:53.380
+On this reading, AI made the cheap part of verification cheaper.
+
+00:17:54.280 --> 00:17:56.320
+The market reading sits in between.
+
+00:17:57.000 --> 00:18:02.560
+Even a narrow no-crash proof is worth more than a scan report to a buyer who has to show due diligence.
+
+00:18:03.240 --> 00:18:06.940
+A regulator or insurer may care less about whether the spec is complete
+
+00:18:06.940 --> 00:18:09.540
+than about whether a checkable artifact exists.
+
+00:18:10.120 --> 00:18:12.760
+That is the opportunity, and it is also the risk.
+
+00:18:13.380 --> 00:18:15.100
+Proofs could become compliance theater
+
+00:18:15.100 --> 00:18:18.160
+if nobody reads the fine print about what was proved.
+
+00:18:19.960 --> 00:18:24.000
+Our read is that a proof is a stronger artifact than any fuzzing claim,
+
+00:18:24.420 --> 00:18:26.840
+and the PHP episode shows why.
+
+00:18:27.500 --> 00:18:29.720
+Finding bugs is fast becoming a commodity,
+
+00:18:30.200 --> 00:18:32.080
+and even the credit for it is disputed.
+
+00:18:32.700 --> 00:18:34.740
+Anyone with the checker can confirm a proof.
+
+00:18:34.740 --> 00:18:38.760
+For builders, the opening is probably not in writing proofs,
+
+00:18:38.840 --> 00:18:41.720
+which Frontier Labs and Theorem are already doing.
+
+00:18:42.320 --> 00:18:44.000
+It is in the work around the proofs.
+
+00:18:44.680 --> 00:18:47.140
+That means writing and reviewing specs,
+
+00:18:47.640 --> 00:18:49.940
+modeling the platforms people actually ship on,
+
+00:18:50.360 --> 00:18:52.200
+keeping proofs valid as code changes,
+
+00:18:52.700 --> 00:18:55.020
+and packaging results for auditors and insurers.
+
+00:18:55.900 --> 00:18:57.720
+Cost to serve is the open question.
+
+00:18:58.380 --> 00:19:01.120
+While a single proof can take hundreds of millions of tokens,
+
+00:19:01.120 --> 00:19:04.580
+this looks like a compute bill, not a software margin.
+
+00:19:04.740 --> 00:19:07.280
+until reusing proofs brings the cost down.
+
+00:19:07.860 --> 00:19:10.520
+The exposure falls on AI security companies
+
+00:19:10.520 --> 00:19:12.660
+whose product is a ranked list of findings.
+
+00:19:13.600 --> 00:19:16.540
+If buyers start asking what a vendor can prove,
+
+00:19:16.920 --> 00:19:18.460
+a scan report looks thin.
+
+00:19:19.120 --> 00:19:21.300
+One question worth exploring in diligence.
+
+00:19:21.960 --> 00:19:24.640
+For a verification company, who writes the spec?
+
+00:19:25.000 --> 00:19:26.920
+And how would they find out if it is wrong?
+
+00:19:27.520 --> 00:19:29.500
+For a company that only finds bugs,
+
+00:19:29.500 --> 00:19:33.160
+what happens when a customer asks for a proof instead of a report?
+
+00:19:34.740 --> 00:19:36.860
+Three things would settle this.
+
+00:19:37.400 --> 00:19:41.620
+First, we'd want to see an outside team rerun the full pipeline on libraries it chooses,
+
+00:19:42.140 --> 00:19:45.020
+and report the cost per proof and how often proofs fail.
+
+00:19:45.780 --> 00:19:48.880
+Theorem has offered to run the pipeline on other open source projects,
+
+00:19:49.240 --> 00:19:51.220
+so results could appear over the coming months.
+
+00:19:51.880 --> 00:19:55.000
+Second, proofs for the platforms people actually ship on,
+
+00:19:55.380 --> 00:19:58.760
+meaning x86 or ARM chips with standard system libraries.
+
+00:19:59.580 --> 00:20:03.860
+Third, a spec stronger than a dress sanitizer that answers the Singapore audit.
+
+00:20:04.740 --> 00:20:08.820
+If all three arrive, verification becomes a product category.
+
+00:20:09.500 --> 00:20:13.400
+If reruns show heavy human steering or costs that don't fall,
+
+00:20:13.720 --> 00:20:16.900
+it stays a premium service, just with better tools.
+
+00:20:18.720 --> 00:20:21.760
+That's the deep dive and today's AI briefing.
+
+00:20:22.520 --> 00:20:24.520
+Every source is linked in the show notes,
+
+00:20:24.520 --> 00:20:27.720
+and the AI briefing webpage has the written edition,
+
+00:20:28.200 --> 00:20:30.480
+this deep dive and every past episode.
+
+00:20:31.160 --> 00:20:32.920
+The daily briefing is back tomorrow.
+
+00:20:34.740 --> 00:20:36.700
+Orla Teammany

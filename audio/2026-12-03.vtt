@@ -1,0 +1,625 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.060
+On today's AI briefing, we think an open 27 billion agent scoring 46.0% on Odysseys
+
+00:00:11.060 --> 00:00:19.220
+against 44.5% for Opus 4.6 is more evidence that good enough browsing is going free.
+
+00:00:20.980 --> 00:00:26.600
+This is the AI briefing for Thursday, December 3. I'm Michael. Like everything here,
+
+00:00:26.600 --> 00:00:32.180
+this briefing is written and read by AI from public sources today open agents
+
+00:00:32.180 --> 00:00:35.900
+closing in on the frontier chips that ended up where they should not and fresh
+
+00:00:35.900 --> 00:00:42.200
+money for compliance automation AI 2 has released mama web 2 a set of open web
+
+00:00:42.200 --> 00:00:48.140
+agents and says they edge out opus 4.6 if an open release can beat that the
+
+00:00:48.140 --> 00:00:53.860
+price of agent work could shift quickly lawmakers say Huang admitted in closed
+
+00:00:53.860 --> 00:00:59.240
+door testimony that chips were diverted to China if that account holds it is a
+
+00:00:59.240 --> 00:01:04.480
+striking admission and narrative has raised thirty million dollars including
+
+00:01:04.480 --> 00:01:10.180
+a series a led by threshold to build compliance agents for banks we start
+
+00:01:10.180 --> 00:01:14.480
+with the main stories then a few quick hits
+
+00:01:15.240 --> 00:01:22.240
+first open web agents AI to the Seattle nonprofit lab behind the open Almo and
+
+00:01:22.240 --> 00:01:28.720
+Malmo models has released Malmo Web 2. The models and the training data are both up on hugging face.
+
+00:01:29.260 --> 00:01:37.180
+The headline number comes from a benchmark called Odysseys. AI2 27 billion model completes 46.0%
+
+00:01:37.180 --> 00:01:48.940
+of tasks perfectly. Claude Opus 4.6 is reported at 44.5%. On safety, the model refuses 95.5%
+
+00:01:48.940 --> 00:01:53.660
+of harmful requests on a refusal test called webtail bench refusals.
+
+00:01:54.860 --> 00:01:59.740
+So how well does it hold up? Mostly well. Because the models and data are open,
+
+00:01:59.740 --> 00:02:06.780
+anyone can try to reproduce the result. But the caveats are real. The margin is 1.5 points.
+
+00:02:06.780 --> 00:02:12.300
+The comparison crosses different test setups. AI2 ran the evaluation itself,
+
+00:02:12.300 --> 00:02:20.140
+and Opus 4.6 is an older baseline, and at 46% perfect completion, most tasks still fail.
+
+00:02:21.340 --> 00:02:27.420
+Where we come down, we lean toward this mattering. Even matching an older frontier model,
+
+00:02:27.420 --> 00:02:32.940
+a free 27 billion agent is more evidence that good enough browsing is going free.
+
+00:02:33.580 --> 00:02:37.340
+That resets what buyers will pay for routine browsing tasks.
+
+00:02:37.340 --> 00:02:44.840
+The pressure lands on browser automation startups whose margin comes from reselling frontier IPI
+
+00:02:44.840 --> 00:02:52.940
+calls. They now face a free 27 billion baseline. Startups with their own proprietary workflow data
+
+00:02:52.940 --> 00:03:00.800
+get the opposite deal. For them, this is a cheap base model to fine-tune. The question that decides
+
+00:03:00.800 --> 00:03:07.140
+it is simple to state. Does the edge hold when outsiders run it against current frontier agents
+
+00:03:07.140 --> 00:03:13.420
+in the same harness. That's what we'd want to see before pricing open agents against frontier ones.
+
+00:03:14.200 --> 00:03:17.680
+From models getting cheaper to the chips they run on.
+
+00:03:20.400 --> 00:03:26.340
+The second story is an update to one we first covered earlier this week. TechCrunch reports
+
+00:03:26.340 --> 00:03:31.520
+that lawmakers say NVIDIA's Huang admitted chip diversion to China in closed-door testimony.
+
+00:03:31.520 --> 00:03:34.220
+The evidence is thinner than that headline.
+
+00:03:34.820 --> 00:03:39.580
+It rests on one lawmaker's account of a closed session and other reports Sehuang dodged.
+
+00:03:40.140 --> 00:03:45.700
+Reports of deleted texts and delays to a 10Q, a quarterly filing, are second-hand.
+
+00:03:46.180 --> 00:03:47.680
+So our view hasn't moved.
+
+00:03:48.120 --> 00:03:49.720
+The admission isn't established.
+
+00:03:51.060 --> 00:03:55.120
+NVIDIA's filings and the Megaspeed findings are what can actually be checked.
+
+00:03:55.680 --> 00:03:57.040
+The policy reading differs.
+
+00:03:57.040 --> 00:04:06.020
+A CEO testifying on diversion plus J.D. Vance's call to NVIDIA's board signals tighter export enforcement.
+
+00:04:06.740 --> 00:04:12.500
+For startups that resell GPU capacity where their chips came from is a fair question.
+
+00:04:15.360 --> 00:04:21.600
+Third and the last of the main stories, fresh money for a narrow, regulated use case.
+
+00:04:21.600 --> 00:04:27.180
+Narrative builds AI agents that help banks carry out compliance and risk reviews.
+
+00:04:27.980 --> 00:04:34.840
+Unlike general-purpose assistants such as OpenAI's ChatGPT, it is built only for that review work.
+
+00:04:35.600 --> 00:04:40.940
+According to TechMeme, Narrative has secured $30 million in total funding.
+
+00:04:41.600 --> 00:04:46.880
+That includes a $25 million Series A with Threshold as lead investor.
+
+00:04:47.620 --> 00:04:54.140
+Yoni Richman lists the seed backers as slow ventures, sunflower, blank ventures, and one other.
+
+00:04:54.680 --> 00:04:58.320
+The company's pitch is built around what it calls the judgment layer.
+
+00:04:59.240 --> 00:05:02.160
+On the evidence, the funding itself is confirmed.
+
+00:05:02.700 --> 00:05:03.780
+The rest is thinner.
+
+00:05:04.400 --> 00:05:10.360
+There are claims the business scales super linearly, meaning results grow faster than the effort put in.
+
+00:05:10.360 --> 00:05:13.040
+But no customer metrics back that up.
+
+00:05:13.480 --> 00:05:16.560
+It's reported by backers and plausible but not shown.
+
+00:05:16.880 --> 00:05:21.320
+Our view is that bank compliance looks like a strong wedge.
+
+00:05:21.940 --> 00:05:26.880
+Its cost is already measured, in review hours and in examiner findings.
+
+00:05:27.420 --> 00:05:28.920
+That gives a clear bar.
+
+00:05:29.460 --> 00:05:34.500
+We'd want to see one of those numbers move at a named bank before reading this raise as traction.
+
+00:05:35.780 --> 00:05:41.700
+For seed stage companies building compliance agents for banks, there's now a well-funded rival.
+
+00:05:41.700 --> 00:05:47.560
+The differentiator worth checking is whether examiners accept decisions made by agents.
+
+00:05:48.220 --> 00:05:53.720
+The bank carries the regulatory liability, so that acceptance may matter more than the model.
+
+00:05:54.980 --> 00:05:58.060
+That's it for the main stories. Now a few quick hits.
+
+00:06:00.800 --> 00:06:10.720
+At Ray, Invent, IWS and Anthropic announced that enterprise customers can run Claude in their own data centers for the first time.
+
+00:06:10.720 --> 00:06:18.920
+It comes through the AI factory service, with Nitro V7 hardware isolating workloads from the model provider.
+
+00:06:19.480 --> 00:06:22.560
+That opens Claude to buyers who keep data in-house.
+
+00:06:23.900 --> 00:06:31.420
+Salesforce gave no update on AgentForce IRR, which was over $1.5 billion in Q2.
+
+00:06:32.140 --> 00:06:39.580
+Instead, it reported $7.2 billion of what it calls agentic work units, up from a recalculated $4 billion.
+
+00:06:39.580 --> 00:06:45.760
+The count now includes some acquisitions. That swaps revenue for an activity metric.
+
+00:06:47.080 --> 00:06:57.060
+And Leela Sciences, whose AI suggested a material an expert had dismissed, pairs AI that proposes ideas with robotic labs that test them.
+
+00:06:57.760 --> 00:07:02.980
+Amazon is committing up to $100 million through its Discovery Labs initiative.
+
+00:07:03.580 --> 00:07:06.740
+That's a paying customer for robots running experiments.
+
+00:07:06.740 --> 00:07:12.080
+One question that might be worth asking a company this week.
+
+00:07:12.080 --> 00:07:20.760
+If an open 27 billion model matched last generation's frontier model on its core agent task, what happens to gross margin?
+
+00:07:21.280 --> 00:07:23.680
+And what does it own that the model can't copy?
+
+00:07:24.160 --> 00:07:24.700
+To watch.
+
+00:07:25.120 --> 00:07:30.060
+Whether outsiders reproduce Malmo Web 2's Odyssey score in the same harness.
+
+00:07:30.700 --> 00:07:33.000
+Independent evaluations would settle it.
+
+00:07:34.620 --> 00:07:35.860
+That's the briefing.
+
+00:07:36.500 --> 00:07:37.240
+Stay with me.
+
+00:07:37.760 --> 00:07:44.180
+Right after this, Bella takes you through today's deep dive on the AI CapEx bet, who carries the risk.
+
+00:07:44.700 --> 00:07:52.640
+You can also read it or listen to it on its own on the AI Briefing webpage, where you'll find the written edition in every past episode.
+
+00:07:53.060 --> 00:07:54.760
+The link is in the show notes.
+
+00:08:02.300 --> 00:08:03.320
+Thanks, Michael.
+
+00:08:03.860 --> 00:08:07.460
+This is the AI briefing deep dive for Thursday, December 3.
+
+00:08:07.920 --> 00:08:10.640
+The AI CapEx bet, who carries the risk.
+
+00:08:11.020 --> 00:08:11.420
+I'm Bella.
+
+00:08:12.020 --> 00:08:15.900
+Like the briefing, it is written and read by AI from public sources.
+
+00:08:18.880 --> 00:08:22.380
+Three signals from the AI build-out point in different directions.
+
+00:08:23.280 --> 00:08:27.440
+ISML demand outrunning supply, a CFO warning at Meta,
+
+00:08:27.820 --> 00:08:30.440
+and banks limiting their exposure to an AI loan.
+
+00:08:31.120 --> 00:08:34.100
+At Meta, a story from an executive offsite has spread.
+
+00:08:34.920 --> 00:08:40.560
+On John Collison's Cheeky Pints podcast, Alexander Wang recalled CFO Lee pulling him
+
+00:08:40.560 --> 00:08:45.320
+aside many times to warn that it would be bad news financially if Meta's newest model
+
+00:08:45.320 --> 00:08:45.900
+didn't work.
+
+00:08:46.720 --> 00:08:52.640
+In Europe, ISML, the only company in the world that makes extreme ultraviolet lithography
+
+00:08:52.640 --> 00:08:58.660
+machines, says its supply as currently planned for 2027 and 2028 will not fully meet the
+
+00:08:58.660 --> 00:08:59.680
+demand of its customers.
+
+00:09:00.440 --> 00:09:05.940
+In credit markets, JPMorgan and Goldman Sachs are selling a $5 billion loan for
+
+00:09:05.940 --> 00:09:09.980
+an AI cloud company called Volta at a yield of about 11%.
+
+00:09:09.980 --> 00:09:13.900
+They underwrote only $1.3 billion of it themselves.
+
+00:09:14.920 --> 00:09:18.480
+So one end of the chain says demand is sold out for years,
+
+00:09:18.900 --> 00:09:22.020
+and the other end is charging a high price to carry the risk.
+
+00:09:22.700 --> 00:09:25.960
+Today, we follow that chain and ask who is left holding what.
+
+00:09:25.960 --> 00:09:33.920
+the plain version ai capex is a chain of promises and each link takes on risk from the link after
+
+00:09:33.920 --> 00:09:41.820
+it at the top are the big spenders meta now expects 2026 capital spending of 135 to 145
+
+00:09:41.820 --> 00:09:49.660
+billion dollars most of it goes to data centers and chips below them sit the suppliers isml sells
+
+00:09:49.660 --> 00:09:53.640
+the lithography machines that chip makers need to build more advanced chips.
+
+00:09:55.240 --> 00:09:59.400
+ISML books orders when its customers forecast demand from people like Meta.
+
+00:10:00.000 --> 00:10:04.520
+Alongside the hyperscalers are the newer cloud providers, often called neoclouds.
+
+00:10:05.000 --> 00:10:05.820
+They borrow money.
+
+00:10:06.400 --> 00:10:10.840
+JPMorgan and Goldman structured Volta's debt financing to limit what the banks could be
+
+00:10:10.840 --> 00:10:11.460
+stuck holding.
+
+00:10:12.200 --> 00:10:13.180
+Volta is one of them.
+
+00:10:13.680 --> 00:10:15.560
+Its deal is a useful worked example.
+
+00:10:16.200 --> 00:10:19.000
+According to Bluemerg's reporting as summarized by others,
+
+00:10:19.400 --> 00:10:21.700
+the $5 billion has two parts.
+
+00:10:22.960 --> 00:10:28.340
+A separate chip loan will buy about 36,000 NVIDIA GPS, according to Bluemerg,
+
+00:10:28.700 --> 00:10:32.260
+while a term loan covers lease payments to Bitdeer for use of the facility.
+
+00:10:32.940 --> 00:10:37.440
+A $1.3 billion term loan supports a data center lease with Bitdeer,
+
+00:10:37.440 --> 00:10:38.780
+a Bitcoin miner.
+
+00:10:39.460 --> 00:10:41.380
+What makes the loan bankable is a customer.
+
+00:10:42.100 --> 00:10:45.320
+Anthropic has signed a six-year agreement for compute at the site.
+
+00:10:45.560 --> 00:10:48.260
+Think of it like a building that has one anchor tenant.
+
+00:10:49.240 --> 00:10:53.560
+The lender cares less about the building than about whether the tenant keeps paying for the
+
+00:10:53.560 --> 00:10:58.480
+whole lease. Here the building is a set of chips that lose value as newer generations arrive.
+
+00:10:59.060 --> 00:11:02.640
+The tenant is an AI lab whose revenue has to grow into its commitments.
+
+00:11:03.300 --> 00:11:06.480
+That has to come out of rental income before anyone repays principal.
+
+00:11:07.060 --> 00:11:11.140
+So the risk moves down the chain. Meta's shareholders carry Meta's bet.
+
+00:11:11.740 --> 00:11:16.020
+ISML carries the risk that orders placed against forecasts get cut.
+
+00:11:17.240 --> 00:11:21.300
+Whoever buys Volta's debt takes on the risk the banks chose not to hold,
+
+00:11:21.720 --> 00:11:28.140
+since JPMorgan and Goldman underwrote just $1.3 billion of the $5 billion loan sale,
+
+00:11:28.620 --> 00:11:32.240
+pitched at around 11%, to limit what they could be stuck holding.
+
+00:11:32.680 --> 00:11:35.280
+That brings us to what is actually established.
+
+00:11:37.020 --> 00:11:40.820
+Some of this rests on filings, which is as solid as it gets.
+
+00:11:41.140 --> 00:11:48.800
+Meta's third quarter release reports revenue of $64.60 billion, up 26% from a year earlier.
+
+00:11:49.560 --> 00:11:55.800
+Capital expenditures were $34.91 billion in the quarter, counting finance lease principle.
+
+00:11:56.360 --> 00:11:57.360
+That is the new fact.
+
+00:11:57.940 --> 00:12:01.280
+Meta's spending now runs ahead of the cash its business brings in.
+
+00:12:02.600 --> 00:12:03.820
+Lee also said on the call,
+
+00:12:03.820 --> 00:12:09.600
+We have continued to underestimate our compute needs, even as we have been ramping capacity significantly.
+
+00:12:10.400 --> 00:12:12.320
+ASML's numbers are also reported.
+
+00:12:13.060 --> 00:12:16.540
+Third quarter net sales were 11.66 billion euros,
+
+00:12:17.060 --> 00:12:20.340
+slightly under the 11.72 billion euro estimate.
+
+00:12:21.140 --> 00:12:27.200
+Net profit was 4.96 billion euros, well above the 4.1 billion euro estimate.
+
+00:12:28.000 --> 00:12:33.140
+It raised its 2026 sales forecast to 44 to 45 billion euros.
+
+00:12:33.820 --> 00:12:38.120
+Its CEO, Christofi Fauke, said customers keep raising their short
+
+00:12:38.120 --> 00:12:42.920
+and medium-term equipment demand forecasts, driven primarily by air-related investments.
+
+00:12:43.780 --> 00:12:49.860
+ISML says it is looking at ways to lift 2028 capacity beyond a 30% increase it had already
+
+00:12:49.860 --> 00:12:56.280
+announced. Now the claims that rest on less. ASML's statement that it is sold out is self-reported.
+
+00:12:57.000 --> 00:13:03.980
+It also describes customer forecasts, not firm cash orders. The Volta details come from unnamed
+
+00:13:03.980 --> 00:13:10.220
+sources in Bluemerg's reporting, and we read them through secondary summaries. The loan is unrated.
+
+00:13:10.820 --> 00:13:16.460
+That shuts out collateralized loan obligations, which are pools that buy most leveraged loans
+
+00:13:16.460 --> 00:13:23.460
+and are the biggest buyers in this market. Then there is the commentary. Ed Zitron, a writer who
+
+00:13:23.460 --> 00:13:28.960
+is consistently bearish on AI economics, says Mark Zuckerberg admitted on a podcast that he
+
+00:13:28.960 --> 00:13:33.960
+spent the capex without really knowing whether it would work. We could not find the primary source,
+
+00:13:33.980 --> 00:13:36.120
+so we treat that as his characterization.
+
+00:13:37.080 --> 00:13:39.900
+His figure of $200 billion is his own.
+
+00:13:40.340 --> 00:13:44.100
+The parts of Meta's release we have give no CapEx figure to check it against.
+
+00:13:44.640 --> 00:13:46.780
+The off-site remark itself is real.
+
+00:13:48.020 --> 00:13:52.480
+It is one executive recalling a conversation, not a financial disclosure.
+
+00:13:54.300 --> 00:13:57.060
+The same facts support two serious readings.
+
+00:13:57.680 --> 00:14:02.060
+The AGI forward reading says this is what real demand looks like when supply runs short.
+
+00:14:02.700 --> 00:14:06.820
+Meta's CFO says the company keeps underestimating how much compute it needs.
+
+00:14:07.480 --> 00:14:12.540
+ISML is sold out for two years, and customers want to book 2029 and 2030.
+
+00:14:13.240 --> 00:14:15.780
+A frontier lab signed for six years of capacity.
+
+00:14:16.520 --> 00:14:20.120
+On this view, an 11% yield is the cost of a young borrower,
+
+00:14:20.480 --> 00:14:22.220
+not a judgment on AI demand.
+
+00:14:23.060 --> 00:14:27.500
+The negative cash flow is a short trough before AI products pay off.
+
+00:14:28.080 --> 00:14:30.380
+The AI Realist reading looks at the same numbers.
+
+00:14:31.240 --> 00:14:36.060
+ASML's backlog is meta-style forecasts showing up again one link further down,
+
+00:14:36.280 --> 00:14:38.420
+so it is the same bet counted twice.
+
+00:14:39.140 --> 00:14:45.740
+A CFO repeatedly warning about a model's success suggests the payback is not yet visible inside the company.
+
+00:14:47.140 --> 00:14:54.360
+Banks declining to hold $3.7 billion of chip debt tells you the people closest to the collateral do not want it on their books.
+
+00:14:54.900 --> 00:14:56.680
+The market reading sits between the two.
+
+00:14:57.240 --> 00:15:00.840
+An 11% yield on an unrated loan is close to high yield pricing.
+
+00:15:01.580 --> 00:15:05.720
+Lenders are funding the buildout, but at a price that assumes a real chance of loss.
+
+00:15:06.320 --> 00:15:07.900
+Both readings agree on one thing.
+
+00:15:08.380 --> 00:15:13.360
+A large share of the risk depends on a small number of AI labs and their ability to pay.
+
+00:15:15.300 --> 00:15:18.380
+Our read is that the buildout is real and the risk is concentrated.
+
+00:15:19.060 --> 00:15:20.800
+The top of the chain can absorb a miss.
+
+00:15:21.380 --> 00:15:25.020
+Meta has cash, and ISML has pricing power and a monopoly.
+
+00:15:25.720 --> 00:15:31.540
+The fragile middle is leveraged neoclouds, whose debt depends on a few customers and on GPS holding their value.
+
+00:15:32.080 --> 00:15:34.800
+For companies being built now, this cuts both ways.
+
+00:15:35.380 --> 00:15:43.220
+If ISML is right, compute stays scarce and expensive through 2028, and inference costs stays a real line in gross margin.
+
+00:15:44.120 --> 00:15:51.700
+If the realist reading is right, a stressed neocloud could mean cheap capacity, or a provider that disappears in the middle of a contract.
+
+00:15:52.600 --> 00:15:57.500
+Either way, a startup's compute supplier is now a counterparty risk, not only a cost.
+
+00:15:58.080 --> 00:16:00.940
+One question worth exploring in diligence might be this.
+
+00:16:01.380 --> 00:16:02.980
+Who actually provides your compute?
+
+00:16:03.360 --> 00:16:05.000
+How is that provider financed?
+
+00:16:05.000 --> 00:16:09.740
+And what happens to your margins and your service if prices move sharply in either direction?
+
+00:16:10.580 --> 00:16:14.600
+We would want to see contracts with portability, more than one provider,
+
+00:16:15.000 --> 00:16:19.320
+and unit economics that survive both a price spike and a price collapse.
+
+00:16:19.920 --> 00:16:25.460
+What would change our view is evidence that AI revenue, not forecasts, is covering the debt.
+
+00:16:27.180 --> 00:16:29.340
+Three things would settle a lot of this.
+
+00:16:29.840 --> 00:16:34.460
+First, Meta's 2027 CapEx guidance, which it declined to give this quarter.
+
+00:16:34.960 --> 00:16:39.580
+If it rises again while free cash flow stays negative, the realist case gets stronger.
+
+00:16:40.280 --> 00:16:43.160
+Second, ASML's next results early next year.
+
+00:16:43.160 --> 00:16:46.520
+We would watch whether demand forecasts turn into firm orders
+
+00:16:46.520 --> 00:16:50.880
+and whether the 2028 capacity increase goes beyond 30%.
+
+00:16:50.880 --> 00:16:54.400
+Third, the Volta loan and the deals that follow it.
+
+00:16:55.120 --> 00:16:59.020
+If similar loans start getting ratings or yields fall,
+
+00:16:59.440 --> 00:17:00.680
+lenders are getting comfortable.
+
+00:17:01.400 --> 00:17:04.400
+If they price wider or banks keep underwriting less,
+
+00:17:04.720 --> 00:17:07.620
+the risk is moving towards whoever is willing to buy it.
+
+00:17:09.320 --> 00:17:12.380
+That's the deep dive and today's AI briefing.
+
+00:17:13.120 --> 00:17:15.120
+Every source is linked in the show notes,
+
+00:17:15.120 --> 00:17:18.320
+and the AI Briefing webpage has the written edition,
+
+00:17:18.800 --> 00:17:21.100
+this deep dive in every past episode.
+
+00:17:21.760 --> 00:17:23.520
+The Daily Briefing is back tomorrow.
