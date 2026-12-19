@@ -1,0 +1,673 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.320
+On today's AI briefing, we think a lab raising its own risk ratings is still a self-report.
+
+00:00:09.320 --> 00:00:15.000
+It reads as candor and as a capability signal, with no evidence shown for either.
+
+00:00:16.720 --> 00:00:23.200
+This is the AI briefing for Friday, December 11. I'm Michael. Like everything here,
+
+00:00:23.300 --> 00:00:29.980
+this briefing is written and read by AI from public sources. Today, a frontier lab says
+
+00:00:29.980 --> 00:00:33.820
+some of its own risks have gone up, and the build-out behind it is wobbling.
+
+00:00:34.540 --> 00:00:38.720
+Anthropic has raised its rating for AI research and development risk
+
+00:00:38.720 --> 00:00:42.320
+and pushed its next frontier per training run to January.
+
+00:00:43.680 --> 00:00:49.180
+Meanwhile, NScale, which is building data center capacity for Anthropic in West Virginia,
+
+00:00:49.540 --> 00:00:52.400
+has paused construction while it chases financing.
+
+00:00:53.200 --> 00:00:55.520
+Taken together, they raise one question.
+
+00:00:56.080 --> 00:00:59.000
+How firm are the dates under the next generation of models?
+
+00:00:59.000 --> 00:01:08.560
+Also today, Black Forest Labs, the company behind the Flux Image models, buys a Zurich robotics startup to build factory robots.
+
+00:01:09.920 --> 00:01:18.700
+And Google DeepMind shows alpha-fold mapping cells signaling across six species, ranking the right enzyme far higher than lab screens do.
+
+00:01:19.240 --> 00:01:22.260
+The main stories first, then a few quick hits.
+
+00:01:22.260 --> 00:01:26.340
+First story.
+
+00:01:26.780 --> 00:01:30.140
+Anthropic has graded its own risks and two of the grades moved.
+
+00:01:30.780 --> 00:01:34.760
+Yesterday, the lab published two updates to the risk report it released in August.
+
+00:01:35.240 --> 00:01:39.980
+The bigger change is AIR&D risk, which moved from low to uncertain.
+
+00:01:40.560 --> 00:01:45.400
+Security, including theft of model weights, is what Anthropic describes as a central reason.
+
+00:01:46.040 --> 00:01:48.040
+Misalignment risk stays rated low.
+
+00:01:48.700 --> 00:01:55.720
+Back in August, Anthropic says the evidence pointed to very low, and it chose the higher rating as a precaution.
+
+00:01:56.600 --> 00:01:58.840
+Then there is the operational change.
+
+00:01:59.260 --> 00:02:02.240
+Its next frontier per training run is delayed to January.
+
+00:02:02.900 --> 00:02:04.160
+How well does this hold up?
+
+00:02:04.520 --> 00:02:05.680
+The evidence is mixed.
+
+00:02:06.180 --> 00:02:09.480
+These are self-assessed risk shifts with no outside verification.
+
+00:02:09.880 --> 00:02:14.520
+No evidence is shown for the self-improvement concerns or the weight security worries.
+
+00:02:14.520 --> 00:02:19.180
+Our read is that a lab raising its own risk ratings is still a self-report.
+
+00:02:19.760 --> 00:02:24.760
+It reads as candor and as a signal of capability, with no evidence offered for either.
+
+00:02:25.360 --> 00:02:27.900
+The January delay is the one hard fact.
+
+00:02:28.680 --> 00:02:30.760
+There is a fair case the other way.
+
+00:02:31.360 --> 00:02:35.880
+Raising your own ratings while delaying a frontier run is a costly disclosure.
+
+00:02:36.600 --> 00:02:42.460
+On that reading, it fits internal evidence that automated research is moving faster than controls.
+
+00:02:42.460 --> 00:02:49.460
+Against that, higher risk ratings serve both Anthropic's safety brand and its capability story.
+
+00:02:49.460 --> 00:02:56.460
+What would decide it is whether Anthropic publishes the evidence behind the uncertain rating for outsiders to check.
+
+00:02:56.460 --> 00:03:02.460
+Until then, we discount it. The claimant is the lab whose models are being rated.
+
+00:03:02.460 --> 00:03:06.460
+For early-stage companies, the practical point is the calendar.
+
+00:03:06.460 --> 00:03:13.060
+is the calendar. A startup whose roadmap assumes Anthropic's Next Frontier model now carries date
+
+00:03:13.060 --> 00:03:22.400
+risk because pre-training has not started and is slated for January. The second story is an update
+
+00:03:22.400 --> 00:03:28.280
+to one we covered yesterday, and it ties straight back to Anthropic. TechCrunch reports that
+
+00:03:28.280 --> 00:03:34.540
+N-Scale has paused construction at its 8GW Monarch campus in West Virginia. It is trying to close
+
+00:03:34.540 --> 00:03:41.340
+project financing, expected in the first quarter of 2027. Sifted adds that N-Scale also dropped
+
+00:03:41.340 --> 00:03:49.460
+a $1.65 billion acquisition. N-Scale was to supply about a third of Monarch's initial 1.38
+
+00:03:49.460 --> 00:03:56.500
+gigawatts to Anthropic. N-Scale confirms the pause. Its financing status is unverified.
+
+00:03:57.140 --> 00:04:04.120
+A read, a neocloud building for one lab cannot finance an 8GW campus on that lab's demand alone.
+
+00:04:04.540 --> 00:04:08.060
+we would chase whether Anthropic or lenders backstop Monarch.
+
+00:04:08.480 --> 00:04:10.020
+The market reading is calmer.
+
+00:04:10.560 --> 00:04:13.860
+A pause for financing is ordinary timing at this scale,
+
+00:04:13.860 --> 00:04:19.480
+and Anthropic still plans up to $45 billion on NVIDIA chips there.
+
+00:04:22.240 --> 00:04:26.060
+The third story moves from the data center to the factory floor.
+
+00:04:26.620 --> 00:04:30.720
+The robot report and the neuron both cover a deal by Black Forest Labs,
+
+00:04:31.160 --> 00:04:34.240
+the Freiburg company behind the Flux image and video models.
+
+00:04:34.540 --> 00:04:38.040
+It competes with Midgerny and OpenAI's image tools.
+
+00:04:38.040 --> 00:04:45.040
+Now it has acquired Mimic Robotics, a Zurich startup founded by ETH Zurich researchers in 2024,
+
+00:04:45.040 --> 00:04:48.040
+in what is reported as a nine-figure deal.
+
+00:04:48.040 --> 00:04:53.040
+More than 60 employees come across to form a new robotics division.
+
+00:04:53.040 --> 00:05:01.040
+The plan is to combine Mimic's robotic hands and what it calls video action models with Flux for factory automation.
+
+00:05:01.040 --> 00:05:06.380
+The name targets are Audi manufacturing tasks and BMW research projects.
+
+00:05:06.380 --> 00:05:12.580
+On the evidence, the acquisition itself is confirmed, and the reported deal size looks credible,
+
+00:05:12.580 --> 00:05:15.740
+but nothing independent backs the scale of deployment.
+
+00:05:15.740 --> 00:05:22.240
+Nor is there outside support for the claim that Mimics Video Action approach beats VLA models.
+
+00:05:22.240 --> 00:05:24.540
+The metrics are self-reported.
+
+00:05:24.540 --> 00:05:29.040
+Our view is that this is good news for SEED Robotics teams.
+
+00:05:29.040 --> 00:05:35.520
+A generative model lab just bought a 2024 ETH spin-out with more than 60 staff and factory pilots.
+
+00:05:36.180 --> 00:05:40.560
+Numbers from the Audi tasks would tell us more than the VAM vs VLA framing.
+
+00:05:41.180 --> 00:05:44.080
+For founders, the change is in who might buy them.
+
+00:05:44.740 --> 00:05:51.960
+A seed team with dexterous hands and factory pilots now has a possible strategic buyer in the generative model labs,
+
+00:05:52.400 --> 00:05:54.440
+not only among robotics incumbents.
+
+00:05:54.440 --> 00:05:59.820
+From robots in factories, we turn to models in the biology lab.
+
+00:06:02.560 --> 00:06:08.140
+The fourth and last of the main stories comes from Google DeepMind's own blog posted yesterday.
+
+00:06:08.780 --> 00:06:13.520
+It is alpha-fold kinome, which maps cellular signaling networks across six species.
+
+00:06:14.100 --> 00:06:15.780
+The headline result is a ranking.
+
+00:06:16.400 --> 00:06:20.860
+Alpha-fold kinome places the known kinase in the top 12 candidates on average.
+
+00:06:21.480 --> 00:06:25.000
+Peptide screens, by comparison, place it in the top 33.
+
+00:06:25.620 --> 00:06:27.900
+Two figures around this story need care.
+
+00:06:28.500 --> 00:06:33.220
+The two-thirds figure is the cut in that ranking, not a saving in wet lab time.
+
+00:06:34.480 --> 00:06:37.260
+And no 95% accuracy is claimed.
+
+00:06:37.780 --> 00:06:41.120
+The 95% refers to phosphocytes that are unmapped.
+
+00:06:41.520 --> 00:06:42.780
+So how solid is it?
+
+00:06:42.780 --> 00:06:47.140
+This is DeepMind announcing its own research without independent verification.
+
+00:06:47.880 --> 00:06:48.860
+But it is concrete.
+
+00:06:48.860 --> 00:06:55.400
+There are rank gains over peptide screens, plus live cell validation in yeast, done with the crick.
+
+00:06:56.020 --> 00:06:59.020
+What is missing so far is an independent benchmark.
+
+00:06:59.580 --> 00:07:03.000
+Our read is that this is the checkable kind of AI science.
+
+00:07:04.320 --> 00:07:09.620
+Moving the right kinase from the top 33 to the top 12 is a ranking other labs can test.
+
+00:07:10.140 --> 00:07:13.860
+It adds a biology entry to this year's run of verifiable results.
+
+00:07:14.340 --> 00:07:17.160
+For early-stage companies, the point is practical.
+
+00:07:17.800 --> 00:07:23.740
+Kinase-focused drug discovery startups could shrink candidate lists from about 33 to 12 per target.
+
+00:07:24.200 --> 00:07:29.760
+That holds only if the ranking works on their own substrates, and that is the test we would want to see.
+
+00:07:30.340 --> 00:07:32.760
+Now, two quick ones before the close.
+
+00:07:35.800 --> 00:07:39.380
+First, Congress has passed a long-stalled permitting bill.
+
+00:07:40.060 --> 00:07:45.200
+Backlash over rising electricity bills and data center power demand helped push it through.
+
+00:07:45.200 --> 00:07:51.000
+The information says the reform helps the AI build out, even with tech playing the villain.
+
+00:07:51.580 --> 00:07:54.640
+It bears on the capacity timing we heard about earlier.
+
+00:07:55.360 --> 00:08:02.360
+Second, insurance giant Swiss Ray analyzed 220 million miles of Waymo's driverless driving.
+
+00:08:03.620 --> 00:08:13.740
+It found underlying claim frequencies, at least 87.5% lower for property damage and 86.6% lower for bodily injury.
+
+00:08:13.740 --> 00:08:20.140
+The yardstick was what Swiss Ray called the most stringent selected human driving benchmark.
+
+00:08:20.920 --> 00:08:24.860
+It matters because the numbers come from an insurer, not from Waymo.
+
+00:08:26.580 --> 00:08:29.780
+One question worth asking in diligence this week.
+
+00:08:30.340 --> 00:08:36.240
+If a founder's roadmap depends on a frontier model or data center capacity due in early 2027,
+
+00:08:36.620 --> 00:08:39.880
+what runs and at what cost if that slips a quarter?
+
+00:08:39.880 --> 00:08:45.100
+and one to watch. Is Anthropik's January delay about compute supply,
+
+00:08:45.500 --> 00:08:51.180
+weight security, or its own risk findings? Publishing the risk report or reporting on
+
+00:08:51.180 --> 00:08:58.800
+its compute schedule would settle it. That's the briefing. Stay with me. Right after this,
+
+00:08:58.800 --> 00:09:04.580
+Bella takes you through today's deep dive on AI science this week, what's proven and what's
+
+00:09:04.580 --> 00:09:09.760
+guest. You can also read it or listen to it on its own on the AI Briefing webpage,
+
+00:09:10.340 --> 00:09:15.520
+where you'll find the written edition in every past episode. The link is in the show notes.
+
+00:09:23.080 --> 00:09:28.300
+Thanks, Michael. This is the AI Briefing Deep Dive for Friday, December 11,
+
+00:09:28.800 --> 00:09:34.100
+AI Science This Week, What's Proven and What's Guessed. I'm Bella. Like the briefing,
+
+00:09:34.100 --> 00:09:37.300
+it is written and read by AI from public sources.
+
+00:09:40.140 --> 00:09:43.600
+On December 4, OpenAI posted a preprint.
+
+00:09:44.320 --> 00:09:49.220
+OpenAI says its AI disproved the smooth, four-dimensional Poincaré conjecture,
+
+00:09:49.680 --> 00:09:51.740
+a topology problem open for decades.
+
+00:09:52.440 --> 00:09:56.160
+A few days later, Anthropic described how its clawed model
+
+00:09:56.160 --> 00:09:59.120
+helped a University of Toronto PhD student
+
+00:09:59.120 --> 00:10:02.660
+find a dwarf planet candidate in public telescope data.
+
+00:10:02.660 --> 00:10:08.600
+On December 7, a perspective in the journal The Innovation looked at self-driving labs,
+
+00:10:08.980 --> 00:10:12.000
+which are often sold as giving speed-ups of up to 100-fold.
+
+00:10:12.460 --> 00:10:14.900
+It found a measured median speed-up of about six.
+
+00:10:15.460 --> 00:10:17.600
+Together, the three make a useful test set.
+
+00:10:18.100 --> 00:10:21.080
+The first is a spectacular claim that hasn't been checked yet.
+
+00:10:21.540 --> 00:10:24.760
+The second is modest and already confirmed by another team.
+
+00:10:25.320 --> 00:10:26.940
+The third measures the whole field.
+
+00:10:27.460 --> 00:10:31.140
+Today, we sort out what is real, what is proven, and what is still a guess.
+
+00:10:32.660 --> 00:10:37.140
+Start with the math, because it shows the gap between producing a result and
+
+00:10:37.140 --> 00:10:38.000
+knowing it is right.
+
+00:10:38.580 --> 00:10:41.000
+The conjecture asks a question that sounds simple.
+
+00:10:41.580 --> 00:10:45.140
+Suppose a shape matches a four-dimensional sphere when you're allowed to stretch it
+
+00:10:45.140 --> 00:10:45.460
+freely.
+
+00:10:46.080 --> 00:10:48.980
+Is it still the same sphere when everything has to stay smooth?
+
+00:10:49.540 --> 00:10:52.740
+An exotic sphere would pass the first test and fail the second.
+
+00:10:53.520 --> 00:10:57.060
+OpenAI says it built such spheres, and infinitely many of them.
+
+00:10:57.800 --> 00:11:04.860
+It released six manuscripts totaling 465 pages, led by a 177-page paper.
+
+00:11:05.480 --> 00:11:09.500
+It also released about 450,000 lines of code in Lean 4.
+
+00:11:10.240 --> 00:11:14.800
+Lean is a proof assistant, software that checks every logical step mechanically.
+
+00:11:15.520 --> 00:11:19.260
+Think of Lean as a building inspector who checks every weld against the blueprint.
+
+00:11:19.920 --> 00:11:23.080
+The inspector never tires and never misses a bad weld.
+
+00:11:23.960 --> 00:11:28.080
+But the inspector can't tell you whether the blueprint describes the building you wanted.
+
+00:11:28.640 --> 00:11:33.800
+In proof terms, a person still has to confirm that the code's definitions mean what mathematicians
+
+00:11:33.800 --> 00:11:38.440
+mean by a sphere and by smoothness. The dwarf planet search worked differently.
+
+00:11:39.100 --> 00:11:44.920
+Claude wrote Shifthandstack software. Shifthandstack slides many telescope images along a guest orbit
+
+00:11:44.920 --> 00:11:51.080
+and adds them together. A faint moving object gets brighter while the background noise averages out.
+
+00:11:51.080 --> 00:11:56.300
+For each patch of sky, it tried up to 25,000 possible paths
+
+00:11:56.300 --> 00:12:01.220
+It flagged an object estimated at 700 to 900 kilometers across
+
+00:12:01.220 --> 00:12:03.820
+Depending on how reflective its surface is
+
+00:12:03.820 --> 00:12:07.700
+Self-driving labs are the industrial version of the same loop
+
+00:12:07.700 --> 00:12:13.120
+Robots run the experiments, a model picks the next one, and the cycle repeats
+
+00:12:13.120 --> 00:12:16.820
+Most AI for science work today follows one pattern
+
+00:12:17.780 --> 00:12:23.300
+It searches a huge space cheaply, then hands a short list to something slower and more trustworthy.
+
+00:12:24.000 --> 00:12:28.020
+The promise is speed. The question is, speed compared with what?
+
+00:12:29.980 --> 00:12:35.680
+First, what is established? Of these, the dwarf planet candidate is the one we'd lean on most,
+
+00:12:36.020 --> 00:12:40.740
+and not because of Anthropic's own write-up, but because a team of scientists at M.I.T.
+
+00:12:40.740 --> 00:12:47.060
+found it in parallel. It holds up because an MIT team led by T hand found the same object on its
+
+00:12:47.060 --> 00:12:54.120
+own. Their paper, posted on Archive November 16, describes the discovery, but the sources we have
+
+00:12:54.120 --> 00:13:00.080
+don't give the object's name. Anthropic says combining both sets of observations made the
+
+00:13:00.080 --> 00:13:04.860
+orbit about four times more precise. The measurements have gone to the Minor Planet Center,
+
+00:13:05.340 --> 00:13:10.720
+the international clearinghouse for these objects. It is still a candidate, not a recognized dwarven.
+
+00:13:10.740 --> 00:13:16.660
+planet only about 40 percent of studies compared their search against a baseline at all where they
+
+00:13:16.660 --> 00:13:25.080
+did the median acceleration was about six with a range of 1.3 to 100 the authors say hardware not
+
+00:13:25.080 --> 00:13:31.460
+algorithms is now the binding constraint now for what is claimed but not shown the point car a dis
+
+00:13:31.460 --> 00:13:36.940
+proof was posted to open ai's own math repository and while its formal lean proof was accepted by
+
+00:13:36.940 --> 00:13:42.240
+three independent checkers, human review by four manifold specialists had only just started as of
+
+00:13:42.240 --> 00:13:48.980
+December 7. Reports on the formal check conflict. One analysis found no public record of a passing
+
+00:13:48.980 --> 00:13:55.220
+lien billed as of December 5. Another reports that three independent checkers had accepted it
+
+00:13:55.220 --> 00:14:01.200
+by December 6. Even the favorable account says the lien proof covers one narrow statement that at
+
+00:14:01.200 --> 00:14:06.800
+least one exotic sphere exists. It also follows a different argument from the main paper. So the
+
+00:14:06.800 --> 00:14:11.740
+paper's central Kavanaugh homology argument is still unchecked, and so is the claim of
+
+00:14:11.740 --> 00:14:16.820
+infinitely many spheres. Paul Wedrich of the University of Hamburg summed up the status.
+
+00:14:17.320 --> 00:14:23.720
+We've just started to look at the details. There is history, too. Startup Fortune reports that
+
+00:14:23.720 --> 00:14:30.280
+OpenAI withdrew three AI-written math papers in October after finding errors. OpenAI itself
+
+00:14:30.280 --> 00:14:34.940
+calls the work raw research data rather than polished academic papers.
+
+00:14:36.800 --> 00:14:39.340
+The AGI forward reading starts with the math.
+
+00:14:39.780 --> 00:14:42.000
+If even part of the topology claim survives,
+
+00:14:42.400 --> 00:14:45.840
+a machine has settled a problem that defeated specialists for decades.
+
+00:14:46.480 --> 00:14:50.360
+A formal check would also mean verification can keep pace with generation.
+
+00:14:51.100 --> 00:14:53.680
+Add a student finding a dwarf planet in an afternoon,
+
+00:14:54.120 --> 00:14:57.280
+and the cost of a first-pass discovery looks like it is collapsing.
+
+00:14:57.980 --> 00:15:00.600
+The AA realist reading uses the same facts.
+
+00:15:00.600 --> 00:15:02.920
+The headline math is unreviewed.
+
+00:15:02.920 --> 00:15:07.720
+The formal proof covers a narrower argument by a different route, and
+
+00:15:07.720 --> 00:15:10.640
+the lab behind it has withdrawn papers before.
+
+00:15:10.640 --> 00:15:14.960
+The dwarf planet is real, but it came from a known technique run quickly, and
+
+00:15:14.960 --> 00:15:17.580
+another team had already found the object.
+
+00:15:17.580 --> 00:15:22.000
+Across the field, the measured lab speed up is six, not 100, and
+
+00:15:22.000 --> 00:15:24.320
+most studies never measured one.
+
+00:15:24.320 --> 00:15:30.120
+One analysis counts 32 of 100 major open problems claimed solved since May 2026.
+
+00:15:30.120 --> 00:15:34.040
+That is more than in all of 1992 to 2025
+
+00:15:34.040 --> 00:15:37.500
+The realist asks how many of those claims have been checked
+
+00:15:37.500 --> 00:15:40.440
+The professional reaction is worth noting as well
+
+00:15:40.440 --> 00:15:43.100
+The Association for Human Mathematics
+
+00:15:43.100 --> 00:15:47.100
+A group of more than 800 mathematicians that includes Peter Schalls
+
+00:15:47.100 --> 00:15:49.420
+Has called for a boycott of open AI
+
+00:15:49.420 --> 00:15:52.920
+Checking AI results and deciding who gets credit
+
+00:15:52.920 --> 00:15:54.780
+Is becoming contested ground
+
+00:15:54.780 --> 00:15:57.740
+On today's evidence the picture is lopsided
+
+00:15:57.740 --> 00:16:01.920
+generating results is cheap and checking them is scarce
+
+00:16:01.920 --> 00:16:08.260
+our read is that the bottleneck in ai-driven science has moved from producing candidates
+
+00:16:08.260 --> 00:16:14.560
+to checking them and the value is moving with it generation is getting cheap open ai says most
+
+00:16:14.560 --> 00:16:19.920
+results in its broader math release used about three hours of chat gpt pro thinking compute each
+
+00:16:19.920 --> 00:16:26.240
+that is trivial next to a year of a postdoc's time the slow trusted step is what stays expensive
+
+00:16:26.940 --> 00:16:30.660
+A referee, a second telescope, a wet lab, a furnace.
+
+00:16:32.120 --> 00:16:35.580
+Companies that own that step have something a frontier model can't copy.
+
+00:16:36.160 --> 00:16:41.380
+That could be formal checkers, physical lab capacity, or proprietary experimental data.
+
+00:16:41.640 --> 00:16:49.260
+A company whose pitch is a model that proposes hypotheses looks more like a layer on top of frontier models, which is a thin moat.
+
+00:16:49.260 --> 00:16:55.920
+for self-driving labs if hardware is the limit then capital costs and physical throughput matter
+
+00:16:55.920 --> 00:17:02.440
+more than the planning software one question worth asking in diligence is what baseline each claimed
+
+00:17:02.440 --> 00:17:08.880
+speed up was measured against and who ran it given the 40 figure a company without a baseline
+
+00:17:08.880 --> 00:17:14.520
+wouldn't be unusual but then nobody knows the real number we would change our view if checking
+
+00:17:14.520 --> 00:17:20.320
+itself became automated end-to-end, for instance if formal checks started covering whole papers
+
+00:17:20.320 --> 00:17:27.880
+rather than single statements. Three things would settle this. First, named experts in
+
+00:17:27.880 --> 00:17:32.580
+four-dimensional topology could publish a review of the Kavanaugh argument, and someone outside
+
+00:17:32.580 --> 00:17:37.820
+OpenAI could reproduce a clean lean build. Our guess is that the formal part could take weeks,
+
+00:17:38.140 --> 00:17:43.960
+and the paper could take months. Second, the minor planet center could formally designate the object,
+
+00:17:43.960 --> 00:17:47.160
+and follow-up observations could pin down its size.
+
+00:17:47.680 --> 00:17:50.500
+That is likely to happen over the coming observing seasons.
+
+00:17:51.920 --> 00:17:55.000
+Third, self-driving lab papers in 2027
+
+00:17:55.000 --> 00:17:58.240
+could start reporting baselines as standard practice.
+
+00:17:58.840 --> 00:18:02.920
+If well over 40% do, and the median holds well above 6,
+
+00:18:03.300 --> 00:18:06.080
+the speed-up story will have real evidence behind it.
+
+00:18:07.780 --> 00:18:10.860
+That's the deep dive and today's AI briefing.
+
+00:18:11.620 --> 00:18:13.600
+Every source is linked in the show notes,
+
+00:18:13.960 --> 00:18:16.800
+And the AI Briefing webpage has the written edition,
+
+00:18:17.260 --> 00:18:19.560
+this deep dive and every past episode.
+
+00:18:20.220 --> 00:18:22.000
+The Daily Briefing is back tomorrow.
