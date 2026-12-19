@@ -1,0 +1,697 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.040
+On today's AI briefing, the U.S. Commerce Secretary wants export-restricted chips that
+
+00:00:09.040 --> 00:00:14.640
+reach China to be bricked remotely. He expects rules on where chips are located within weeks.
+
+00:00:16.240 --> 00:00:22.240
+This is the AI briefing for Friday, December 18. I'm Michael. Like everything here,
+
+00:00:22.360 --> 00:00:28.020
+this briefing is written and read by AI from public sources. Washington is weighing a kill
+
+00:00:28.020 --> 00:00:33.920
+switch for AI chips. Commerce Secretary Howard Lutnick wants export-restricted chips that end
+
+00:00:33.920 --> 00:00:39.920
+up in China to be disabled remotely. He expects location rules within weeks. If that happens,
+
+00:00:40.300 --> 00:00:43.580
+every accelerator could carry a switch that a government controls.
+
+00:00:45.320 --> 00:00:51.720
+Mistral and NVIDIA have released open-weight models priced from $0.105 per million tokens.
+
+00:00:51.720 --> 00:00:55.800
+That puts pressure on anyone reselling mid-tier model access.
+
+00:00:56.400 --> 00:01:01.860
+Cohere is moving into AI coding with North Code, a platform aimed at regulated industries.
+
+00:01:02.460 --> 00:01:08.660
+And Myra Murati's lab, Thinking Machines, has a real-time voice model that keeps listening while it works.
+
+00:01:09.200 --> 00:01:14.560
+We'll take each of those in turn, then finish with a quick hit on OpenAI's plans to go public.
+
+00:01:14.560 --> 00:01:21.960
+The first story is about export controls that keep working after a chip ships.
+
+00:01:22.540 --> 00:01:27.620
+Commerce Secretary Howard Lutnick wants export-restricted chips to stop working if they reach China.
+
+00:01:28.280 --> 00:01:34.680
+TechCrunch reports that he proposed mandatory software to brick those chips, and he named NVIDIA as his example.
+
+00:01:35.280 --> 00:01:40.480
+According to TechMeme, he expects rules on verifying chip location within weeks.
+
+00:01:41.000 --> 00:01:42.800
+He made his case at a Senate hearing.
+
+00:01:42.800 --> 00:01:49.740
+There he denied any missteps in the crackdown on AI chip smuggling, and lawmakers were skeptical.
+
+00:01:50.860 --> 00:01:54.260
+So how solid is this? It's reported but thin.
+
+00:01:54.780 --> 00:01:57.160
+Lutnik gave no detail on how bricking would work.
+
+00:01:57.620 --> 00:02:03.660
+No actual smuggling cases were cited, so the concern looks general rather than tied to verified incidents.
+
+00:02:04.080 --> 00:02:05.860
+The case for the idea is simple.
+
+00:02:06.380 --> 00:02:10.000
+Paperwork alone can't enforce export rules once a chip is shipped.
+
+00:02:10.520 --> 00:02:13.100
+Location checks and a remote disable could.
+
+00:02:13.520 --> 00:02:17.060
+The case against is that the proposal may be outrunning its evidence.
+
+00:02:18.360 --> 00:02:19.800
+Here's where we come down.
+
+00:02:20.320 --> 00:02:24.140
+Remote bricking would turn every accelerator into an instrument of state power,
+
+00:02:24.560 --> 00:02:26.300
+enforceable long after the sale.
+
+00:02:26.940 --> 00:02:30.260
+Buyers outside China may start pricing in that kill switch too.
+
+00:02:30.260 --> 00:02:34.300
+The deciding question is whether anyone can build a chip-level disable
+
+00:02:34.300 --> 00:02:37.820
+that smugglers can't defeat and legitimate buyers will trust.
+
+00:02:37.820 --> 00:02:42.780
+Since we see compute as power, we expect some location rule within weeks.
+
+00:02:43.360 --> 00:02:46.440
+Bricking looks less likely until the mechanism is spelled out.
+
+00:02:47.380 --> 00:02:55.900
+For early-stage companies, the exposure sits with startups shipping AI hardware or reselling GPU capacity across borders.
+
+00:02:56.620 --> 00:03:03.740
+They may face location at-hastation requirements and the compliance costs that come with them before they reach a Series A.
+
+00:03:03.740 --> 00:03:10.600
+The second story moves from chips to the price of the models that run on them.
+
+00:03:11.160 --> 00:03:14.160
+Mistral and NVIDIA have launched two open-weight models.
+
+00:03:14.780 --> 00:03:19.100
+Nano has 95 billion parameters in total, with 7 billion active.
+
+00:03:19.780 --> 00:03:23.980
+Flash has 422 billion in total, with 24 billion active.
+
+00:03:23.980 --> 00:03:31.660
+The Neuron reports IPI pricing from 0.105 to 0.60 dollars per million tokens.
+
+00:03:31.660 --> 00:03:35.100
+Mistral is also making strong performance claims.
+
+00:03:36.620 --> 00:03:43.280
+TechCrunch reports Mistral's claim that nano beats thinking machines inkling too small with six times fewer parameters.
+
+00:03:44.040 --> 00:03:47.680
+Keep that lab in mind, because it comes back later in the episode.
+
+00:03:48.400 --> 00:03:54.600
+Mistral itself says Flash matches DeepSeq V4.1 Flash on internal coding evaluations.
+
+00:03:54.820 --> 00:03:59.880
+It also reports a score of 40.4 on the AA Intelligence Index.
+
+00:03:59.880 --> 00:04:18.680
+How well does it hold up? The prices and the open weights check out. The parity claims are a different matter. They lean heavily on Miestral's own benchmarks, with no independent validation so far. We'd want outside evaluations before taking those comparisons at face value.
+
+00:04:18.680 --> 00:04:25.760
+Our view is that this is mainly a pricing event. It helps startups that self-host and fine-tune.
+
+00:04:26.440 --> 00:04:36.260
+At $0.105 to $0.60 per million tokens, resellers of mid-tier IP iAccess have less room on price.
+
+00:04:37.260 --> 00:04:46.120
+For a seed stage app, routing routine work to Nano at $0.105 per million tokens could mean better margins.
+
+00:04:46.120 --> 00:04:51.000
+The flip side lands on startups that only orchestrate other people's models.
+
+00:04:51.640 --> 00:04:53.040
+Their pricing power shrinks.
+
+00:04:53.620 --> 00:04:58.800
+A fair question for those teams might be what they own that a cheaper open model can't replace.
+
+00:05:01.480 --> 00:05:04.620
+Our third story stays with enterprise software.
+
+00:05:05.220 --> 00:05:07.220
+Cohere is moving into AI coding.
+
+00:05:07.860 --> 00:05:14.480
+BetaKit reports that Cohere has launched North Code, a separate subscription platform for writing and reviewing code.
+
+00:05:14.480 --> 00:05:17.700
+It's built for enterprises in regulated industries.
+
+00:05:18.340 --> 00:05:21.900
+The pitch is security and control over where data is stored.
+
+00:05:22.480 --> 00:05:25.200
+The launch follows Cohere's acquisition of Cubic.
+
+00:05:25.560 --> 00:05:27.460
+It also walks into a busy market.
+
+00:05:29.080 --> 00:05:32.460
+OpenAI, Anthropic, and Google already offer AI coding.
+
+00:05:33.000 --> 00:05:34.200
+What does the evidence support?
+
+00:05:34.580 --> 00:05:36.280
+The launch itself is confirmed.
+
+00:05:36.920 --> 00:05:38.500
+Beyond that, there's little to check.
+
+00:05:38.960 --> 00:05:41.480
+The security claims are Cohere's own description.
+
+00:05:41.480 --> 00:05:46.940
+There are no named customers, and there are no on-premises details beyond 2027.
+
+00:05:47.320 --> 00:05:49.600
+So the case against is easy to state.
+
+00:05:50.020 --> 00:05:55.120
+A late entrant, larger rivals already in the market, and no public sign yet of who's buying.
+
+00:05:56.280 --> 00:05:59.580
+Our read is that data control is a real opening.
+
+00:06:00.060 --> 00:06:04.300
+It can win regulated buyers that general coding agents can't serve.
+
+00:06:04.660 --> 00:06:10.680
+But until named customers appear, North Code is a positioning statement, not evidence of demand.
+
+00:06:10.680 --> 00:06:13.680
+We'd want to see who has signed and on what terms.
+
+00:06:13.680 --> 00:06:21.680
+For seed stage coding tools selling into regulated buyers, there's now an entrant pitching data control.
+
+00:06:21.680 --> 00:06:26.680
+If where a product is deployed is its main difference, that looks like a thin wedge.
+
+00:06:28.680 --> 00:06:31.680
+Here's Steven's take, another good launch day.
+
+00:06:34.680 --> 00:06:38.680
+The fourth and last of the main stories brings back the lab mistral benchmarked against.
+
+00:06:38.680 --> 00:06:44.560
+against. Thinking Machines Lab, Myra Murati's company, has launched Inkling Interaction.
+
+00:06:45.100 --> 00:06:51.180
+It's a 410 billion parameter model that handles voice, video, and screen sharing. In real time,
+
+00:06:51.300 --> 00:06:56.360
+it keeps listening while it works on tasks. TechCrunch reports the lab's claim of a narrow
+
+00:06:56.360 --> 00:07:03.820
+win over Gemini 4 Live on a speech-to-speech index. The scores were 86.9 against 86.6.
+
+00:07:03.820 --> 00:07:07.660
+Inkling was also slower to start speaking.
+
+00:07:08.220 --> 00:07:10.620
+The neuron points out what the comparison left out.
+
+00:07:11.140 --> 00:07:16.460
+Google's Gemini Live Duplex 1 scored 90.9, and it wasn't in the lab's chart.
+
+00:07:16.960 --> 00:07:19.220
+That makes the headline claim overstated.
+
+00:07:19.220 --> 00:07:23.540
+The narrow lead holds only against the model the lab chose to show,
+
+00:07:23.880 --> 00:07:28.320
+and nobody has independently verified the benchmark or the model's performance.
+
+00:07:28.320 --> 00:07:35.200
+Where we land, the omitted 90.9 tells you far more than the 0.3-point lead.
+
+00:07:35.780 --> 00:07:40.620
+In full duplex voice, the time before the model first speaks decides whether callers stay.
+
+00:07:41.040 --> 00:07:43.480
+On that measure, Inkling is reported slower.
+
+00:07:44.100 --> 00:07:46.060
+Voice agent startups still gain something.
+
+00:07:46.500 --> 00:07:49.120
+They now have a second real-time model to build on.
+
+00:07:49.580 --> 00:07:54.160
+With scores this close, switching between Gemini Live and Inkling may stay cheap.
+
+00:07:54.640 --> 00:07:56.760
+Others read the same launch quite differently.
+
+00:07:58.320 --> 00:08:07.420
+The AGI forward reading is that one 410 billion model handling voice, video and screen sharing in full duplex is a real step.
+
+00:08:07.420 --> 00:08:11.280
+It moves toward agents that work alongside people live.
+
+00:08:11.900 --> 00:08:15.760
+On that view, arguing over benchmark decimals misses the point.
+
+00:08:18.460 --> 00:08:20.220
+One quick hit to finish.
+
+00:08:20.220 --> 00:08:26.460
+The information reports OpenAI executives discussed filing IPO paperwork by late February,
+
+00:08:26.940 --> 00:08:28.860
+aiming for a listing in early Q2.
+
+00:08:29.420 --> 00:08:33.040
+Q4 revenue is reportedly 42% behind target.
+
+00:08:33.600 --> 00:08:38.220
+The $20 billion round at $1.25 trillion hasn't closed.
+
+00:08:38.780 --> 00:08:42.980
+Some investors already see Anthropix public stock as the safer bet.
+
+00:08:43.460 --> 00:08:45.840
+A listing would put those numbers in public view.
+
+00:08:45.840 --> 00:08:50.920
+A question for any team building on someone else's model.
+
+00:08:51.420 --> 00:08:55.900
+If your provider goes down, what do you fall back to and what does each task cost then?
+
+00:08:56.440 --> 00:08:57.340
+And one to watch.
+
+00:08:57.820 --> 00:09:03.860
+Will the chip location rule require remote disable or only attestation and which chips will it cover?
+
+00:09:04.540 --> 00:09:08.760
+Commerce's draft rule, which Lutnik expects within weeks, should settle it.
+
+00:09:10.420 --> 00:09:12.760
+That's the briefing. Stay with me.
+
+00:09:12.760 --> 00:09:20.880
+Right after this, Bella takes you through today's deep dive on why computer use agents are slow and Skydive's 26 times claim.
+
+00:09:21.440 --> 00:09:28.940
+You can also read it or listen to it on its own on the AI Briefing webpage, where you'll find the written edition in every past episode.
+
+00:09:29.480 --> 00:09:31.020
+The link is in the show notes.
+
+00:09:38.520 --> 00:09:39.540
+Thanks, Michael.
+
+00:09:39.540 --> 00:09:44.300
+This is the AI briefing weekly deep dive for Friday, December 18
+
+00:09:44.300 --> 00:09:49.080
+Why computer use agents are slow and Skydive's 26 times claim
+
+00:09:49.080 --> 00:09:53.860
+I'm Bella, and with me is Michael, whose job this week is to push back
+
+00:09:53.860 --> 00:09:58.500
+Like the briefing, it is written and read by AI from public sources
+
+00:09:58.500 --> 00:10:03.980
+This week, OpenAI launched Skydive
+
+00:10:04.160 --> 00:10:09.520
+It's a mode in the chat GPT and Codex desktop apps for the Mac that works your computer while you talk to it
+
+00:10:09.520 --> 00:10:11.360
+The headline claim is speed.
+
+00:10:12.020 --> 00:10:16.720
+OpenAI says Skydive reacts to a change on screen and clicks 17 times faster than its
+
+00:10:16.720 --> 00:10:18.720
+older computer use feature on the default tier.
+
+00:10:19.320 --> 00:10:21.880
+On the fastest tier, it says 26 times.
+
+00:10:22.480 --> 00:10:28.200
+On a benchmark called OS World 2.1, OpenAI says average task time fell from 11 minutes
+
+00:10:28.200 --> 00:10:28.980
+to around 2.
+
+00:10:30.280 --> 00:10:31.900
+These are OpenAI's own timings.
+
+00:10:33.020 --> 00:10:37.120
+The company calls accuracy similar, but publishes no success rate.
+
+00:10:37.760 --> 00:10:41.900
+Six months ago, being slow was the standard complaint about computer use agents.
+
+00:10:42.540 --> 00:10:45.680
+That slowness limited where computer use agents could be applied,
+
+00:10:46.180 --> 00:10:49.460
+especially in time-sensitive work like rapid content editing,
+
+00:10:49.960 --> 00:10:53.740
+when a task a human could finish in a couple of minutes took the agent tens of minutes.
+
+00:10:54.380 --> 00:10:57.300
+So today, we look at where an agent's time actually goes,
+
+00:10:57.740 --> 00:11:01.380
+which parts can be shrunk safely, and what a faster agent changes.
+
+00:11:03.420 --> 00:11:06.440
+Start with how a computer use agent has worked until now.
+
+00:11:06.440 --> 00:11:10.140
+It takes a screenshot and sends that picture to a vision model.
+
+00:11:10.720 --> 00:11:14.040
+The model works out what is on screen and decides what to do.
+
+00:11:14.520 --> 00:11:16.140
+The agent clicks or types.
+
+00:11:16.720 --> 00:11:19.780
+Then it takes another screenshot to check whether the action worked,
+
+00:11:20.040 --> 00:11:21.220
+and the loop starts again.
+
+00:11:22.440 --> 00:11:25.820
+You might guess the screenshots or the clicks are the slow part.
+
+00:11:26.360 --> 00:11:26.900
+They aren't.
+
+00:11:27.480 --> 00:11:33.560
+A June 2025 academic study called OS World Human timed each stage of Agent S2,
+
+00:11:33.560 --> 00:11:40.780
+a leading open-source agent, on 37 tasks, and compared 16 agents by how many steps they took.
+
+00:11:42.060 --> 00:11:48.940
+Planning and reflection, meaning the model's thinking calls, took 75% to 94% of total task
+
+00:11:48.940 --> 00:11:55.760
+time. Screenshots took a few percent. It gets worse as a task goes on. Every step drags the
+
+00:11:55.760 --> 00:12:00.980
+history of earlier steps into the prompt, so later steps took about three times longer than early
+
+00:12:00.980 --> 00:12:09.100
+ones. The agents also took 1.4 to 2.7 times more steps than a person needed. In one example,
+
+00:12:09.600 --> 00:12:13.500
+an agent spent about 12 minutes changing the line spacing of two paragraphs.
+
+00:12:14.980 --> 00:12:20.420
+Here is an analogy. The old loop is like giving a friend driving directions by text message.
+
+00:12:20.900 --> 00:12:27.140
+They send you a photo, you think, you reply, and you wait for the next photo. Skydive is more like
+
+00:12:27.140 --> 00:12:32.480
+sitting in the passenger seat. According to OpenAI, the audio and video Skydive works from
+
+00:12:32.480 --> 00:12:38.380
+are not stored or used for training, although some summary information may be kept. Your voice goes
+
+00:12:38.380 --> 00:12:44.980
+in directly as audio. The model keeps watching while it acts, and it can start before you finish
+
+00:12:44.980 --> 00:12:52.260
+your sentence. Underneath is a fast streaming model based on GPT 6.1 terra, so the waiting
+
+00:12:52.260 --> 00:12:59.840
+between photos is mostly gone. Some time can't be removed. Latent space notes, in its words,
+
+00:13:00.280 --> 00:13:05.440
+you still have to wait for the app to do its part. So the model's speed is not the whole story.
+
+00:13:06.080 --> 00:13:11.520
+Cutting that check is the easy way to look fast. That is why the accuracy number matters so much.
+
+00:13:13.420 --> 00:13:19.780
+Let's separate what is established from what is claimed. Established. Skydive shipped on the Mac
+
+00:13:19.780 --> 00:13:26.640
+for ChatGPT Pro users outside the European Economic Area, the UK and Switzerland, and
+
+00:13:26.640 --> 00:13:28.860
+for business premium users everywhere.
+
+00:13:29.620 --> 00:13:32.020
+MacStories reported the usage allowances.
+
+00:13:33.240 --> 00:13:41.180
+On the Pro 500 plan, that's 25 hours a week on default, but only 2.7 hours on fastest.
+
+00:13:42.000 --> 00:13:47.860
+MacStories also had a short hands-on and called it the single most impressive AI computer
+
+00:13:47.860 --> 00:13:49.540
+use demo I've ever seen.
+
+00:13:49.780 --> 00:13:55.440
+That was a controlled demo with very limited time, and it gave no error rates.
+
+00:13:57.620 --> 00:14:02.680
+So the 17 times and the 26 times. Who measured those and against what?
+
+00:14:04.360 --> 00:14:18.900
+OpenAI did. What OpenAI measured was Skydive's response time, and the baseline is its existing ChatGPT computer use feature running the same model, GPT 6.1 Tera, on the fast tier.
+
+00:14:19.680 --> 00:14:21.800
+Using the same model is a fair control.
+
+00:14:22.300 --> 00:14:27.060
+But this is a reaction time measure, Michael, not a measure of finishing tasks.
+
+00:14:28.720 --> 00:14:31.920
+The 11 minutes down to 2 is a task measure, though.
+
+00:14:32.360 --> 00:14:33.300
+Doesn't that one hold?
+
+00:14:35.180 --> 00:14:36.680
+That's the weakest step.
+
+00:14:37.320 --> 00:14:42.680
+OS World 2.1 from XLANG Lab has 108 long workflows.
+
+00:14:42.680 --> 00:14:50.380
+According to Snorkel, a task takes a human about 1.6 hours, and an agent needs over 250 steps.
+
+00:14:50.980 --> 00:14:56.260
+A task passes only if every checkpoint passes, and the benchmark doesn't score time.
+
+00:14:56.900 --> 00:15:02.680
+The best binary pass rate on the OS World 2.0 leaderboard is 44.3%.
+
+00:15:03.360 --> 00:15:11.420
+OpenAI says only that accuracy was similar, and doesn't say whether failed runs count in the 2-minute average.
+
+00:15:11.420 --> 00:15:14.980
+An agent that gives up early also looks fast.
+
+00:15:17.120 --> 00:15:19.220
+Has anyone outside OpenAI tested it?
+
+00:15:20.920 --> 00:15:22.940
+Only anecdotes so far.
+
+00:15:23.540 --> 00:15:25.800
+Val's AI streamed it playing Minecraft.
+
+00:15:26.480 --> 00:15:29.840
+In a live Thirst AI session, the results were mixed.
+
+00:15:30.460 --> 00:15:36.420
+Asked to win at GeoGuessr, it opened Google, and it first flagged the wrong speaker's filler words.
+
+00:15:36.420 --> 00:15:44.720
+To be fair, the design removes a bottleneck that independent researchers had already measured, so a big speed-up is plausible.
+
+00:15:47.000 --> 00:15:51.760
+Fair enough. The mechanism holds up, even if no one has audited the numbers yet.
+
+00:15:53.420 --> 00:15:55.780
+Start with the AGI forward reading.
+
+00:15:56.380 --> 00:16:00.420
+One OpenAI researcher posted that computer use is effectively solved.
+
+00:16:01.600 --> 00:16:03.700
+The strongest version goes like this.
+
+00:16:03.700 --> 00:16:09.400
+Latency was the last practical barrier. Accuracy improves with every model
+
+00:16:09.400 --> 00:16:14.520
+generation and once agents are fast enough every graphical interface works
+
+00:16:14.520 --> 00:16:17.640
+like an IPI.
+
+00:16:17.640 --> 00:16:21.920
+And the realist reading on the same facts.
+
+00:16:21.920 --> 00:16:26.340
+The best published pass rate on the hardest public benchmark is still under
+
+00:16:26.340 --> 00:16:32.540
+half. Speed doesn't fix errors. It multiplies them. A small error rate per
+
+00:16:32.540 --> 00:16:37.420
+action adds up over hundreds of actions and at full speed it adds up before a
+
+00:16:37.420 --> 00:16:42.780
+person looks back at the screen on this view the hard part is still judgment not
+
+00:16:42.780 --> 00:16:50.380
+reflexes where does the market land and does policy come into it
+
+00:16:50.380 --> 00:16:54.720
+for the market this pressures RPA vendors and integration startups
+
+00:16:54.720 --> 00:17:00.460
+especially for software that has no IPI but it's sold through consumer plans with
+
+00:17:00.460 --> 00:17:06.460
+weekly hour limits, not an enterprise service guarantee. On policy Europe, the
+
+00:17:06.460 --> 00:17:12.360
+UK and Switzerland are excluded at launch. The accessibility demo, a comedian
+
+00:17:12.360 --> 00:17:17.460
+editing video by voice after an injury, shows real value that no benchmark
+
+00:17:17.460 --> 00:17:19.960
+captures.
+
+00:17:19.960 --> 00:17:24.960
+Our read is that latency is the right thing to attack. The streaming design goes
+
+00:17:24.960 --> 00:17:29.580
+after the real bottleneck, the waiting between perception and action, and not the
+
+00:17:29.580 --> 00:17:34.760
+parts that were already cheap. That makes the direction of OpenAI's claim believable even
+
+00:17:34.760 --> 00:17:40.920
+before anyone outside checks the numbers. Without an error rate, though, the 11 to 2 minute drop is
+
+00:17:40.920 --> 00:17:47.620
+a demo result, not a production number. For builders, a startup whose only product is the
+
+00:17:47.620 --> 00:17:52.740
+screenshot loop on top of someone else's model now competes with that model's maker, who has put
+
+00:17:52.740 --> 00:17:58.120
+the loop inside a desktop app. The more defensible ground is everything around the clicks, checking
+
+00:17:58.120 --> 00:18:04.020
+results in a specific domain, permissions, audit trails, undo, and knowing when to stop.
+
+00:18:04.620 --> 00:18:10.240
+Cost to serve is the second signal. The usage allowances suggest the fastest tier uses up a
+
+00:18:10.240 --> 00:18:17.540
+budget about 10 times faster than default. Speed costs real compute. Security is the third.
+
+00:18:18.100 --> 00:18:24.200
+At 300 clicks a minute, a person can't approve each action. An agent that reads untrusted text
+
+00:18:24.200 --> 00:18:30.220
+on screen and can act on it is open to prompt injection. In diligence, one question worth
+
+00:18:30.220 --> 00:18:34.620
+asking might be, what is your error rate per task at the speed you plan to run,
+
+00:18:34.940 --> 00:18:37.320
+and how do you catch a bad action before it lands?
+
+00:18:39.160 --> 00:18:46.420
+Three things would settle this. First, a verified OS World 2.1 run on the official leaderboard,
+
+00:18:46.800 --> 00:18:51.880
+which needs maintainers to schedule and check it, reporting success rate and time together.
+
+00:18:52.560 --> 00:18:55.760
+It should also say whether failed attempts count toward the average.
+
+00:18:57.360 --> 00:19:03.260
+Second, independent measurements of response time and error rates from groups that don't sell the product,
+
+00:19:03.780 --> 00:19:08.360
+using the same efficiency scoring the OS World Human Researchers proposed.
+
+00:19:09.800 --> 00:19:13.160
+Third, how Skydive behaves when it reaches more users.
+
+00:19:13.840 --> 00:19:18.960
+OpenAI says Windows, Europe and the UK are coming soon, but gives no date.
+
+00:19:19.660 --> 00:19:23.540
+Watch for the first public prompt injection attack against a real-time agent,
+
+00:19:24.000 --> 00:19:29.020
+and for whether OpenAI offers this loop to developers through an IPI with a price per hour.
+
+00:19:29.620 --> 00:19:32.300
+That price is what a startup's margins would depend on.
+
+00:19:34.100 --> 00:19:37.120
+That's the deep dive and today's AI briefing.
+
+00:19:37.860 --> 00:19:39.860
+Every source is linked in the show notes,
+
+00:19:39.860 --> 00:19:43.080
+and the AI briefing webpage has the written edition,
+
+00:19:43.540 --> 00:19:45.880
+this deep dive and every past episode.
+
+00:19:46.500 --> 00:19:48.280
+The daily briefing is back tomorrow.
+
+00:19:48.960 --> 00:20:18.940
+Thank you.

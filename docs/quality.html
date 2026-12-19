@@ -1,0 +1,273 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Briefing · Quality</title><link rel="stylesheet" href="../style.css"><meta name="description" content="Slowly, then fast. Every morning. A daily briefing on AI for early-stage investors: what happened, what holds up, and what it means."><meta property="og:title" content="AI Briefing · Quality"><meta property="og:description" content="Slowly, then fast. Every morning. A daily briefing on AI for early-stage investors: what happened, what holds up, and what it means."><meta property="og:image" content="https://sgwoods.github.io/ai-briefing/steven-woods.jpg"><meta name="theme-color" content="#3e7e8a"><link rel="alternate" type="application/rss+xml" title="AI Briefing" href="../feed.xml"></head><body><header class="mast"><div class="in"><img class="au" src="../steven-woods.jpg" alt="Steven Woods" width="52" height="52"><div><a class="wm" href="../index.html">AI Briefing</a><div class="tg">Slowly, then fast. Every morning.</div></div><a class="home" href="https://sgwoods.github.io/public/index.html">Steven Woods · public projects ↗</a></div><div class="wave" aria-hidden="true"><i style="height:20px"></i><i style="height:18px"></i><i style="height:20px"></i><i style="height:18px"></i><i style="height:15px"></i><i style="height:20px"></i><i style="height:5px"></i><i style="height:20px"></i><i style="height:5px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:15px"></i><i style="height:8px"></i><i style="height:20px"></i><i style="height:20px"></i><i style="height:15px"></i><i style="height:12px"></i><i style="height:15px"></i><i style="height:5px"></i><i style="height:18px"></i><i style="height:5px"></i><i style="height:8px"></i><i style="height:12px"></i><i style="height:15px"></i><i style="height:18px"></i><i style="height:12px"></i><i style="height:15px"></i><i style="height:8px"></i><i style="height:5px"></i><i style="height:15px"></i><i style="height:18px"></i><i style="height:18px"></i><i style="height:5px"></i><i style="height:20px"></i><i style="height:8px"></i><i style="height:5px"></i><i style="height:18px"></i><i style="height:5px"></i><i style="height:20px"></i><i style="height:12px"></i><i style="height:8px"></i><i style="height:5px"></i><i style="height:20px"></i><i style="height:20px"></i><i style="height:8px"></i><i style="height:12px"></i><i style="height:12px"></i><i style="height:20px"></i><i style="height:12px"></i><i style="height:5px"></i><i style="height:12px"></i><i style="height:8px"></i><i style="height:5px"></i><i style="height:8px"></i><i style="height:5px"></i><i style="height:18px"></i><i style="height:8px"></i><i style="height:15px"></i><i style="height:18px"></i><i style="height:5px"></i></div></header><main><p class="small muted">Running v0.2.70-beta · this page last changed 2026-12-15 · <a href="index.html">All docs</a></p><div class="doc"><h1>Quality: how it is measured, evaluated and compared</h1>
+<p>Quality is checked in four rings, each slower and wider than the one before:</p>
+<ol>
+<li><strong>Gates in the run</strong> change the edition before it goes out (cut, rewrite, split, trim), or hold it.</li>
+<li><strong>The daily scorecard</strong> measures what the gates left in the edition that was sent, against fixed targets.</li>
+<li><strong>Readers</strong> answer with ratings, replies, clicks and plays.</li>
+<li><strong>The weekly critic</strong> scores a week of editions against ten benchmark shows with a fixed rubric and proposes
+   what to change; the owner picks, and the next week's scores show whether it worked.</li>
+</ol>
+<p>Every number below is measured by code from files the run already wrote, except the critic's scores and the
+reader triage, which are model judgements and say so. Nothing here changes the owner's lens files.</p>
+<h2>1. Gates in the run (before anything is sent)</h2>
+<p>In run order. Details and history: <a href="fact-checking.html">Fact checking</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Gate</th>
+<th>What it does</th>
+<th>Module</th>
+<th>Off switch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Evidence check</td>
+<td>every Must read gets a verdict from the article text (holds, mixed, overstated, unsupported, unverified, or a refined label)</td>
+<td><code>stages.py</code>, <code>editorial.py</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Selection guards</td>
+<td>Claude picks the stories; code demotes a pick that is ungrounded, sponsored, a homepage or over a source's cap</td>
+<td><code>selection.py</code></td>
+<td><code>analysis.claude_selects</code></td>
+</tr>
+<tr>
+<td>Written pass</td>
+<td>sentences over 35 words split at a safe boundary; links linted; the 1,500-word cap held on the saved text (In brief, then Worth knowing, then Money and Open questions; never Must read or the top section)</td>
+<td><code>written.py</code>, <code>tighten.py</code></td>
+<td><code>analysis.max_words</code> sets the cap</td>
+</tr>
+<tr>
+<td>Figure trace and search</td>
+<td>every figure traced to its sources, searched for before it is cut</td>
+<td><code>factcheck.py</code>, <code>factsearch.py</code>, <code>numbers.py</code></td>
+<td><code>factcheck.search</code></td>
+</tr>
+<tr>
+<td>First lines</td>
+<td>the day in brief, Top of mind, deep-dive summaries and "Why today" checked against the body</td>
+<td><code>consistency.py</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Pre-send check</td>
+<td>up to 24 factual sentences re-checked against their sources; a fix is kept only when a second model confirms it</td>
+<td><code>audit.py</code></td>
+<td><code>analysis.presend_check</code></td>
+</tr>
+<tr>
+<td>Deep-dive check</td>
+<td>the script checked turn by turn before it is recorded</td>
+<td><code>audit.py</code>, <code>deepdive.py</code></td>
+<td><code>deepdive.fact_check</code></td>
+</tr>
+<tr>
+<td>Fidelity gate</td>
+<td>a quote or figure still in no source is cut (a headline or bold lead loses the figure)</td>
+<td><code>fidelity.py</code></td>
+<td><code>analysis.fidelity_gate</code></td>
+</tr>
+<tr>
+<td>Headline check</td>
+<td>a Must read headline or summary line that states what its own evidence check disputes is rewritten and checked again</td>
+<td><code>headcheck.py</code></td>
+<td><code>analysis.headline_check</code></td>
+</tr>
+<tr>
+<td>Opening check</td>
+<td>when fewer than half the Must reads name an opening (who gains, a category, a cost that falls), the local model writes a For early-stage line for up to 2 that don't (3 calls at most); kept only if it names one and adds no figure or name; proposed in the audit only until <code>opportunity_apply</code> is set</td>
+<td><code>opportunity.py</code></td>
+<td><code>analysis.opportunity_check</code>, <code>opportunity_target</code>, <code>opportunity_apply</code></td>
+</tr>
+<tr>
+<td>Spoken script</td>
+<td>paragraphs of at most ~90 words at the beats; the cold open a teaser, never a verdict; stock phrases of the last 7 scripts named to the writer as phrases to avoid</td>
+<td><code>scriptcraft.py</code>, <code>audio.py</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Speech</td>
+<td>prices, ranges, model names and acronyms normalised; tokens the voice may garble linted; verified pronunciations added before voicing</td>
+<td><code>speech.py</code>, <code>pronauto.py</code></td>
+<td><code>pronunciation.auto</code></td>
+</tr>
+<tr>
+<td>Episode floor</td>
+<td>a script with no story section is not voiced; the written edition still goes, the podcast is held with an alert</td>
+<td><code>audio.py</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Privacy gate</td>
+<td>private names, addresses, personal links and credentials never leave; the one check that blocks</td>
+<td><code>stages.py</code>, <code>links.py</code>, <code>mailer.py</code>, <code>publish.py</code></td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>Each gate logs what it did (<code>data/audit/&amp;lt;day&gt;-*.json</code>, the run record) and, except privacy, never stops the send:
+the rule is to cut what can't be traced and ship.</p>
+<p>After the 05:00 build, the <strong>08:00 morning check</strong> (<code>morning.py</code>) makes sure the edition exists (and rebuilds it from
+the archive if the run hung or died), then asks whether news since 05:00 would change the lead or the top three; if
+so, the edition is rebuilt before the takes cutoff. After the send, the <strong>listen check</strong> (<code>listen.py</code>) transcribes
+the published episode with Whisper and compares it with its script: a section not heard sends an alert, and names
+heard differently become pronunciation candidates.</p>
+<p><strong>Before a code change ships</strong>, the soak rebuilds today's edition with the new code and compares it with what went
+out (<code>compare.py</code>: sections, story counts, words, links, the evidence mix, fact-check counts, audio minutes, the
+privacy scan); a compare that needs review stops the ship. The nightly rehearsal does the same at 00:30
+(<a href="architecture.html">Architecture</a>, Releases).</p>
+<h2>2. The daily scorecard</h2>
+<p><code>./np quality [DAY|all]</code> writes <code>data/quality/&amp;lt;day&gt;.json</code> and a table; the dashboard's Quality page shows it by day,
+with trends. It runs after the send, from files only, and measures the edition that went out (<code>quality.py</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Privacy gate</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>Personal links in copy</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Written words</td>
+<td>900–1,300 (cap 1,500)</td>
+</tr>
+<tr>
+<td>Must read / Worth knowing / In brief</td>
+<td>≤5 / ≤5 / ≤8</td>
+</tr>
+<tr>
+<td>Must read with a primary source, a report or a hands-on test</td>
+<td>all</td>
+</tr>
+<tr>
+<td>Critiques overstated + unsupported</td>
+<td>15–40% (too few means the critique is soft, too many that selection is)</td>
+</tr>
+<tr>
+<td>Must reads naming an opening (Our read or For early-stage)</td>
+<td>≥50%</td>
+</tr>
+<tr>
+<td>Links to aggregators or social posts</td>
+<td>≤30%</td>
+</tr>
+<tr>
+<td>Quotes not found in sources (left in the sent edition)</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Directive phrasing ("Ask…", "Stop…", "Treat…")</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Episode length</td>
+<td>about 10 min (7–12)</td>
+</tr>
+<tr>
+<td>Script sections rewritten or left out</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Numbers that don't add up</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Figures in no source (left in the sent edition)</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Headlines and summaries against their own evidence check</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Written sentences over 35 words, line by line</td>
+<td>≤10%</td>
+</tr>
+<tr>
+<td>Empty, unlinked or duplicate links</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Stock phrases repeated from the last 7 scripts</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>What the gates cut is kept beside what they left (quotes cut, figures cut, headlines fixed), so a quiet day and a
+day of heavy cutting look different.</p>
+<p><strong>Craft</strong> (<code>craft.py</code>) is measured the same way for our editions and for the benchmark newsletters that arrive in
+the briefing's mailbox, so ours can be read against the field's medians (<code>craft.field</code>, the last 14 days): spoken
+pace (target 145–165 words a minute), words per paragraph and the share over 110, sentence length and the share
+over 35 words, repeated four-word phrases, stock filler per 1,000 words, and reading grade. The daily craft checks
+(long paragraphs and sentences, repeats, pace) sit on the scorecard apart from the pass count, so the trend of
+passed checks stays comparable across the months.</p>
+<h2>3. Readers</h2>
+<ul>
+<li><strong>Ratings:</strong> one-click stars in the email (with a confirm page, so link scanners can't vote) and on the site,
+  replies that start with a number, and the owner's own rating from the dashboard or <code>./np quality rate DAY SCORE</code>.
+  Anonymous site stars are reported apart (<a href="#">Feedback</a>).</li>
+<li><strong>Replies:</strong> fetched, tidied (copies and the owner's own takes set aside) and triaged by Claude every day into a
+  kind, a severity, a summary and a next step; the dashboard's Feedback page is the queue.</li>
+<li><strong>Usage:</strong> emails sent, subscribers joined, left and not yet confirmed, Slack reactions and replies on the bot's
+  posts, site views and audio plays (GoatCounter, split by <code>utm_source</code>: email, Slack, podcast, other) and podcast
+  downloads (OP3). The dashboard's <strong>Readers</strong> page shows the last 7 days beside the 7 before; a strip at the top of
+  Today shows the same.</li>
+<li><strong>Not relevant marks</strong> on watchlist mentions and deep-dive suggestions, with the owner's reasons
+  (<a href="deep-dives.html">Deep dives</a>).</li>
+</ul>
+<h2>4. The weekly critic and report</h2>
+<p>Every Saturday a Claude session scores the latest episode or issue of ten benchmark shows and our past seven
+editions with one rubric of ten weighted characteristics (content selection 18, accuracy 15, depth 14, timeliness
+10, structure 10, opinion 9, distinctiveness 7, production 6, writing 6, tone 5), plus the craft judgements
+(delivery, paragraphs, focus, clarity, repetition) beside the measured craft numbers. It names five strengths and
+ten suggestions ranked by expected effect, each with evidence and options. The owner's private email carries the
+score, rank, charts, trend, what shipped since the last critic, the week's numbers from section 3, the scorecard's
+misses, sources dead all week and the pronunciation review. Method, rubric and limits: <a href="critic.html">The critic</a>.</p>
+<p>Suggestions are tracked week to week in three places: the email's "what shipped" list (the release notes since the
+previous critic), the next critic's own read of whether last week's suggestions landed, and, for a larger push, a
+plan with a status line per item in docs/plans/. A weekly review from local files (<code>./np review weekly</code>,
+<code>review.py</code>) reads a week of editions side by side for what one day can't show, such as two days disagreeing.</p>
+<h3>The daily mini-critic (12-15)</h3>
+<p>The scorecard line "Mini-critic (daily)" is the weekly critic's rubric applied to one edition by the local model, within
+minutes of the send (<code>pipeline/minicritic.py</code>, <code>data/minicritic/DAY.json</code>). It is informational: it is not one of the
+passed/total checks and nothing waits on it. Use it to judge a change the same day: read the difference between two
+editions against its noise (CRITIC.md), not the absolute number. The mini-critic is for comparing two editions (dev vs production, before vs after a change) on depth, accuracy, writing and structure. It does not judge selection, opinion, tone or distinctiveness; the weekly critic stays the measure for those. <code>./np staging compare</code> prints it for production and dev.</p>
+<h2>The current goal: the quality push (12-15)</h2>
+<p>The 12-12 critic scored us 56.0/100, 11th of 12, and no edition that month had passed every scorecard check
+(misses led by written words, overstated critiques, figures in no source and quotes not found). The targets
+(docs/plans/quality-push-2026-12.md):</p>
+<ul>
+<li>the critic's overall score 65+ by the 01-02 critic and 70 by 01-16; timeliness 7+, accuracy 7+, production 6+;</li>
+<li>every scorecard check passing on 5 of 7 days by 12-26;</li>
+<li>every miss measured by a scorecard check, so progress shows daily, not weekly.</li>
+</ul>
+<p>The work: the missing-edition watchdog and fetch clocks (timeliness), the fidelity gate and headline check
+(accuracy), the paragraph splitter, teaser and stock-phrase rotation and the normaliser (spoken craft), and the word
+cap, sentence splits, link lint and the deep-dive hook date (written craft). Two items wait for the owner's decision:
+sending at build time rather than after the takes cutoff, and the voice speed.</p>
+<h2>How to read a bad day</h2>
+<ol>
+<li><strong>Did it go out, and on time?</strong> The status board (<code>./np health</code>, Home) and the run record (<code>data/runs.jsonl</code>,
+   <code>logs/last-report.md</code>): a stage that failed, the fetch budget's skipped sources, a network outage, Claude
+   unavailable (the edition is then written without Claude's selection and editorial), a held podcast.</li>
+<li><strong>What did the gates do?</strong> <code>data/audit/&amp;lt;day&gt;-presend.json</code>, <code>-fidelity.json</code>, <code>-headcheck.json</code>, <code>-opportunity.json</code> and the run log:
+   many cuts mean thin sources or a careless draft; a high "left" count means a gate didn't run or couldn't fix it.</li>
+<li><strong>Which checks missed?</strong> <code>./np quality DAY</code>: word count and long sentences point at the written pass; critique
+   share and grounding at selection and sources; untraced figures and quotes at the draft against its sources.</li>
+<li><strong>Was it the news or the pipeline?</strong> Compare with the day before and the field (Quality page trends, craft
+   medians). A quiet news day can miss the word floor honestly.</li>
+<li><strong>Did readers notice?</strong> The day's ratings and triaged replies; the listen check's coverage for the podcast.</li>
+<li><strong>Fix where it belongs.</strong> A wrong shipped fact gets a visible correction (<code>./np correct DAY "note"</code>); a recurring
+   miss becomes a test and a check first, then a code change through a release; a source problem goes to the yield
+   report and the owner's source files, which only the owner decides.</li>
+</ol></div></main><script src="../share.js"></script><footer><span class="tagl">Slowly, then fast. Every morning. For early-stage investors · Curated by Steven Woods</span>Analysis is machine-generated from public sources (every claim links to its source); "Steven's take" is personal opinion. <a href="../index.html#email">Subscribe by email</a> · <a href="../index.html#listen">Add the podcast</a> · <a href="../feed.xml">RSS</a> · <a href="../podcast.xml">Podcast feed</a> · <a href="../deepdive.xml">Deep-dive feed</a><br><span class="small"><a href="../releases/index.html">v0.2 beta</a> · <a href="../docs/index.html">Docs</a> · <a href="../calls/index.html">Calls we made</a> · <a href="../accuracy/index.html">Accuracy</a> · <a href="https://github.com/sgwoods/news-pipeline">Code</a> · <a href="https://sgwoods.github.io/public/index.html">Steven Woods · public projects</a></span></footer><script data-goatcounter="https://ai-newsletter.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
