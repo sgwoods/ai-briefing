@@ -1,0 +1,661 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+On today's AI briefing, we think this extends yesterday's miss in the wrong direction.
+
+00:00:09.240 --> 00:00:15.600
+Named buyers are now cutting, and 1% monthly customer growth is not the demand surge that
+
+00:00:15.600 --> 00:00:23.940
+pays for this build-out. This is the AI briefing for Sunday, December 13. I'm Michael. Like
+
+00:00:23.940 --> 00:00:30.500
+everything here, this briefing is written and read by AI from public sources. Today, two stories
+
+00:00:30.500 --> 00:00:36.560
+we've been following take a turn. OpenAI missed most of its November revenue targets. Enterprise
+
+00:00:36.560 --> 00:00:43.220
+sales came in 42% short, and named customers like GitHub and Jane Street are spending less.
+
+00:00:43.740 --> 00:00:47.880
+That matters because enterprise is where the margins were supposed to come from.
+
+00:00:47.880 --> 00:00:53.260
+Our second story is about safety staff who left Anthropic and OpenAI.
+
+00:00:53.840 --> 00:00:58.180
+They have joined a group backing a California bill, SB27.
+
+00:00:58.840 --> 00:01:04.380
+It would let the state limit compute for frontier research, including self-improving systems.
+
+00:01:05.000 --> 00:01:11.620
+We'll take those two main stories first, then a few quick hits, and finish with a question to carry into the week.
+
+00:01:13.520 --> 00:01:15.380
+First, Stephen's take on the day.
+
+00:01:15.980 --> 00:01:18.480
+Measurable value will win the day in a downturn.
+
+00:01:19.040 --> 00:01:21.460
+More return or less cost always a goal.
+
+00:01:23.520 --> 00:01:25.400
+And Stevens' take on the top of the day.
+
+00:01:26.000 --> 00:01:30.260
+I would believe Musk if he said fire was a viable outdoor heating method.
+
+00:01:33.240 --> 00:01:36.380
+First up, an update on OpenAI's revenue misses.
+
+00:01:36.700 --> 00:01:43.400
+According to TechCrunch, citing a Wall Street Journal report, OpenAI missed most of its November targets.
+
+00:01:43.400 --> 00:01:46.680
+Enterprise sales fell 42% short.
+
+00:01:47.360 --> 00:01:52.780
+Corporate customer growth was 1% month-on-month, while consumer grew 6%.
+
+00:01:52.780 --> 00:01:56.840
+Named customers, GitHub and Jane Street, reduced spending.
+
+00:01:57.660 --> 00:02:01.140
+The figures are specific and attributed but second-hand,
+
+00:02:01.140 --> 00:02:06.400
+and they are misses against undisclosed internal targets, not revenue declines.
+
+00:02:06.980 --> 00:02:10.300
+Still, we think this extends the miss in the wrong direction.
+
+00:02:10.300 --> 00:02:18.040
+Named buyers are now cutting, and 1% monthly customer growth is not the demand surge that pays for this build-out.
+
+00:02:18.640 --> 00:02:25.760
+The question worth asking, are Jane Street and GitHub cutting total AI spend or moving it to other providers?
+
+00:02:26.680 --> 00:02:33.800
+If buyers are trimming a single frontier vendor, startups built on multi-model routing gain leverage.
+
+00:02:35.600 --> 00:02:39.320
+Here's Stephen's take. The writing is on the wall for OpenAI.
+
+00:02:40.300 --> 00:02:49.300
+The second story and the last of the main ones is also an update on California's SB27.
+
+00:02:49.300 --> 00:02:55.300
+TechCrunch reports that two former safety staffers have joined ENCODE, which co-sponsors the bill.
+
+00:02:55.300 --> 00:03:02.300
+They are Gavin Weinberg, formerly of Anthropic, and Jasmine Wang, formerly of OpenAI.
+
+00:03:02.300 --> 00:03:09.300
+The bill would let the state limit compute for frontier research, including recursive self-improvement.
+
+00:03:09.300 --> 00:03:26.600
+It would also impose a waiting period after wait changes, still undefined, before a model is used to advance frontier work. The reporting on who joined and what the bill says is solid. Figures about research inside the labs are advocates' claims, unverified.
+
+00:03:26.600 --> 00:03:34.340
+Our view is that this is regulation drafted ahead of an incident, which cuts against our expectation that rules follow damage.
+
+00:03:34.980 --> 00:03:40.540
+A defined waiting period would give eval and computaudit vendors a buyer required by law.
+
+00:03:41.820 --> 00:03:44.140
+The AGI forward reading goes further.
+
+00:03:44.740 --> 00:03:51.800
+People who left both leading labs want limits now, which suggests they think that loop is closer than outsiders assume.
+
+00:03:53.720 --> 00:03:55.240
+Here's Stephen's take.
+
+00:03:55.780 --> 00:04:01.300
+Regulation will only come in the back of huge catastrophes, and then reactively and narrow.
+
+00:04:04.220 --> 00:04:05.820
+Now three quick ones.
+
+00:04:05.820 --> 00:04:12.860
+From the Saturday before last, WCCF Deck quotes Elon Musk on a split in GPU rental prices.
+
+00:04:13.620 --> 00:04:20.460
+Large, well-networked blocks are getting pricier, while blocks under about 5,000 GP us are getting cheaper.
+
+00:04:21.160 --> 00:04:25.560
+SpaceX wants to rent GB300s already online for Grok inference.
+
+00:04:26.160 --> 00:04:29.360
+That's a sign compute pricing is fragmenting by scale.
+
+00:04:30.260 --> 00:04:34.780
+Second, Xiaomi, the Chinese smartphone and electric vehicle maker,
+
+00:04:35.240 --> 00:04:40.380
+has quietly published a 100,000-hour video language action dataset for training robots.
+
+00:04:40.960 --> 00:04:45.020
+A consumer hardware company is now putting robot training data out at scale,
+
+00:04:45.440 --> 00:04:48.140
+and an update on GPT 6.3.
+
+00:04:48.840 --> 00:04:56.480
+Ethan Mollick reports it rebuilt a never-built 1784 cenotaph for Isaac Newton from drawings, using Blender.
+
+00:04:56.980 --> 00:05:00.980
+He called it a very large improvement, over GPT-6.
+
+00:05:02.180 --> 00:05:04.720
+Our evidence check rates that claim overstated.
+
+00:05:05.200 --> 00:05:07.800
+One striking demo is not a measured gain.
+
+00:05:09.740 --> 00:05:11.460
+Stevens' take on the quick hits.
+
+00:05:11.980 --> 00:05:14.840
+The robots are coming but not humanoid fast now.
+
+00:05:14.840 --> 00:05:19.680
+One question worth asking in diligence this week.
+
+00:05:20.220 --> 00:05:26.820
+Are your enterprise customers' AI budgets growing or being consolidated, and which line does your product replace?
+
+00:05:27.420 --> 00:05:28.360
+And one to watch.
+
+00:05:28.880 --> 00:05:40.840
+Are GitHub and Jane Street cutting AI spend, or switching providers, follow-up reporting, Microsoft's earnings commentary, or rival vendors naming them as customers would settle it?
+
+00:05:42.580 --> 00:05:43.740
+That's the briefing.
+
+00:05:44.400 --> 00:05:45.160
+Stay with me.
+
+00:05:45.600 --> 00:05:50.200
+Right after this, Bella takes you through today's deep dive on video action models.
+
+00:05:50.780 --> 00:05:53.360
+Can image generators run robot hands?
+
+00:05:53.860 --> 00:05:58.120
+You can also read it or listen to it on its own on the AI Briefing webpage,
+
+00:05:58.700 --> 00:06:01.760
+where you'll find the written edition in every past episode.
+
+00:06:02.280 --> 00:06:04.020
+The link is in the show notes.
+
+00:06:11.620 --> 00:06:12.620
+Thanks, Michael.
+
+00:06:12.620 --> 00:06:18.700
+This is the AI briefing deep dive for Sunday, December 13, Video Action Models.
+
+00:06:19.100 --> 00:06:21.400
+Can image generators run robot hands?
+
+00:06:21.900 --> 00:06:22.300
+I'm Bella.
+
+00:06:22.900 --> 00:06:27.020
+Like the briefing, it is written and read by AI from public sources.
+
+00:06:29.800 --> 00:06:34.300
+On December 10, Black Forest Labs said it had bought Mimic Robotics.
+
+00:06:34.900 --> 00:06:39.160
+Black Forest Labs is the German company behind the Flux image and video models.
+
+00:06:39.880 --> 00:06:43.800
+Mimic is a Zurich robotics company spun out of ETH Zurich in 2024.
+
+00:06:44.620 --> 00:06:50.020
+More than 60 Mimic staff move over and will run a new unit called Black Forest Labs Robotics.
+
+00:06:50.480 --> 00:06:53.240
+That brings total headcount to more than 175.
+
+00:06:54.200 --> 00:06:55.800
+The price was not disclosed.
+
+00:06:57.040 --> 00:06:59.740
+Tech, EU reported it as a nine-figure deal,
+
+00:06:59.740 --> 00:07:04.580
+and Black Forest Labs called it the largest acquisition of a robotics startup in Europe.
+
+00:07:05.120 --> 00:07:06.700
+The companies already worked together.
+
+00:07:07.300 --> 00:07:12.200
+In July, they released Flux Mimic, which they say has been tested and deployed at Audi.
+
+00:07:12.980 --> 00:07:15.820
+Mimic also has a published research project with BMW.
+
+00:07:16.700 --> 00:07:19.880
+The bet behind the deal is that a model trained to generate video
+
+00:07:19.880 --> 00:07:21.940
+can also learn to move a robot hand.
+
+00:07:22.500 --> 00:07:24.680
+That claim is the subject of this episode.
+
+00:07:26.640 --> 00:07:29.860
+Most robot learning systems today rely on what are called
+
+00:07:29.860 --> 00:07:32.680
+Vision Language Action Models, or VLAs.
+
+00:07:33.200 --> 00:07:36.580
+You start with a model that has learned from images and text on the web.
+
+00:07:36.700 --> 00:07:40.300
+It knows what a screwdriver is and what the word box means.
+
+00:07:40.940 --> 00:07:43.680
+Then you train it on recordings of robots doing tasks,
+
+00:07:43.900 --> 00:07:45.940
+so it learns to output motor commands.
+
+00:07:46.620 --> 00:07:50.680
+The weakness is that photos and captions say almost nothing about motion.
+
+00:07:52.000 --> 00:07:56.320
+How things slide, deform, or fall has to be learned from robot recordings alone,
+
+00:07:56.760 --> 00:07:58.960
+and those are slow and expensive to collect.
+
+00:07:59.600 --> 00:08:02.980
+A video action model, or VAM, starts somewhere else.
+
+00:08:03.560 --> 00:08:05.060
+Its base is a video generator,
+
+00:08:05.520 --> 00:08:08.740
+trained on huge amounts of footage to predict what happens next in a scene.
+
+00:08:09.380 --> 00:08:11.560
+Mimic's paper uses Cosmos Predict 2,
+
+00:08:11.980 --> 00:08:15.020
+a portrayed video generation backbone, as that base.
+
+00:08:15.600 --> 00:08:17.540
+The robot camera feed goes in,
+
+00:08:17.840 --> 00:08:20.980
+and the video model forms an internal guess about the next moment.
+
+00:08:21.840 --> 00:08:24.580
+A small second network then reads that guess
+
+00:08:24.580 --> 00:08:26.980
+and works out which motor commands would make it come true.
+
+00:08:27.620 --> 00:08:30.700
+Engineers call that second piece an inverse dynamics model.
+
+00:08:31.240 --> 00:08:32.720
+It answers one narrow question,
+
+00:08:32.980 --> 00:08:36.760
+Given where things are now and where they will be next, what movement gets me there?
+
+00:08:37.280 --> 00:08:38.080
+Here is an analogy.
+
+00:08:38.780 --> 00:08:40.900
+Picture two apprentices on an assembly line.
+
+00:08:41.420 --> 00:08:45.200
+The first has read every manual in the plant but has never watched anyone work.
+
+00:08:45.700 --> 00:08:48.560
+You teach them by guiding their hands hundreds of times.
+
+00:08:49.820 --> 00:08:53.000
+The second has watched thousands of hours of people doing the job.
+
+00:08:53.500 --> 00:08:56.460
+They already have a sense of how a cable bends or a box tips.
+
+00:08:56.980 --> 00:09:00.540
+You only need to teach them how their own hands make what they picture actually happen.
+
+00:09:01.120 --> 00:09:03.040
+That second apprentice is the VAM.
+
+00:09:03.760 --> 00:09:06.260
+This is why Mimic describes its data as a pyramid.
+
+00:09:06.900 --> 00:09:10.300
+At the bottom is ordinary video of humans doing physical work,
+
+00:09:10.600 --> 00:09:12.440
+which exists in vast amounts.
+
+00:09:13.100 --> 00:09:16.540
+In the middle are demonstrations recorded with Mimic's wearable glove.
+
+00:09:17.340 --> 00:09:20.460
+At the top is the scarce data from real robots.
+
+00:09:21.160 --> 00:09:23.000
+Mimic's argument, in its own framing,
+
+00:09:23.420 --> 00:09:26.360
+is that a VLA can only train on the top two layers,
+
+00:09:26.720 --> 00:09:27.940
+where actions are recorded.
+
+00:09:28.720 --> 00:09:31.280
+A VAM can also learn from the bottom layer.
+
+00:09:31.920 --> 00:09:36.720
+If that holds, you need far fewer expensive robot hours for each new task.
+
+00:09:38.420 --> 00:09:39.880
+Start with what was measured.
+
+00:09:40.500 --> 00:09:44.880
+The Mimic Video paper was posted in December 2025 by Mimic researchers with
+
+00:09:44.880 --> 00:09:47.460
+ETH Zurich, Microsoft, and UC Berkeley.
+
+00:09:48.140 --> 00:09:50.940
+It is the company's own work, not an outside test.
+
+00:09:50.940 --> 00:09:56.700
+On the Libero simulation benchmark, Mimic Video averaged 93.9% success.
+
+00:09:56.700 --> 00:10:01.920
+A VLA the authors built in the style of physical intelligences Pi 0.5,
+
+00:10:02.340 --> 00:10:05.340
+trained from scratch, scored 85.9.
+
+00:10:06.020 --> 00:10:11.560
+But in their own Libero table, Open VLA OFT averaged 97.1%,
+
+00:10:11.560 --> 00:10:14.720
+and COG VLA averaged 97.4%.
+
+00:10:14.720 --> 00:10:22.000
+On a second simulated benchmark, Mimic Video scored 46.9 against 35.4 for that same VLA.
+
+00:10:22.720 --> 00:10:27.820
+On real hardware, the team ran two tasks with two robot arms fitted with Mimic hands.
+
+00:10:28.500 --> 00:10:32.940
+Mimic video reached 72.0 and 93.0% success.
+
+00:10:34.160 --> 00:10:36.900
+The comparison was a diffusion policy, not a VLA.
+
+00:10:37.540 --> 00:10:40.360
+The headline claim is 10 times better sample efficiency
+
+00:10:40.360 --> 00:10:43.080
+and two times faster convergence than VLAs.
+
+00:10:43.660 --> 00:10:45.140
+The detail behind it is narrower.
+
+00:10:45.740 --> 00:10:49.500
+With one demonstration per task, it still averaged 77%.
+
+00:10:49.500 --> 00:10:52.460
+That result is real, but it comes from a simulator.
+
+00:10:53.140 --> 00:10:54.900
+Outside groups find similar patterns.
+
+00:10:55.620 --> 00:10:59.360
+Cosmos Policy, adapted from the video model Cosmos Predict 2,
+
+00:10:59.780 --> 00:11:03.200
+reports 98.5% average success on Libero.
+
+00:11:03.900 --> 00:11:07.260
+It also reports beating VLAs on a kitchen benchmark
+
+00:11:07.260 --> 00:11:11.040
+while using 50 demonstrations per task where they used 300.
+
+00:11:11.740 --> 00:11:14.280
+Those are NVIDIA's numbers about NVIDIA's model.
+
+00:11:14.820 --> 00:11:15.980
+There is also a counterpoint.
+
+00:11:16.540 --> 00:11:20.680
+A recent paper called Just Action Models separated out the parts of these systems.
+
+00:11:21.440 --> 00:11:24.920
+Its authors found the gain comes from training the model to predict the future,
+
+00:11:25.340 --> 00:11:26.760
+not from generating video.
+
+00:11:27.480 --> 00:11:32.020
+In their words, future supervision improves control without visual generation.
+
+00:11:33.000 --> 00:11:37.640
+If that holds, a VLA trained with the same objective could close the gap.
+
+00:11:38.140 --> 00:11:39.940
+Now what is claimed but not shown?
+
+00:11:40.680 --> 00:11:45.000
+Mimic says Flux Mimic can be fine-tuned with as little as 30 minutes of robot data
+
+00:11:45.000 --> 00:11:48.300
+against 30 or more hours for conventional pipelines.
+
+00:11:49.020 --> 00:11:51.760
+We found no published numbers for any outie task,
+
+00:11:52.180 --> 00:11:55.620
+no success rates, cycle times, or intervention counts.
+
+00:11:56.880 --> 00:12:01.820
+Black Forest Labs also says a Mimic model ranks first among real-time models
+
+00:12:01.820 --> 00:12:05.920
+on NVIDIA's RoboLab benchmark, but gave no scores.
+
+00:12:06.700 --> 00:12:08.980
+Mimic's paper reports no latency figures,
+
+00:12:09.420 --> 00:12:12.980
+and its authors say the model is limited to one fixed camera view.
+
+00:12:15.000 --> 00:12:17.040
+The same facts support different readings.
+
+00:12:17.620 --> 00:12:19.660
+The AGI forward reading goes like this.
+
+00:12:20.160 --> 00:12:23.160
+Video is the largest record of physical behavior that exists.
+
+00:12:23.660 --> 00:12:26.400
+A model that learns to predict it picks up physics for free.
+
+00:12:27.040 --> 00:12:30.640
+Robot data then only has to teach the last step, from picture to motion.
+
+00:12:31.320 --> 00:12:35.400
+On this view, whoever owns the best video model owns the best robot brain.
+
+00:12:36.000 --> 00:12:39.660
+Black Forest Labs, Runway, and NVIDIA all moving the same way
+
+00:12:39.660 --> 00:12:41.040
+is the market confirming it.
+
+00:12:41.040 --> 00:12:43.220
+The A realist reading is cooler.
+
+00:12:43.220 --> 00:12:48.640
+The simulation benchmarks are close to their ceiling, so a few points mean little.
+
+00:12:49.180 --> 00:12:52.140
+The real-world evidence is two tasks with one camera,
+
+00:12:52.660 --> 00:12:56.380
+and the separation study suggests the advantage comes from a training objective,
+
+00:12:56.860 --> 00:12:58.720
+not from video generation itself.
+
+00:12:59.500 --> 00:13:02.440
+Factories pay for reliability over thousands of cycles,
+
+00:13:02.820 --> 00:13:04.500
+and nobody has published that yet.
+
+00:13:05.000 --> 00:13:07.080
+The market reading looks at the deal itself.
+
+00:13:07.680 --> 00:13:10.440
+Image generation is crowded, and prices are falling.
+
+00:13:10.440 --> 00:13:15.720
+Robotics gives an image lab a new market where the buyer pays for outcomes.
+
+00:13:16.480 --> 00:13:21.160
+Black Forest Labs says its new robotics division will deploy complete end-to-end
+
+00:13:21.160 --> 00:13:23.060
+robotic systems for manufacturers.
+
+00:13:23.840 --> 00:13:29.360
+It will also license models through open weights, an IPI and closed enterprise versions.
+
+00:13:30.140 --> 00:13:31.760
+Runway has made a similar move,
+
+00:13:32.180 --> 00:13:36.580
+releasing Praxis 1 with open weights under the Apache 2.0 license.
+
+00:13:37.400 --> 00:13:40.560
+When two video labs give their robot models away,
+
+00:13:41.000 --> 00:13:44.160
+the model layer is starting to look like something you get for free,
+
+00:13:44.560 --> 00:13:45.700
+not something you sell.
+
+00:13:47.500 --> 00:13:51.120
+Our read is that this deal says more about where value sits in robotics
+
+00:13:51.120 --> 00:13:53.040
+than about which architecture wins.
+
+00:13:53.720 --> 00:13:57.720
+A lab with a frontier video model needed a team that already had hands,
+
+00:13:58.140 --> 00:14:00.520
+data collection gloves, and a factory customer.
+
+00:14:00.940 --> 00:14:03.920
+That points to the hard-to-copy assets being hardware,
+
+00:14:03.920 --> 00:14:08.160
+deployment access and proprietary task data, not a model checkpoint.
+
+00:14:08.900 --> 00:14:12.160
+For seed and series A companies, this cuts two ways.
+
+00:14:12.960 --> 00:14:18.040
+A startup whose pitch is a general robot foundation model now competes with open
+
+00:14:18.040 --> 00:14:20.740
+weights from labs with far bigger video budgets.
+
+00:14:21.400 --> 00:14:25.940
+A startup that owns a task, a customer, and the data from deployment looks more
+
+00:14:25.940 --> 00:14:28.300
+valuable and more likely to be acquired.
+
+00:14:28.300 --> 00:14:34.260
+If the 30-minute fine-tuning claim holds, the cost of each new deployment falls sharply.
+
+00:14:34.880 --> 00:14:38.040
+That would make integration speed matter more than model training.
+
+00:14:39.480 --> 00:14:44.700
+Running a video model on every control step may cost more to serve, and nobody has published
+
+00:14:44.700 --> 00:14:46.020
+latency for these models.
+
+00:14:46.740 --> 00:14:48.860
+One question worth exploring in diligence.
+
+00:14:49.620 --> 00:14:54.500
+On the customer's actual task, what success rate and intervention rate does the system
+
+00:14:54.500 --> 00:14:59.740
+reach, with how many hours of demonstrations, and how does that compare with an open video
+
+00:14:59.740 --> 00:15:06.460
+action baseline trained on the same data? Three things would settle this. The first
+
+00:15:06.460 --> 00:15:11.840
+is outie task data. Success rates, cycle times, and human interventions over weeks of production
+
+00:15:11.840 --> 00:15:16.720
+would tell us more than any benchmark. Black Forest Labs is now responsible for production
+
+00:15:16.720 --> 00:15:21.860
+performance, so customers should see those numbers even if the public does not. The second
+
+00:15:21.860 --> 00:15:26.620
+is a fair head-to-head. We would want a VLA trained with the same future prediction objective,
+
+00:15:27.020 --> 00:15:32.160
+compared with a VAM on the same real tasks with the same data. The third is uptake.
+
+00:15:33.420 --> 00:15:39.360
+Black Forest Labs promises open-weight world action models. If outside robotics companies
+
+00:15:39.360 --> 00:15:44.340
+adopt them in the next two or three quarters and publish results, the video-first approach
+
+00:15:44.340 --> 00:15:49.360
+gains real support. If they don't, it stays a promising research result.
+
+00:15:49.360 --> 00:15:54.200
+That's the deep dive and today's AI briefing
+
+00:15:54.200 --> 00:15:56.940
+Every source is linked in the show notes
+
+00:15:56.940 --> 00:16:00.140
+And the AI briefing webpage has the written edition
+
+00:16:00.140 --> 00:16:02.980
+This deep dive and every past episode
+
+00:16:02.980 --> 00:16:05.400
+The daily briefing is back tomorrow

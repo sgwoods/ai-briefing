@@ -1,0 +1,304 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.920
+On today's AI briefing, Google says a new AI model helped its Chrome team find 140 chromium
+
+00:00:10.920 --> 00:00:17.700
+vulnerabilities nobody knew existed. The question is whether anyone outside Google can confirm it.
+
+00:00:19.320 --> 00:00:25.760
+This is the AI briefing for Thursday, December 17. I'm Michael. Like everything here,
+
+00:00:25.760 --> 00:00:32.160
+this briefing is written and read by AI from public sources. Today, a security model from
+
+00:00:32.160 --> 00:00:38.740
+Google sworn testimony about two frontier labs, a record year for robotics money, and a legal
+
+00:00:38.740 --> 00:00:45.960
+software company posting big AI numbers. Google has launched Gemini Titanium, a model built for
+
+00:00:45.960 --> 00:00:54.240
+cybersecurity work. It says its Chrome team used it to find 140 previously unknown Chromium
+
+00:00:54.240 --> 00:01:01.900
+vulnerabilities. Former researchers at OpenAI and Anthropic have given sworn statements alleging
+
+00:01:01.900 --> 00:01:07.820
+their labs loosened security and safety standards to keep pace with rivals. That could turn lab
+
+00:01:07.820 --> 00:01:14.320
+safety into a legal question, and robotics venture funding is on pace to pass $60 billion this year,
+
+00:01:14.800 --> 00:01:23.080
+nearly three times 2025, even as exits lag. After the main stories, a couple of short ones on AI-driven
+
+00:01:23.080 --> 00:01:29.440
+attacks that knocked real services offline.
+
+00:01:29.440 --> 00:01:32.200
+First Story Google's New Security Model
+
+00:01:32.200 --> 00:01:37.700
+TechCrunch reports that Google has launched Gemini Titanium, developed with Wiz.
+
+00:01:37.700 --> 00:01:43.340
+Google describes it as the first Gemini model trained specifically to analyze malware, investigate
+
+00:01:43.340 --> 00:01:47.460
+security incidents, and test the defenses of AI systems.
+
+00:01:47.460 --> 00:01:49.800
+It is not generally available.
+
+00:01:49.800 --> 00:01:55.440
+approved partners get access through a new tier called Fairwind Beacon. The headline
+
+00:01:55.440 --> 00:02:01.040
+number comes from Chrome. Google says its Chrome team paired titanium with
+
+00:02:01.040 --> 00:02:08.900
+CodeMender and found 140 previously unknown Chromium vulnerabilities. Google also reports
+
+00:02:08.900 --> 00:02:18.120
+a leading 63.5% on ExploitBench Plus. How solid is all this? It's mixed. The vulnerability
+
+00:02:18.120 --> 00:02:23.900
+count, the benchmark result and the claim to lead the field all come from Google itself.
+
+00:02:23.900 --> 00:02:29.000
+Nobody outside has verified them, and the baselines against competing models aren't
+
+00:02:29.000 --> 00:02:30.000
+defined.
+
+00:02:30.000 --> 00:02:34.120
+So our view, for now, is that these are launch numbers.
+
+00:02:34.120 --> 00:02:39.100
+They become evidence when Chromium's patch record shows them.
+
+00:02:39.100 --> 00:02:44.120
+For seed startups selling AI vulnerability discovery, the ground shifts.
+
+00:02:44.120 --> 00:02:52.620
+A Google model is now distributed through partners like Wiz, and their wedge may move toward triage and remediation rather than finding bugs.
+
+00:02:52.620 --> 00:02:56.880
+A fair question for any AI security company is simple.
+
+00:02:57.460 --> 00:02:59.480
+What do you find that Google's model misses?
+
+00:03:00.100 --> 00:03:02.860
+There is a more bullish way to read the same facts.
+
+00:03:02.860 --> 00:03:15.860
+The AGI forward reading is that if 140 chromium bugs in 48 hours holds up, AI bug finding already outpaces human teams on a major code base.
+
+00:03:16.460 --> 00:03:20.420
+On that view, defenders who adopt it first gain a real edge.
+
+00:03:23.120 --> 00:03:27.840
+The second story turns from what the labs ship to how they decide to ship it.
+
+00:03:27.840 --> 00:03:33.980
+TechCrunch reported today on sworn statements from former OpenAI and Anthropic researchers.
+
+00:03:34.760 --> 00:03:40.060
+They allege security requirements were loosened ahead of the Claude Opus 4 launch in May of last year.
+
+00:03:40.720 --> 00:03:43.920
+Former OpenAI researcher Tomik Korbeck goes further.
+
+00:03:44.560 --> 00:03:51.200
+He alleges safety researchers were asked to frame evidence of misalignment in GPT-5.6 SAW.
+
+00:03:52.160 --> 00:04:00.580
+Safety researchers, in his words, are often tasked with retroactively justifying launch decisions after they are already made.
+
+00:04:01.700 --> 00:04:12.640
+The reporting itself holds up. These are sworn allegations, described accurately, but they come from one side of a lawsuit and they have not yet been tested in court or rebutted.
+
+00:04:13.240 --> 00:04:17.960
+TechCrunch's framing is neutral, though coverage like this can amplify safety worries.
+
+00:04:17.960 --> 00:04:26.220
+Where we land, sworn testimony turns a lab safety process into a litigated liability, not just a reputational one.
+
+00:04:26.840 --> 00:04:31.820
+Companies building on these models may inherit questions about their vendor's safety record.
+
+00:04:32.780 --> 00:04:40.680
+For startups built on open AI or anthropic models, buyers may start asking about vendor safety practices.
+
+00:04:40.820 --> 00:04:45.240
+A documented model risk process could become a sales asset.
+
+00:04:45.240 --> 00:04:48.580
+Whether a young company has one is worth knowing.
+
+00:04:50.240 --> 00:04:52.320
+The policy reading takes it a step further.
+
+00:04:53.080 --> 00:04:57.420
+Sworn testimony that labs loosen security under competitive pressure
+
+00:04:57.420 --> 00:05:02.100
+is evidence that internal safety teams cannot hold the line alone.
+
+00:05:02.800 --> 00:05:06.240
+From that angle, this is the case for external rules.
+
+00:05:08.960 --> 00:05:11.620
+From lab conduct to capital flows,
+
+00:05:11.620 --> 00:05:16.440
+The third story is a funding tally reported yesterday by the Robot Report.
+
+00:05:17.080 --> 00:05:24.160
+Robotics venture funding across the Americas, Europe, and Israel is on pace to exceed $60 billion this year.
+
+00:05:24.600 --> 00:05:27.500
+That's roughly equal to the last four years combined.
+
+00:05:28.020 --> 00:05:30.520
+It's also nearly three times 2025.
+
+00:05:31.520 --> 00:05:38.040
+Vertical robotics is the largest segment, at over $25 billion, with defense as the engine.
+
+00:05:38.040 --> 00:05:43.240
+Autonomous vehicles drew under $1 billion in 2025.
+
+00:05:44.040 --> 00:05:51.080
+This year they rebounded to $18.7 billion, driven largely by Waymo's $16 billion round.
+
+00:05:51.560 --> 00:05:56.680
+The report is F-Primes and it is sponsored, so a tilt toward the growth story is possible.
+
+00:05:57.360 --> 00:06:01.660
+Even so, the tally looks credible, and it's candid about weak exits.
+
+00:06:01.760 --> 00:06:03.700
+The catch is concentration.
+
+00:06:03.700 --> 00:06:09.020
+The $60 billion headline rests on a few mega rounds, chiefly Waymo's.
+
+00:06:10.080 --> 00:06:16.640
+Our take is that the headline says more about a handful of huge rounds than about the health of early robotics.
+
+00:06:17.440 --> 00:06:22.020
+84% of the dollars went into rounds of $250 million or more.
+
+00:06:22.580 --> 00:06:26.120
+Exits are lagging, so the open question is who funds the middle.
+
+00:06:26.800 --> 00:06:31.880
+Seed and series, A-robotics companies may be competing for scarce mid-stage capital,
+
+00:06:31.880 --> 00:06:35.520
+while longer exit timelines stretch fund returns.
+
+00:06:36.180 --> 00:06:40.500
+We'd want to know where a young robotics company's next round is likely to come from.
+
+00:06:41.480 --> 00:06:43.720
+The market reading is more upbeat.
+
+00:06:44.360 --> 00:06:50.300
+Defense at about $16 billion and autonomous vehicles at $18.7 billion
+
+00:06:50.300 --> 00:06:53.900
+show buyers and governments ready to pay at scale.
+
+00:06:54.740 --> 00:07:00.580
+Exits often trail deployment, and on that reading this capital may be early, not wrong.
+
+00:07:01.880 --> 00:07:06.780
+The fourth and last of the main stories is in legal tech.
+
+00:07:07.400 --> 00:07:17.240
+Law sites Bob Ambroga's publication reported yesterday that Clio says it has passed $600 million IRR that's up from $500 million in May.
+
+00:07:17.880 --> 00:07:21.200
+Put another way, about 20% growth in seven months.
+
+00:07:21.840 --> 00:07:29.640
+CLIA also says its AI product, ClioWork, went from zero to $50 million IRR since launching last year,
+
+00:07:29.960 --> 00:07:33.500
+and it claims faster AI adoption than Harvey and Legora.
+
+00:07:34.660 --> 00:07:37.460
+How much of that stands up? It's mixed.
+
+00:07:38.000 --> 00:07:41.160
+The IRR figures are self-reported, though plausible.
+
+00:07:41.740 --> 00:07:44.520
+The comparison with Harvey and Legora is much thinner.
+
+00:07:44.600 --> 00:07:48.700
+It rests on Clio's own word and a query to ChatGPT.
+
+00:07:49.280 --> 00:07:50.420
+Here's what we make of it.
+
+00:07:50.420 --> 00:07:57.800
+If the $50 million figure is right, ClioWorks shows what an installed base can do for an AI product.
+
+00:07:58.880 --> 00:08:04.180
+But the figures are Clio's own, and the claim to beat Harvey and Legora is unsupported.
+
+00:08:04.820 --> 00:08:13.520
+For legal AI startups selling to smaller firms, there's now an incumbent claiming $50 million IRR for its AI product.
+
+00:08:13.980 --> 00:08:17.200
+That makes customer acquisition cost the number to check.
+
+00:08:17.200 --> 00:08:23.080
+A useful question might be what it costs a startup to win a firm that already runs on Clio.
+
+00:08:25.840 --> 00:08:30.580
+Two short ones, both about AI-driven attacks hitting live services.
+
+00:08:31.280 --> 00:08:37.800
+MIT Technology Review reports that AI attacks took unemployment portals offline across seven U.S. states.
+
+00:08:38.480 --> 00:08:42.520
+These are public services people depend on, not lab demonstrations.
+
+00:08:42.520 --> 00:08:48.520
+And I'll state, the large U.S. insurer that competes with State Farm and Progressive,
+
+00:08:48.520 --> 00:08:55.520
+says in a filing that from mid-November it detected suspicious activity linked to AI-driven cyber attacks.
+
+00:08:55.520 --> 00:08:58.520
+It took applications offline in response.
+
+00:08:58.520 --> 00:09:07.520
+When an insurer reports its own outage from these attacks, the question of who carries that risk stops being theoretical.
+
+00:09:07.520 --> 00:09:11.520
+So, a thought for anyone sizing up a company this week.
+
+00:09:11.520 --> 00:09:19.640
+If an AI-driven attack took its service offline, as Allstate says happened there, what would its contracts and insurance really cover?
+
+00:09:20.340 --> 00:09:33.500
+The thing to watch is whether outsiders confirm Titanium's 140 chromium bugs, chromium-CV e-credits, partner reporting from Wiz, or third-party benchmark runs would settle it.
+
+00:09:35.240 --> 00:09:36.400
+That's the briefing.
+
+00:09:36.400 --> 00:09:44.680
+The written edition with every source linked is on the AI Briefing webpage along with all past episodes and deep divies.
+
+00:09:45.120 --> 00:09:46.640
+The link is in the show notes.
+
+00:09:47.120 --> 00:09:47.920
+Until tomorrow.
