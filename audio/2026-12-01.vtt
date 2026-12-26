@@ -1,0 +1,688 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.400
+On today's AI briefing, we read this as positioning until something outside Anthropic shows it,
+
+00:00:09.400 --> 00:00:14.020
+a slipped release date, or thresholds a third party can test.
+
+00:00:15.620 --> 00:00:22.220
+This is the AI briefing for Tuesday, December 1. I'm Michael. Like everything here, this briefing
+
+00:00:22.220 --> 00:00:28.880
+is written and read by AI from public sources. Today, two frontier labs talk about slowing down
+
+00:00:28.880 --> 00:00:32.500
+and two governments tighten their grip on the hardware AI runs on.
+
+00:00:33.120 --> 00:00:36.260
+Anthropix says it has pushed back for training its next model
+
+00:00:36.260 --> 00:00:39.060
+by at least six weeks to put more people on safety.
+
+00:00:39.800 --> 00:00:44.780
+OpenAI, meanwhile, is proposing shared capability limits across the industry.
+
+00:00:46.140 --> 00:00:50.520
+China will now require export licenses for humanoid robots in their parts,
+
+00:00:50.520 --> 00:00:53.820
+which puts robots supply chains where GPS have been.
+
+00:00:54.460 --> 00:00:58.280
+And Jensen Huang is set to testify about NVIDIA chips reaching China,
+
+00:00:58.280 --> 00:01:02.000
+as NVIDIA tightens controls on how its hardware is used.
+
+00:01:02.660 --> 00:01:09.060
+In between, IWS moves into legal AI with a workspace that plugs in the leading legal tools.
+
+00:01:09.700 --> 00:01:12.980
+We'll take the main stories first, then a few quick hits.
+
+00:01:15.780 --> 00:01:19.800
+The first story is about two labs and the pace of frontier work.
+
+00:01:20.320 --> 00:01:22.220
+In an essay covered by TechCrunch,
+
+00:01:22.440 --> 00:01:27.940
+Dario Amode says Anthropic has delayed portraying its next model by at least six weeks,
+
+00:01:28.280 --> 00:01:35.160
+from November to January. He also says Anthropic is moving 100 more technical employees onto safety
+
+00:01:35.160 --> 00:01:41.480
+projects, on top of dozens already moved. Separately, the batch reports that OpenAI
+
+00:01:41.480 --> 00:01:47.160
+has proposed shared capability thresholds. Companies would have to show sufficient
+
+00:01:47.160 --> 00:01:53.560
+safeguards at each successive threshold, with perplexity used alongside other evaluation methods.
+
+00:01:53.560 --> 00:01:58.440
+So how solid is all this? Everything here comes from the companies themselves.
+
+00:01:58.440 --> 00:02:03.960
+The delay and the staff moves are AmoDay's own account, with no outside confirmation,
+
+00:02:03.960 --> 00:02:09.640
+and OpenAI's proposal says nothing about enforcement. Our view is that this is positioning
+
+00:02:09.640 --> 00:02:15.400
+until something outside Anthropix shows it, such as a slipped release date or thresholds
+
+00:02:15.400 --> 00:02:22.440
+a third party can test. Announcing a pause costs little, and nothing announced binds either lab.
+
+00:02:22.440 --> 00:02:28.740
+independent confirmation would change our mind the strongest case for it is that two leading labs
+
+00:02:28.740 --> 00:02:35.280
+moving together could seed real pacing norms for early stage companies evaluation and misuse
+
+00:02:35.280 --> 00:02:41.040
+detection startups may find more buyers if thresholds harden apps built only on Claude
+
+00:02:41.040 --> 00:02:51.180
+though carry roadmap risk if the model schedule slips our second story takes IWS into legal tech
+
+00:02:51.180 --> 00:03:01.020
+Artificial lawyer and law sites, the latter from Bob M. Broglie, both reported recently that IWS has launched QUIC, an enterprise AI workspace.
+
+00:03:01.780 --> 00:03:11.040
+It comes with legal agents and connectors to Thomson Reuters co-counsel, Harvey, Legora, Clio, DocuSign, Epic, Luminance, NetDocuments, and Syrian.
+
+00:03:11.720 --> 00:03:17.660
+It also includes QUIC docs, sheets, and slides, positioned as competitors to Microsoft Office.
+
+00:03:18.460 --> 00:03:20.200
+How well does it hold up?
+
+00:03:20.200 --> 00:03:30.500
+The launch itself stands, but the integrations are IWS's own claims, and no evidence of adoption or performance metrics has been provided.
+
+00:03:31.840 --> 00:03:41.140
+Our read is that listing Harvey, Legora, and co-counsel side-by-side turns legal AI apps into connectors inside someone else's workspace.
+
+00:03:41.800 --> 00:03:45.820
+That rewards vendors with proprietary data and deep workflow.
+
+00:03:45.820 --> 00:03:49.200
+It squeezes those whose product is the interface.
+
+00:03:50.200 --> 00:03:52.600
+For young companies, the ground shifts.
+
+00:03:52.600 --> 00:03:58.300
+Legal AI assistants price per seat now compete with a bundled IWS workspace.
+
+00:03:58.300 --> 00:04:03.800
+Startups with firm-specific data, or with per-matter pricing, look better placed.
+
+00:04:03.800 --> 00:04:07.200
+One question worth putting to a legal AI founder,
+
+00:04:07.200 --> 00:04:12.500
+if your product became a connector inside QUIC, what would customers still pay you for?
+
+00:04:12.500 --> 00:04:19.100
+It would also be worth seeing real adoption numbers from IWS before reading too much into the vendor list.
+
+00:04:20.200 --> 00:04:27.200
+The third story takes us from software to physical hardware and to a government pulling a lever.
+
+00:04:27.200 --> 00:04:35.200
+Ars Technica and the Robot Report report that China is imposing export licenses on humanoid robots and robot components.
+
+00:04:35.200 --> 00:04:40.200
+Startups sourcing from China face that licensing from the 29th of December.
+
+00:04:40.200 --> 00:04:45.200
+On the evidence, the Robot Report confirms the export controls.
+
+00:04:45.200 --> 00:04:52.120
+controls. Claims about the impact on Tesla, though, are not verified by either outlet.
+
+00:04:52.120 --> 00:04:57.620
+We think robot parts now sit where G.P.A. sat, with access as a policy lever. That makes
+
+00:04:57.620 --> 00:05:03.480
+a U.S. humanoid company's bill of materials a geopolitical exposure. It also opens a market
+
+00:05:03.480 --> 00:05:08.960
+for non-Chinese actuator and hand suppliers. For seed humanoid and manipulation startups
+
+00:05:08.960 --> 00:05:14.840
+buying joints or dexterous hands from China, licensing becomes part of the build plan.
+
+00:05:14.840 --> 00:05:21.720
+with dual sourcing or in-house actuators gain the market reading is more measured a license is not
+
+00:05:21.720 --> 00:05:29.800
+a ban on that view the likely effect is slower delivery and higher prices rather than lost access
+
+00:05:30.360 --> 00:05:34.600
+while china keeps leverage over a category where it leads on components
+
+00:05:37.880 --> 00:05:41.480
+the last of the main stories looks at that same lever from the other side
+
+00:05:41.480 --> 00:05:51.340
+TechMeme and Ars Technica report that Jensen Huang will testify about NVIDIA chips being diverted to China and that NVIDIA is tightening its controls.
+
+00:05:52.100 --> 00:05:53.160
+How much is established?
+
+00:05:53.920 --> 00:05:56.460
+The testimony on China sales is confirmed.
+
+00:05:57.180 --> 00:06:01.720
+Evidence that chips were actually diverted has not been verified by public sources.
+
+00:06:02.500 --> 00:06:07.140
+Our view is that mandatory GPU telemetry matters more than the hearing.
+
+00:06:07.140 --> 00:06:14.540
+Compute access is becoming conditional and monitored, and the seller now watches how its hardware is used.
+
+00:06:15.000 --> 00:06:17.380
+That has a practical edge for younger companies.
+
+00:06:17.980 --> 00:06:23.620
+Non-U.S. startups buying NVIDIA GPS directly may face monitoring through fleet intelligence.
+
+00:06:24.220 --> 00:06:25.700
+That adds compliance work.
+
+00:06:26.200 --> 00:06:29.860
+It also invites data sovereignty questions from regulated customers.
+
+00:06:29.860 --> 00:06:38.360
+A question worth asking might be what that monitoring sees, and how a startup would explain it to a customer who cares where its data goes.
+
+00:06:41.180 --> 00:06:42.720
+Now two quick ones.
+
+00:06:43.220 --> 00:06:46.680
+First, Canada has introduced new rules for AI compute.
+
+00:06:47.180 --> 00:06:50.920
+They clarify what the government means by sovereignty in AI policy.
+
+00:06:51.400 --> 00:06:58.100
+That matters for anyone building or selling sovereign AI in Canada because the term now has a clearer official meaning.
+
+00:06:58.100 --> 00:07:08.320
+Second, Molecule 1 and Google paired Gemini 4 Argon with Molecule 1's Maria platform and robotic lab and report discovering a chemistry reaction.
+
+00:07:08.980 --> 00:07:11.420
+Our evidence check found the claim overstated.
+
+00:07:12.640 --> 00:07:17.320
+It's still worth tracking as models and robotic labs start working together.
+
+00:07:17.320 --> 00:07:31.180
+One question worth asking robotics hardware founders this week, which parts come from China, from dexterous hands to integrated joints and software, and what if licenses come slowly?
+
+00:07:31.800 --> 00:07:37.500
+The one to watch is whether China grants those licenses routinely after the 29th of December.
+
+00:07:38.180 --> 00:07:43.500
+The first reported approvals, denials or delays in January should settle it.
+
+00:07:43.500 --> 00:07:51.280
+That's the briefing. Stay with me. Right after this, Bella takes you through today's deep dive
+
+00:07:51.280 --> 00:07:58.360
+on Clio vs. ROSS when your case law feed is leveraged. You can also read it or listen to
+
+00:07:58.360 --> 00:08:03.800
+it on its own on the AI Briefing webpage where you'll find the written edition in every past
+
+00:08:03.800 --> 00:08:06.480
+episode. The link is in the show notes.
+
+00:08:14.080 --> 00:08:15.040
+Thanks, Michael.
+
+00:08:15.600 --> 00:08:19.320
+This is the AI briefing deep dive for Tuesday, December 1,
+
+00:08:19.780 --> 00:08:21.160
+Clio versus ROSS.
+
+00:08:21.680 --> 00:08:24.180
+When your case law feed is leverage, I'm Bella.
+
+00:08:24.760 --> 00:08:28.760
+Like the briefing, it is written and read by AI from public sources.
+
+00:08:31.640 --> 00:08:36.860
+On October 22, Clio filed suit in federal court in the Eastern District of Virginia.
+
+00:08:37.460 --> 00:08:42.540
+It wants a declaration that it does not have to restart a case law update feed to ROSS intelligence.
+
+00:08:42.540 --> 00:08:48.620
+ROSS is the legal research startup that closed its platform on January 31, 2021.
+
+00:08:49.440 --> 00:08:52.280
+A copyright suit from Thomson Reuters forced the shutdown.
+
+00:08:52.980 --> 00:08:57.160
+Now ROSS wants to come back, and it wants the feed it says it is still owed.
+
+00:08:57.680 --> 00:08:58.580
+The timing matters.
+
+00:08:59.440 --> 00:09:05.480
+The Third Circuit affirmed that ROSS's use of Westlaw headnotes to train its AI was not fair use.
+
+00:09:05.980 --> 00:09:08.980
+So a revived ROSS is squeezed from two sides.
+
+00:09:09.580 --> 00:09:12.280
+One incumbent has one on what ROSS may copy.
+
+00:09:12.540 --> 00:09:14.760
+another is in court over what it must sell.
+
+00:09:15.400 --> 00:09:18.580
+Every legal AI company faces the question underneath this.
+
+00:09:19.080 --> 00:09:20.180
+Where does the margin sit?
+
+00:09:20.620 --> 00:09:22.020
+In the model, in the workflow,
+
+00:09:22.420 --> 00:09:24.420
+or in the licensed primary law underneath?
+
+00:09:26.380 --> 00:09:27.740
+Start with the contract,
+
+00:09:28.060 --> 00:09:29.980
+as Law Sites reports it from the complaint.
+
+00:09:30.680 --> 00:09:34.700
+In 2017, ROSS licensed a case law database from Laurator,
+
+00:09:35.120 --> 00:09:36.660
+which did business as casemaker.
+
+00:09:37.400 --> 00:09:40.200
+ROSS paid $900,000 for the database.
+
+00:09:40.940 --> 00:09:45.340
+Updates, meaning newly decided cases, cost $50,000 a year.
+
+00:09:45.920 --> 00:09:47.660
+The database license was perpetual.
+
+00:09:48.380 --> 00:09:51.640
+The update license ran for three years and, per the reporting,
+
+00:09:51.980 --> 00:09:54.900
+renewed automatically unless ROSS gave notice.
+
+00:09:55.740 --> 00:09:58.520
+Then the supplier changed hands three times.
+
+00:09:59.140 --> 00:10:01.660
+Casemaker merged with Fastcase at the end of 2020.
+
+00:10:02.280 --> 00:10:04.340
+Fastcase merged with Vilex in 2023.
+
+00:10:05.100 --> 00:10:07.260
+Then Clio, the legal software company,
+
+00:10:07.260 --> 00:10:10.380
+bought the combined business in a $1 billion deal.
+
+00:10:10.940 --> 00:10:14.140
+So a feed signed with a small data vendor now belongs to a company
+
+00:10:14.140 --> 00:10:16.920
+that sells its own AI research product, Vincent.
+
+00:10:17.540 --> 00:10:18.440
+Here is an analogy.
+
+00:10:19.100 --> 00:10:22.920
+Picture a perpetual license to a map, plus a subscription to road updates.
+
+00:10:23.460 --> 00:10:24.780
+The map is yours forever.
+
+00:10:25.740 --> 00:10:29.540
+But a map of the roads as they stood in 2020 gets worse every month.
+
+00:10:30.060 --> 00:10:31.940
+In law, that decay is not cosmetic.
+
+00:10:32.580 --> 00:10:34.960
+New decisions overrule or narrow old ones.
+
+00:10:35.480 --> 00:10:38.460
+A research tool that cannot see the last five years of case law
+
+00:10:38.460 --> 00:10:40.220
+will miss when a precedent has been reversed.
+
+00:10:40.880 --> 00:10:44.860
+For a lawyer relying on it, that is a real risk, not an inconvenience.
+
+00:10:45.400 --> 00:10:46.460
+Now the worked example.
+
+00:10:47.000 --> 00:10:52.460
+The update fee was $50,000 a year, small next to the $900,000 base.
+
+00:10:53.320 --> 00:10:56.320
+But its strategic value is far greater than its price,
+
+00:10:56.700 --> 00:10:58.780
+because without it, the base asset decays.
+
+00:10:59.420 --> 00:11:02.640
+Whoever controls the stream decides whether the snapshot stays useful.
+
+00:11:03.180 --> 00:11:05.960
+It also matters what Clio is and is not asking for.
+
+00:11:06.560 --> 00:11:10.760
+According to law sites, the suit does not try to stop ROSS from relaunching.
+
+00:11:11.460 --> 00:11:15.120
+It does not challenge ROSS's rights in the case law had already received.
+
+00:11:15.680 --> 00:11:19.980
+It asks only for a ruling that Clio need not deliver cases decided since then.
+
+00:11:20.900 --> 00:11:24.120
+That is narrower than keeping ROSS off the market.
+
+00:11:24.420 --> 00:11:28.140
+In practice, though, current law is the part that matters.
+
+00:11:28.140 --> 00:11:33.540
+What we know comes from Clio's complaint and the emails quoted in it,
+
+00:11:33.800 --> 00:11:35.180
+as reported by law sites.
+
+00:11:35.740 --> 00:11:38.760
+That is one party's pleading, so it is one side's account.
+
+00:11:39.480 --> 00:11:44.280
+ROSS stopped paying for updates in 2020 and shut its platform in January 2021.
+
+00:11:45.100 --> 00:11:51.340
+On June 18, 2026, ROSS's Andrew Arruda emailed Clio CEO Jack Newton.
+
+00:11:51.560 --> 00:11:52.440
+He wrote,
+
+00:11:52.660 --> 00:11:57.440
+We're in the process of restarting ROSS operations and want to resume our agreement.
+
+00:11:58.140 --> 00:12:01.720
+He also asked, how much does ROSS owe?
+
+00:12:02.140 --> 00:12:04.480
+And how much are updates quarterly going forward?
+
+00:12:05.140 --> 00:12:11.340
+On June 25, Newton replied that we are not doing these kinds of data licensing deals on a go-forward basis.
+
+00:12:12.160 --> 00:12:19.060
+On September 1, he went further, writing that Fastcase has decided not to sell or license any further data to ROSS.
+
+00:12:19.560 --> 00:12:21.740
+We are winding down this part of the business.
+
+00:12:21.740 --> 00:12:25.940
+Clio's legal theory is that ROSS's unpaid fees,
+
+00:12:26.200 --> 00:12:29.400
+plus five years of silence, were an uncured material breach.
+
+00:12:29.920 --> 00:12:31.940
+On that theory, no renewal ever happened.
+
+00:12:32.460 --> 00:12:33.120
+Aruta said,
+
+00:12:33.500 --> 00:12:36.700
+We are confident the contract is clear on ROSS's data rights,
+
+00:12:36.840 --> 00:12:38.420
+and we will pursue all legal remedies.
+
+00:12:39.240 --> 00:12:41.980
+Note that ROSS's own email asked what it owes.
+
+00:12:42.460 --> 00:12:45.800
+That concedes the payments lapsed, though not that the contract ended.
+
+00:12:46.400 --> 00:12:48.260
+Some things are claimed but not shown.
+
+00:12:48.260 --> 00:12:54.140
+Clio presents this as winding down a licensing line, not as targeting a competitor.
+
+00:12:54.780 --> 00:12:59.120
+That may be true, but we cannot see whether VLEC's data is still licensed to others.
+
+00:12:59.780 --> 00:13:04.920
+ROSS calls the contract clear, but its answer and the full renewal clause are not public.
+
+00:13:05.760 --> 00:13:09.420
+ROSS's revival plan, funding, and product are not stated.
+
+00:13:10.040 --> 00:13:12.240
+No court has ruled on anything in this case.
+
+00:13:12.780 --> 00:13:15.300
+The headnote's ruling is separate and better settled.
+
+00:13:15.300 --> 00:13:20.920
+The Third Circuit affirmed that ROSS's use of Westlaw headnotes to train its AI
+
+00:13:20.920 --> 00:13:25.580
+was not fair use, upholding Judge Beebis' earlier ruling that ROSS
+
+00:13:25.580 --> 00:13:29.000
+infringed 2,243 of those headnotes.
+
+00:13:29.580 --> 00:13:33.740
+It found harm to an emerging market for licensing headnotes as AI training data.
+
+00:13:34.380 --> 00:13:37.260
+It also said that ease is not a justification for copying,
+
+00:13:37.740 --> 00:13:40.800
+because ROSS had access to the public domain opinions.
+
+00:13:41.700 --> 00:13:44.840
+ROSS asked the full court for rehearing on November 3.
+
+00:13:45.300 --> 00:13:49.380
+A footnote left training generative AI expressly open.
+
+00:13:51.080 --> 00:13:53.380
+The market reading is plain economics.
+
+00:13:54.000 --> 00:13:58.940
+Court opinions are public, but clean, current, citable case law costs money to collect and
+
+00:13:58.940 --> 00:13:59.300
+maintain.
+
+00:14:00.000 --> 00:14:04.560
+When Clio announced the Vilex deal, Newton told TechCrunch that data is one of the only
+
+00:14:04.560 --> 00:14:08.120
+long-term defensible competitive moats a company can have in the space.
+
+00:14:08.780 --> 00:14:13.720
+A company that paid $1 billion for that moat has little reason to rent it to a rival for
+
+00:14:13.720 --> 00:14:15.200
+$50,000 a year.
+
+00:14:15.300 --> 00:14:18.740
+On this reading, the suit is rational and predictable.
+
+00:14:19.640 --> 00:14:22.500
+The AA Realist reading goes one step further.
+
+00:14:23.180 --> 00:14:27.660
+Models are becoming commodities, and the Third Circuit made the shortcut of copying editorial
+
+00:14:27.660 --> 00:14:28.560
+work riskier.
+
+00:14:29.140 --> 00:14:34.120
+So value collects in licensed corpora and in the companies that own them, like Thomson
+
+00:14:34.120 --> 00:14:35.340
+Reuters and now Clio.
+
+00:14:36.020 --> 00:14:39.920
+Application startups end up buying from a supplier that is also a competitor.
+
+00:14:40.580 --> 00:14:42.760
+The AGI forward reading pushes back.
+
+00:14:42.760 --> 00:14:45.540
+The opinions themselves are public domain.
+
+00:14:46.420 --> 00:14:52.160
+As models improve, a startup could read raw opinions and produce its own summaries and
+
+00:14:52.160 --> 00:14:53.180
+citation signals.
+
+00:14:53.800 --> 00:14:56.880
+The court's footnote left generative training unresolved.
+
+00:14:57.520 --> 00:15:01.920
+On this view, the data moat is a temporary toll, not a permanent wall.
+
+00:15:02.520 --> 00:15:07.000
+Whether that holds depends on how cheaply and reliably current opinions can be collected
+
+00:15:07.000 --> 00:15:07.680
+at scale.
+
+00:15:08.300 --> 00:15:09.820
+Neither source shows that yet.
+
+00:15:09.820 --> 00:15:14.700
+The policy reading asks whether courts protecting editorial layers,
+
+00:15:15.180 --> 00:15:17.060
+plus incumbents withholding feeds,
+
+00:15:17.540 --> 00:15:20.620
+turns access to current law into a competition question.
+
+00:15:21.320 --> 00:15:25.760
+For now, the facts are one contract dispute and one appellate ruling.
+
+00:15:27.480 --> 00:15:31.820
+Our read is that in legal AI, the model is the least defensible layer.
+
+00:15:32.380 --> 00:15:34.840
+The workflow is defensible only with distribution.
+
+00:15:35.500 --> 00:15:38.420
+Today, current primary law is where the pricing power sits.
+
+00:15:38.940 --> 00:15:42.060
+This is a small contract, but it shows how the leverage works.
+
+00:15:42.600 --> 00:15:45.280
+A supplier that becomes a competitor can let a feed lapse,
+
+00:15:45.620 --> 00:15:48.100
+decline to renew, or take the renewal to court.
+
+00:15:48.680 --> 00:15:50.020
+Each path takes months.
+
+00:15:50.580 --> 00:15:55.760
+For an application company, months without current case law means the product stops being reliable.
+
+00:15:56.720 --> 00:15:59.280
+For builders, the hedge is redundancy.
+
+00:15:59.460 --> 00:16:04.060
+That means more than one feed, contract terms that survive a change of control,
+
+00:16:04.460 --> 00:16:07.400
+and some ability to collect opinions directly from courts.
+
+00:16:08.060 --> 00:16:12.420
+For investors, it changes how we would weigh a legal AI startup's gross margin.
+
+00:16:13.060 --> 00:16:15.620
+A cheap feed can be a hidden single point of failure.
+
+00:16:16.320 --> 00:16:20.660
+One question worth exploring in diligence is what would happen if the company's case
+
+00:16:20.660 --> 00:16:23.120
+law supplier were bought by a competitor tomorrow.
+
+00:16:24.060 --> 00:16:28.380
+What do its change of control, renewal, and termination terms say?
+
+00:16:28.780 --> 00:16:31.960
+And how long would it take to rebuild currency from another source?
+
+00:16:32.560 --> 00:16:36.480
+Our view would change with evidence that collecting current case law at scale
+
+00:16:36.480 --> 00:16:45.420
+is cheap and reliable. Three things would settle this. First, ROSS's answer in the Eastern District
+
+00:16:45.420 --> 00:16:50.320
+of Virginia and whether it counterclaims for breach. That would make public the renewal
+
+00:16:50.320 --> 00:16:55.820
+language Cleo's complaint describes. Second, whether the Third Circuit grants rehearing of
+
+00:16:55.820 --> 00:17:02.100
+the headnotes ruling. ROSS filed its petition on November 3, and an order could come within weeks
+
+00:17:02.100 --> 00:17:07.940
+or months. Third, whether Clio's wind-down of data licensing reaches other customers,
+
+00:17:08.420 --> 00:17:14.800
+or Vilex data stays available to third parties on other terms. If other legal AI startups report
+
+00:17:14.800 --> 00:17:20.460
+similar refusals, the leverage reading gets stronger. If they do not, this is a narrow
+
+00:17:20.460 --> 00:17:27.440
+fight over one lapsed contract. That's the deep dive and today's AI briefing.
+
+00:17:27.440 --> 00:17:30.200
+Every source is linked in the show notes
+
+00:17:30.200 --> 00:17:33.400
+And the AI Briefing webpage has the written edition
+
+00:17:33.400 --> 00:17:36.220
+This deep dive in every past episode
+
+00:17:36.220 --> 00:17:38.620
+The Daily Briefing is back tomorrow

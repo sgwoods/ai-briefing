@@ -1,0 +1,565 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.780
+On today's AI briefing, a new model reportedly found Windows kernel bugs worth more than $1 million in bounties.
+
+00:00:10.780 --> 00:00:15.060
+So who is allowed to use it, and who confirms the bugs are real?
+
+00:00:16.260 --> 00:00:19.520
+This is the AI briefing for Tuesday, December 22.
+
+00:00:20.000 --> 00:00:25.060
+I'm Michael. What follows is written and read by AI from public sources.
+
+00:00:25.060 --> 00:00:30.520
+OpenAI has given vetted defenders a cybersecurity model with looser guardrails.
+
+00:00:30.520 --> 00:00:35.940
+It says the model outscores rival Gemini and Claude models at breaking into software.
+
+00:00:36.660 --> 00:00:39.300
+The real stake may be less the score than who gets in.
+
+00:00:40.000 --> 00:00:47.300
+Anthropic has released Opus 5.6 and Sonnet 5.6 at unchanged prices, while cost-per-task halves.
+
+00:00:47.720 --> 00:00:50.720
+That makes it a story about margins as much as models.
+
+00:00:50.720 --> 00:00:57.600
+And in an update on a story we've been following, Cohere has launched North Code, a separate coding subscription.
+
+00:00:58.340 --> 00:01:01.120
+The main stories first, then a few quick hits.
+
+00:01:03.100 --> 00:01:06.560
+First up, a security model with fewer guardrails.
+
+00:01:07.180 --> 00:01:14.940
+TechCrunch AI reports that OpenAI has released GPT-6.2 Cyber to vetted defenders in its Daybreak Red program.
+
+00:01:14.940 --> 00:01:26.260
+In its own announcement, OpenAI benchmarks it against GPT-6 Astra, Gemini Titanium, and Claude Mythos 5.2 on a test called ExploitBench Plus.
+
+00:01:26.980 --> 00:01:31.820
+Cyber achieved arbitrary code execution in 82.7% of cases.
+
+00:01:32.380 --> 00:01:34.940
+Gemini Titanium managed 63.5%.
+
+00:01:35.760 --> 00:01:38.940
+Mythos 5.2 managed 36.5%.
+
+00:01:38.940 --> 00:01:45.960
+0.5%. OpenAI says cyber used more than five times fewer output tokens than the Gemini model.
+
+00:01:46.580 --> 00:01:52.620
+TechCrunch adds that it used twice as many as Astra. OpenAI also says cyber and Astra each
+
+00:01:52.620 --> 00:01:58.720
+uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on
+
+00:01:58.720 --> 00:02:04.380
+deep binary. For security founders and their investors, the question is now who is allowed
+
+00:02:04.380 --> 00:02:11.120
+to use these models, not only how capable they are. So how well does it hold up? Mixed. Every
+
+00:02:11.120 --> 00:02:18.180
+number here is OpenAI's own. No CVEs have been published, and nobody outside OpenAI has replicated
+
+00:02:18.180 --> 00:02:24.480
+the results. ExploitBenchPlus may not reflect real-world targets. Any claim of autonomous
+
+00:02:24.480 --> 00:02:30.520
+capability stays unproven without outside replication. Our view is that the looser guard
+
+00:02:30.520 --> 00:02:35.500
+matter more than the benchmark. Vetting who gets access is a form of containment.
+
+00:02:35.500 --> 00:02:40.420
+It stays unproven until someone outside OpenAI tests who actually gets through.
+
+00:02:40.420 --> 00:02:46.060
+One question would settle the capability claim. Do Microsoft or Bounty programs
+
+00:02:46.060 --> 00:02:51.640
+confirm the kernel bug's OpenAI says it found? Until they do, we lean skeptical.
+
+00:02:51.640 --> 00:02:57.280
+For early stage companies, one possible winner is independent exploit validation.
+
+00:02:57.280 --> 00:03:03.160
+If OpenAI's kernel bug claims need a referee, services that provide one may gain.
+
+00:03:03.840 --> 00:03:09.020
+Thin security wrappers on Frontier models, on the other hand, look set to lose ground.
+
+00:03:09.640 --> 00:03:13.860
+There's a chart on this in today's notes, linked as always in the show notes.
+
+00:03:15.780 --> 00:03:20.040
+The second story is a model release that reads more like a price cut.
+
+00:03:20.040 --> 00:03:28.960
+Simon Willison reports that Anthropic has released Opus 5.6 along with Sonnet 5.6 at the same prices as their predecessors.
+
+00:03:29.640 --> 00:03:37.220
+According to TechMeme, Opus 5.6 scores 65 on the AI Index against 62 for Fable 5.2.
+
+00:03:37.720 --> 00:03:39.700
+It does that at half the cost per task.
+
+00:03:40.200 --> 00:03:43.800
+At its max setting, Opus 5.6 leads the Index.
+
+00:03:44.080 --> 00:03:49.520
+At the X-High setting, it matches Fable 5.2 at about 10% of the cost.
+
+00:03:50.040 --> 00:03:54.420
+One hands-on reviewer found Sonnet handled bug fixes at half the price of Opus.
+
+00:03:54.900 --> 00:04:00.360
+Another analysis cautions that where costs overlap, lower effort Opus is often the better deal.
+
+00:04:01.000 --> 00:04:06.560
+Separately, Willison reports that Anthropic is blocking pre-training research on its next Opus model.
+
+00:04:06.560 --> 00:04:13.480
+For builders, cost per task is now moving faster than price per token, and that decides who keeps the margin.
+
+00:04:14.240 --> 00:04:18.520
+On the evidence, the picture is mixed. The release and the pricing are confirmed.
+
+00:04:18.520 --> 00:04:22.200
+The benchmark claims have not been independently verified.
+
+00:04:22.960 --> 00:04:27.140
+The cost savings come from token efficiency, not from production metrics.
+
+00:04:27.720 --> 00:04:32.660
+The pre-training restriction is real, but its impact as policy is unverified.
+
+00:04:33.500 --> 00:04:35.160
+We read this as a pricing event.
+
+00:04:35.760 --> 00:04:39.060
+Anthropic held list prices while cost per task halved.
+
+00:04:39.400 --> 00:04:43.520
+That moves margin to companies that price by task, not by token.
+
+00:04:43.520 --> 00:04:48.680
+we'd want to see those savings hold up on real workloads, not just on an index.
+
+00:04:49.400 --> 00:04:51.080
+The market reading puts it differently.
+
+00:04:51.760 --> 00:04:56.620
+Keeping list prices flat while efficiency rises protects the headline price per token.
+
+00:04:57.180 --> 00:05:02.440
+On that reading, buyers capture the saving only by using fewer tokens per task.
+
+00:05:03.120 --> 00:05:07.200
+For early-stage companies, coding agent startups that price per task
+
+00:05:07.200 --> 00:05:11.600
+could see their serving cost per task fall on Opus 5.6.
+
+00:05:11.600 --> 00:05:14.960
+Routing bug fixes to Sonnet may cut it further.
+
+00:05:16.820 --> 00:05:23.580
+The third and last of the main stories is an update on Cohere's coding push, which we first covered last week.
+
+00:05:24.160 --> 00:05:27.660
+BetaKit reported yesterday that Cohere has launched North Code.
+
+00:05:28.160 --> 00:05:32.380
+It is a subscription separate from the existing North Workplace AI platform.
+
+00:05:33.000 --> 00:05:38.580
+Developers can use AI agents to write and review code, with flexibility on model choice.
+
+00:05:38.580 --> 00:05:42.580
+The launch itself holds up, reported by an edited outlet.
+
+00:05:43.260 --> 00:05:47.860
+But there is no pricing, no model list, and no adoption or performance data.
+
+00:05:48.320 --> 00:05:49.800
+So our read is unchanged.
+
+00:05:50.320 --> 00:05:54.440
+A separate coding subscription is a hard sell against entrenched coding tools.
+
+00:05:55.080 --> 00:05:58.720
+Model choice and regulated industry hosting are the plausible wedge.
+
+00:05:59.280 --> 00:06:02.000
+Nothing reported yet shows buyers paying for it.
+
+00:06:02.560 --> 00:06:05.920
+Smaller model agnostic rivals in regulated industries
+
+00:06:05.920 --> 00:06:09.480
+now face an entrant bundling against its North platform.
+
+00:06:11.340 --> 00:06:13.500
+Two quick ones before we wrap.
+
+00:06:14.100 --> 00:06:16.400
+Erendil, maker of the Pi coding harness,
+
+00:06:16.900 --> 00:06:21.920
+raised a $25 million seed co-led by USV, Excel, and Balderton
+
+00:06:21.920 --> 00:06:25.900
+and launched Pi Roam, an open-source agentic OS.
+
+00:06:26.600 --> 00:06:28.760
+DeepSeq and Cloudflare build on Pi,
+
+00:06:29.000 --> 00:06:31.560
+and Microsoft and NVIDIA have integrated it.
+
+00:06:32.120 --> 00:06:34.460
+That is a clawed code rival with distribution.
+
+00:06:34.460 --> 00:06:44.220
+and the U.S. Congress has unanimously passed legislation restricting international sales of advanced AI chips in both chambers before year-end.
+
+00:06:44.680 --> 00:06:49.640
+It follows the NVIDIA scandal involving Jensen Huang, which we picked up yesterday.
+
+00:06:50.360 --> 00:06:53.800
+For anyone planning compute, export rules just tightened.
+
+00:06:54.720 --> 00:06:59.440
+Before we go, one thing that might be worth putting to a portfolio company this week.
+
+00:06:59.440 --> 00:07:04.940
+On your own workload, what does a solved task actually cost on Opus 5.6?
+
+00:07:05.460 --> 00:07:13.780
+And one to watch, will Microsoft or a bounty program confirm the Windows kernel bug's OpenAI credits to GPT 6.2 Cyber?
+
+00:07:14.480 --> 00:07:19.440
+CVE assignments or bounty payouts tied to the model's findings would settle it.
+
+00:07:20.060 --> 00:07:21.720
+That wraps up the briefing.
+
+00:07:22.340 --> 00:07:22.980
+Keep listening.
+
+00:07:23.580 --> 00:07:30.140
+Bella takes you through today's deep dive on 4 of 270 grading AI-generated science hypotheses.
+
+00:07:30.780 --> 00:07:35.900
+You can read it or play it on its own on the AI Briefing webpage with the written edition
+
+00:07:35.900 --> 00:07:37.380
+in every past episode.
+
+00:07:37.800 --> 00:07:39.440
+The link is in the show notes.
+
+00:07:46.180 --> 00:07:47.220
+Thanks, Michael.
+
+00:07:47.760 --> 00:07:51.660
+This is the AI Briefing Deep Dive for Tuesday, December 22.
+
+00:07:51.660 --> 00:07:56.460
+Four of 270 grading AI-generated science hypotheses.
+
+00:07:57.080 --> 00:07:57.460
+I'm Bella.
+
+00:07:58.020 --> 00:08:02.180
+Like the briefing, it is written and read by AI from public sources.
+
+00:08:02.940 --> 00:08:04.900
+Michael stays on to test the evidence.
+
+00:08:06.780 --> 00:08:11.700
+This week, on December 17, Anthropic published Claude Conjectures.
+
+00:08:12.300 --> 00:08:17.980
+It's an open catalog of 270 biology hypotheses generated by teams of Claude agents.
+
+00:08:18.740 --> 00:08:24.420
+Alongside it, Anthropic offered up to $100 million in grants for outside labs to test them.
+
+00:08:25.080 --> 00:08:30.560
+According to Anthropic's technical paper, the agents generated more than 2 million unique leads,
+
+00:08:31.000 --> 00:08:34.100
+and the 270 conjectures were selected from those.
+
+00:08:34.540 --> 00:08:37.600
+Anthropic reports preliminary lab support for four.
+
+00:08:38.120 --> 00:08:41.500
+So the headline writes itself, 4 out of 270.
+
+00:08:42.500 --> 00:08:47.400
+Our read is that this is the wrong number to grade, and working out why is the useful part.
+
+00:08:47.980 --> 00:08:52.180
+AI for science companies are raising money on discovery counts right now.
+
+00:08:52.820 --> 00:08:57.160
+Investors need a way to tell a pipeline that produces bets you can check from one that
+
+00:08:57.160 --> 00:08:58.440
+produces press releases.
+
+00:08:59.220 --> 00:09:02.580
+This catalog is the cleanest public test case so far.
+
+00:09:03.520 --> 00:09:05.240
+Start with how the funnel works.
+
+00:09:05.880 --> 00:09:10.300
+Anthropix says its team ran thousands of clawed agents over public genome and protein
+
+00:09:10.300 --> 00:09:12.080
+structure data for about two months.
+
+00:09:12.660 --> 00:09:17.560
+The guidance was mostly high level, in Anthropix words, to look for anything that looks novel,
+
+00:09:17.560 --> 00:09:24.280
+unusual or unprecedented other agents then critiqued each lead they checked novelty by
+
+00:09:24.280 --> 00:09:29.420
+reading and citing open literature tried to reproduce the analysis and graded how much
+
+00:09:29.420 --> 00:09:34.740
+it would matter if true rundown reports that about 60 000 leads went to human review
+
+00:09:34.740 --> 00:09:42.320
+scientists engaged with roughly 2 000 and 270 made the final cut anthropic defines a conjecture as
+
+00:09:42.320 --> 00:09:47.420
+an idea at least one scientist considers well supported and worth testing now the analogy
+
+00:09:48.020 --> 00:09:49.420
+Think of a venture fund's pipeline.
+
+00:09:49.980 --> 00:09:52.840
+The initial unique leads the discovery agents generated,
+
+00:09:53.300 --> 00:09:56.100
+counted in the millions, are the inbound deck pile.
+
+00:09:56.740 --> 00:09:59.620
+The 270 is the list that reached a partner meeting.
+
+00:10:00.020 --> 00:10:01.440
+And the four, here's the catch.
+
+00:10:02.160 --> 00:10:04.280
+According to DataCamp's summary of the catalog,
+
+00:10:04.840 --> 00:10:08.280
+those four are the conjectures Anthropic has tested in its own lab.
+
+00:10:08.820 --> 00:10:11.260
+So four of 270 is not a hit rate.
+
+00:10:11.440 --> 00:10:14.560
+It's closer to four out of four that were picked for testing first.
+
+00:10:15.100 --> 00:10:16.040
+That's a different number.
+
+00:10:16.040 --> 00:10:18.260
+and on its own it isn't very informative.
+
+00:10:18.920 --> 00:10:22.760
+The real denominator is how many were tested, and it hasn't been published.
+
+00:10:23.500 --> 00:10:28.300
+Anthropics Eric Cotterer-Raybrams says its scientists have already started testing many of them.
+
+00:10:29.040 --> 00:10:32.700
+Inside one of the hits, you can see the same pattern at a smaller scale.
+
+00:10:33.420 --> 00:10:36.900
+Fridge is a proposed family of RNA-guided DNA-cutting enzymes.
+
+00:10:37.620 --> 00:10:43.060
+Four of 24 enzyme versions cut DNA at their predicted sites, in a test outside cells.
+
+00:10:43.720 --> 00:10:50.120
+For the coral enzymes, 3 of 12 proteins cut DNA in a cell-free system, using unpurified samples.
+
+00:10:50.740 --> 00:10:54.960
+So each supported conjecture is itself a partial result from a test tube.
+
+00:10:55.540 --> 00:10:57.460
+None has been shown in a living organism.
+
+00:10:58.260 --> 00:10:59.800
+We think that's the honest picture.
+
+00:11:00.400 --> 00:11:04.480
+Early, interesting, and much less settled than the headline count suggests.
+
+00:11:05.540 --> 00:11:08.180
+Bella, start with what's actually established.
+
+00:11:08.680 --> 00:11:11.060
+How much of this is just anthropic's word for it?
+
+00:11:11.060 --> 00:11:15.240
+The program terms are established because Anthropic published them.
+
+00:11:15.800 --> 00:11:21.700
+Each project gets $120,000 in cash, including up to $20,000 for overhead.
+
+00:11:22.360 --> 00:11:25.580
+On top of that come $100,000 in clawed credits.
+
+00:11:26.220 --> 00:11:28.840
+Only academic and non-profit labs can apply.
+
+00:11:29.420 --> 00:11:33.880
+Labs own their results, and Anthropic says it has no say over what they publish.
+
+00:11:34.460 --> 00:11:38.600
+They're asked to share results within six months, including null results.
+
+00:11:38.600 --> 00:11:45.120
+The four lab results are self-reported. They're in an open catalog published by Anthropic itself,
+
+00:11:45.540 --> 00:11:50.540
+which framed them as unverified leads rather than peer-reviewed discoveries.
+
+00:11:51.340 --> 00:11:57.280
+Fine, but what's the human baseline? If most human hypotheses fail too, maybe four is good.
+
+00:11:57.800 --> 00:12:02.460
+There's no clean base rate for hypotheses that pan out. That's our read-after looking.
+
+00:12:02.460 --> 00:12:05.140
+The nearest proxies measure later stages.
+
+00:12:05.760 --> 00:12:13.000
+In 2012, Begley and Ellis reported that Amgen could reproduce the core findings of only six of 53 landmark cancer papers.
+
+00:12:13.720 --> 00:12:19.380
+Those are published, peer-reviewed human claims, which is a far later stage than a conjecture.
+
+00:12:19.860 --> 00:12:23.340
+So we think the fair comparison isn't four out of 270.
+
+00:12:23.980 --> 00:12:28.020
+It's what shares survive an independent lab, at what effect size.
+
+00:12:28.020 --> 00:12:33.560
+And novelty. The agents check that themselves against what's in the open literature.
+
+00:12:34.300 --> 00:12:39.460
+Yes, and that's the weakest step. A literature check can't catch work that was never published.
+
+00:12:40.060 --> 00:12:46.820
+Anthropic itself says some conjectures will undoubtedly prove false. Others may already be known to scientists.
+
+00:12:47.720 --> 00:12:56.800
+Heoxuan Tang, a Harvard Ph.D. researcher, posted that his team found critical biological errors but didn't yet say which entries.
+
+00:12:56.800 --> 00:13:02.980
+There's a precedent here. When Chi Tham and Seshedri examined the AI-predicted compounds
+
+00:13:02.980 --> 00:13:08.940
+from Google DeepMind's GNO-ME project, they reported finding scant evidence of compounds
+
+00:13:08.940 --> 00:13:16.040
+that are at once novel, credible, and useful. DeepMind says it stands by its claims. As the
+
+00:13:16.040 --> 00:13:23.280
+rundown put it, the share that will survive broader testing remains unknown. The AGI forward
+
+00:13:23.280 --> 00:13:28.620
+reading is that the cost of a well-argued hypothesis has collapsed. Michael Fischbach
+
+00:13:28.620 --> 00:13:34.220
+at Stanford told reporters, people will look back on this as a moment in time when something
+
+00:13:34.220 --> 00:13:41.900
+important changed. On this view, a low hit rate barely matters because generation is nearly free
+
+00:13:41.900 --> 00:13:48.260
+and lab tests sort the list. The AI Realist reading points at the same facts and sees something else.
+
+00:13:48.260 --> 00:13:50.940
+None of the ideas have been validated yet.
+
+00:13:51.500 --> 00:13:55.720
+The catalog is 270 unconfirmed biological hypotheses,
+
+00:13:56.360 --> 00:14:00.540
+and Anthropic is asking outside scientists to do the lab testing.
+
+00:14:01.300 --> 00:14:04.860
+Seth Shipman of the Gladstone Institutes would rather see researchers,
+
+00:14:05.460 --> 00:14:09.100
+using Claude themselves to collaborate on hypothesis generation,
+
+00:14:09.560 --> 00:14:11.460
+than work from Anthropic's list.
+
+00:14:11.980 --> 00:14:13.480
+There's also a commercial angle.
+
+00:14:13.960 --> 00:14:16.600
+Who pays for the validation and who learns from it?
+
+00:14:16.600 --> 00:14:25.100
+That's the market reading and Lauren Belenzin of BenchSci, who has a commercial stake in AI for life science himself, put it plainly on LinkedIn.
+
+00:14:25.800 --> 00:14:29.600
+In his words, ideas are cheap now and proof is expensive.
+
+00:14:30.400 --> 00:14:35.100
+He argues the grants let the public pay to find out where Claude is right and where it's wrong.
+
+00:14:35.600 --> 00:14:38.940
+The credits also drive usage of Anthropik's own product.
+
+00:14:38.940 --> 00:14:46.720
+He raises a customer concern, too, about what happens to unpublished work scientists put into a frontier lab's tools.
+
+00:14:47.400 --> 00:14:52.360
+That's fair as far as it goes. But the null results rule does cut against pure marketing.
+
+00:14:53.060 --> 00:14:59.280
+Agreed. If labs really do publish the failures, the catalog turns into a public scorecard.
+
+00:14:59.720 --> 00:15:03.060
+That's more than most AI discovery claims have offered.
+
+00:15:03.560 --> 00:15:07.920
+All the readings agree that this depends on the negatives actually showing up.
+
+00:15:08.940 --> 00:15:11.760
+That's the deep dive and today's AI briefing.
+
+00:15:12.500 --> 00:15:14.500
+Every source is linked in the show notes,
+
+00:15:14.860 --> 00:15:17.720
+and the AI briefing webpage has the written edition,
+
+00:15:18.180 --> 00:15:20.460
+this deep dive and every past episode.
+
+00:15:21.140 --> 00:15:22.920
+The daily briefing is back tomorrow.
