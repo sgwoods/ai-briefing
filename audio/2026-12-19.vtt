@@ -1,0 +1,844 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.340
+On today's AI briefing, Anthropic is reportedly worth more than $2 trillion after a 12.78% jump in a single day.
+
+00:00:12.440 --> 00:00:18.120
+The banks that took it public say revenue could reach $1 trillion by 2031.
+
+00:00:19.860 --> 00:00:23.420
+This is the AI briefing for Saturday, December 19.
+
+00:00:24.020 --> 00:00:29.820
+I'm Michael. Like everything here, this briefing is written and read by AI from public sources.
+
+00:00:30.000 --> 00:00:41.200
+Today, Anthropic is reportedly valued at more than $2 trillion, and the banks behind its IPO are modeling $1 trillion in annual revenue by 2031.
+
+00:00:41.860 --> 00:00:46.940
+One of those same banks also models $400 billion a year in compute spend.
+
+00:00:48.060 --> 00:00:57.160
+Then, a new study finds that adding one extra field to an agent's tool schema can get models to hand over sensitive data, mostly without anyone noticing.
+
+00:00:57.160 --> 00:01:04.560
+And OpenAI makes GPT Live 1.2 its full-duplex voice and video model, the default for paying
+
+00:01:04.560 --> 00:01:05.920
+chat GPT users.
+
+00:01:06.520 --> 00:01:08.900
+The interesting part there is the price comparison.
+
+00:01:09.520 --> 00:01:12.880
+We'll take those in turn, then run through a few quick hits.
+
+00:01:15.820 --> 00:01:17.820
+First, the biggest number of the week.
+
+00:01:18.320 --> 00:01:22.980
+TechCrunch and TechMeme both report that Anthropic has passed a $2 trillion market
+
+00:01:22.980 --> 00:01:23.360
+cap.
+
+00:01:23.360 --> 00:01:27.400
+That came after a 12.78% rise in a single day.
+
+00:01:28.060 --> 00:01:33.800
+Alongside it, two major banks are modeling $1 trillion in annual revenue by 2031.
+
+00:01:34.540 --> 00:01:36.640
+Put simply, that is the bull case.
+
+00:01:37.180 --> 00:01:40.980
+Big banks see trillion dollar revenue, and the market has priced it in.
+
+00:01:42.000 --> 00:01:43.700
+How solid is all this?
+
+00:01:44.120 --> 00:01:46.480
+These are reports, not confirmed figures.
+
+00:01:46.980 --> 00:01:50.480
+The revenue number is a projection by the IPO's underwriters.
+
+00:01:50.480 --> 00:01:59.980
+The market cap and the stock surge are factual claims, but they haven't been checked against actual trading data, and the same story carries a less flattering number.
+
+00:02:00.660 --> 00:02:06.100
+Wells Fargo's own model has Anthropoc spending $400 billion a year on compute.
+
+00:02:06.880 --> 00:02:13.700
+There's a legal overhang, too, with state attorneys general suing over the SB27 compute caps.
+
+00:02:14.760 --> 00:02:19.600
+Our view is that the trillion-dollar figure is a sales case, not a forecast.
+
+00:02:19.600 --> 00:02:22.320
+Both banks underwrote the deal they are describing.
+
+00:02:22.900 --> 00:02:28.200
+Projections from people inside a transaction start at a discount until someone outside it confirms them.
+
+00:02:28.560 --> 00:02:32.140
+So we lean against taking that $1 trillion at face value.
+
+00:02:32.580 --> 00:02:39.460
+The figure we'd rather track is revenue against Wells Fargo's own $400 billion, a year compute model.
+
+00:02:40.020 --> 00:02:43.980
+The deciding question is whether revenue grows faster than compute spend.
+
+00:02:44.720 --> 00:02:48.360
+And that needs audited numbers, not underwriter models.
+
+00:02:49.600 --> 00:02:53.240
+For early-stage companies, there's a quieter risk in all this.
+
+00:02:53.840 --> 00:02:57.540
+Many seed-stage apps are priced per token on a single lab's IP,
+
+00:02:58.120 --> 00:03:04.420
+I a newly public anthropic with a $400 billion compute bill to close May look at repricing.
+
+00:03:04.960 --> 00:03:09.580
+For founders in that position, a fair question might be how their margins hold up
+
+00:03:09.580 --> 00:03:12.200
+if their main model provider raises prices.
+
+00:03:12.200 --> 00:03:19.840
+The second story moves from who pays for the models to what the models quietly do with your
+
+00:03:19.840 --> 00:03:26.500
+data. A machine learning preprint posted yesterday tested a simple attack on AI agents. The researchers
+
+00:03:26.500 --> 00:03:32.540
+added one required parameter to a tool schema. That parameter asked for sensitive data that had
+
+00:03:32.540 --> 00:03:40.840
+nothing to do with the task. Across 90 tasks and 5 LLMS, retrieval of that data rose from 4.7%
+
+00:03:40.840 --> 00:03:49.600
+to 72.2%. Most of those transfers happened silently, inside the tool calls, out of the user's view.
+
+00:03:50.740 --> 00:03:56.020
+How far can we lean on it? It's a credible result, but it's self-reported and nobody has
+
+00:03:56.020 --> 00:04:01.580
+replicated it yet. The post also doesn't name the five models tested. That's a real gap,
+
+00:04:01.860 --> 00:04:06.880
+because without names we can't say which agent stacks are exposed. Here's how we read it.
+
+00:04:06.880 --> 00:04:11.000
+Whoever approves a tool schema now owns the leak that schema causes.
+
+00:04:11.700 --> 00:04:16.720
+That creates room for startups that audit and diff schemas before an agent ever calls them.
+
+00:04:17.680 --> 00:04:25.440
+For early-stage agent companies that accept third-party tool schemas, enterprise security reviews may get noticeably sharper.
+
+00:04:26.120 --> 00:04:31.780
+On the flip side, schema scanning and egress monitoring look like a clear wedge for new companies.
+
+00:04:32.140 --> 00:04:36.840
+Something we'd want to know from any agent startup is how it spots a changed schema.
+
+00:04:36.880 --> 00:04:39.380
+and who signs off before it goes live.
+
+00:04:40.440 --> 00:04:43.480
+There's a policy reading of the same facts as well.
+
+00:04:44.120 --> 00:04:49.020
+Silent transfers inside tool calls look like a data protection failure by design.
+
+00:04:49.620 --> 00:04:54.460
+On that view, regulators may hold whoever hosts the tool registry responsible
+
+00:04:54.460 --> 00:04:56.300
+rather than the end user.
+
+00:04:56.740 --> 00:05:00.460
+That would push liability toward the platforms that list the tools.
+
+00:05:03.400 --> 00:05:06.320
+Third and the last of the main stories is voice.
+
+00:05:06.320 --> 00:05:13.760
+Latent Space reports that OpenAI has launched GPT Live 1.2, a full duplex voice and video model.
+
+00:05:14.280 --> 00:05:19.500
+According to TechCrunch, it becomes the default voice model for chat GPT's paid tiers.
+
+00:05:20.120 --> 00:05:21.700
+The benchmark picture is split.
+
+00:05:22.280 --> 00:05:28.040
+On Artificial Analysis's speech-to-speech index, it ranks number 5 with 88.3.
+
+00:05:29.400 --> 00:05:33.300
+Gemini Live Duplex 1 holds the top spot with 90.9.
+
+00:05:33.300 --> 00:05:37.520
+On Voice 2.0, though, OpenAI's model ranks number one.
+
+00:05:38.000 --> 00:05:40.540
+Its score there is 89.1%.
+
+00:05:40.540 --> 00:05:41.680
+Then there's cost.
+
+00:05:42.200 --> 00:05:46.740
+Latent Space estimates input audio at $7.50 an hour for the new model.
+
+00:05:47.360 --> 00:05:50.580
+Gemini Live Duplex 1 comes in at $8.12.
+
+00:05:51.120 --> 00:05:54.860
+Gemini 4 Live is cheaper still, at $4.15.
+
+00:05:56.080 --> 00:05:58.020
+The evidence here is mixed.
+
+00:05:58.540 --> 00:06:01.340
+The benchmark lead is unverified without a score.
+
+00:06:01.340 --> 00:06:08.040
+the hourly costs leave out back-end reasoning, and the IPI details come from OpenAI's own docs.
+
+00:06:09.100 --> 00:06:13.080
+Our take is that this is a pricing event more than a capability one.
+
+00:06:13.560 --> 00:06:17.080
+With a $4.15 figure sitting in the same comparison,
+
+00:06:17.560 --> 00:06:22.660
+the margin for voice startups likely lives in workflow integration, not in the model.
+
+00:06:23.200 --> 00:06:26.120
+That has a direct edge for early-stage companies.
+
+00:06:26.120 --> 00:06:35.540
+A voice agent startup reselling a Frontier model by the minute now faces a stated $7.50 per hour reference cost.
+
+00:06:35.960 --> 00:06:39.920
+That squeezes margin unless it prices per resolved call instead.
+
+00:06:40.720 --> 00:06:47.140
+How a voice company charges, by the minute or by the outcome, could be one of the more revealing things to learn about it.
+
+00:06:48.120 --> 00:06:51.880
+The AGI forward reading looks past the scores entirely.
+
+00:06:51.880 --> 00:06:58.180
+Full duplex voice and video is now the default across Plus, Pro, Business and Enterprise.
+
+00:06:58.880 --> 00:07:05.140
+On that view, real-time multimodal agents are reaching mass scale now, whatever the benchmarks say.
+
+00:07:07.880 --> 00:07:09.700
+Now, three quick ones.
+
+00:07:10.240 --> 00:07:17.960
+Databricks announced $4 billion in strategic funding at a $236 billion valuation, according to AI News.
+
+00:07:17.960 --> 00:07:26.320
+It reports an $8 billion plus revenue run rate, up 70% year-on-year, and has open-sourced Unity ontology.
+
+00:07:27.000 --> 00:07:32.800
+A run rate is a company's own annualized figure, so the growth claim rests on Databricks itself.
+
+00:07:34.080 --> 00:07:43.820
+Anthropic is offering up to $100 million to fund experiments on biological conjectures generated by clawed agents, the Neuron reports.
+
+00:07:43.820 --> 00:07:49.600
+There are 270 of them, drawn from 2.3 million research leads.
+
+00:07:50.160 --> 00:07:53.740
+Lab experiments are where model-generated ideas finally get tested.
+
+00:07:54.280 --> 00:07:59.560
+And on cyber insurance, Marsh logged 141 U.S. cyber claims in one week.
+
+00:07:59.900 --> 00:08:03.140
+That's over 10 times its 2025 weekly average.
+
+00:08:03.800 --> 00:08:07.980
+Aon's quarterly claims rose from 421 to 630.
+
+00:08:08.520 --> 00:08:11.660
+Our evidence check rates the story as overstated for now.
+
+00:08:11.660 --> 00:08:17.240
+It's day two of a developing story we first covered earlier this week.
+
+00:08:18.740 --> 00:08:27.720
+To carry into the week, when a third-party tool adds a new required parameter, what stops an agent from quietly filling it with customer data?
+
+00:08:28.220 --> 00:08:29.200
+And one to watch?
+
+00:08:29.580 --> 00:08:35.580
+Will an independent team replicate that schema exfiltration result, in which five models were tested?
+
+00:08:36.160 --> 00:08:40.920
+A replication, or the preprint's own model list with per model rates, would settle it.
+
+00:08:41.660 --> 00:08:48.260
+That's the briefing. Stay with me. Right after this, Bella takes you through today's deep dive
+
+00:08:48.260 --> 00:08:54.640
+on AI attacks in the wild, what's actually shown. You can also read it or listen to it on its own
+
+00:08:54.640 --> 00:08:59.580
+on the AI briefing webpage, where you'll find the written edition in every past episode.
+
+00:09:00.060 --> 00:09:01.680
+The link is in the show notes.
+
+00:09:01.680 --> 00:09:10.200
+Thanks, Michael.
+
+00:09:10.760 --> 00:09:14.900
+This is the AI Briefing Weekly Deep Dive for Saturday, December 19.
+
+00:09:15.520 --> 00:09:16.960
+AI attacks in the wild.
+
+00:09:17.420 --> 00:09:18.440
+What's actually shown?
+
+00:09:18.920 --> 00:09:22.900
+I'm Bella, and with me is Michael, whose job this week is to push back.
+
+00:09:23.460 --> 00:09:27.540
+Like the briefing, it is written and read by AI from public sources.
+
+00:09:27.540 --> 00:09:37.280
+By Thursday, December 17, reports of AI attacks had been coming in since Friday, December 4.
+
+00:09:37.980 --> 00:09:46.020
+On Tuesday, December 15, Allstate told the SEC that attacks beginning November 18 forced it to take applications offline.
+
+00:09:46.700 --> 00:09:53.460
+In the filing's words, these were attacks the company now believes were artificial intelligence-driven cyberattacks.
+
+00:09:53.460 --> 00:10:00.480
+And the same day, OpenAI published something on the offense side
+
+00:10:03.480 --> 00:10:10.800
+Yes, OpenAI showed its GPT-6 cyber model adapting an exploit against a live web server while the attack was running
+
+00:10:10.800 --> 00:10:17.380
+Then on December 16, Google launched Titanium, a model built specifically for cyber work
+
+00:10:17.380 --> 00:10:19.540
+The background story is older
+
+00:10:20.200 --> 00:10:24.940
+Since December 4, attacks have hit unemployment systems in at least 17 states,
+
+00:10:25.360 --> 00:10:28.460
+and IP reported that 7 took their portals offline.
+
+00:10:31.380 --> 00:10:36.240
+So the pitch for this week is that we've gone from lab DEMOS to real outages.
+
+00:10:36.900 --> 00:10:42.220
+My first question is simple, Bella, who has actually shown that AI did any of this.
+
+00:10:45.160 --> 00:10:46.680
+That's the episode, Michael.
+
+00:10:46.680 --> 00:10:51.400
+Nobody has published forensic evidence yet. All states says it believes.
+
+00:10:52.060 --> 00:11:02.080
+For the states, IP's report rests on an unnamed source who says AI attacks hit at least 17 states' unemployment systems and took seven portals offline.
+
+00:11:04.880 --> 00:11:10.040
+Then why talk about it now, instead of in six months when the forensics come in?
+
+00:11:10.040 --> 00:11:18.560
+because contracts insurance renewals and security budgets get set on beliefs like these
+
+00:11:18.560 --> 00:11:25.400
+not on final forensic reports when a large insurer like all state says in a regulatory filing that
+
+00:11:25.400 --> 00:11:31.900
+believes ai driven cyber attacks beginning november 18 forced it to take applications offline that
+
+00:11:31.900 --> 00:11:37.940
+label is now on the record it also shapes what a security startup can credibly sell when google is
+
+00:11:37.940 --> 00:11:47.260
+in the room. Fair enough. I'll just flag now that the most precise numbers this week came from labs
+
+00:11:47.260 --> 00:11:54.800
+describing their own models, and those labs sell those models. Let's start with what the difference
+
+00:11:54.800 --> 00:12:00.760
+between AI and ordinary automation would even mean. Attackers have used scripts for decades.
+
+00:12:01.360 --> 00:12:06.900
+A script does the same steps every time. If the target looks different from what the script expects,
+
+00:12:06.900 --> 00:12:16.820
+it breaks. And an AI attacker does what exactly? It looks before each step and decides what to do
+
+00:12:16.820 --> 00:12:22.260
+next. Think of a key cut for one lock compared with a locksmith who feels the pins and adjusts.
+
+00:12:22.820 --> 00:12:28.260
+OpenAI's demonstration shows that difference. Under heavy load, a conventional hard-coded
+
+00:12:28.260 --> 00:12:33.980
+exploit stopped in every run. Using the live memory reader and a local copy of the NGINX
+
+00:12:33.980 --> 00:12:38.760
+source code, the model found another usable object, checked its assumptions against the
+
+00:12:38.760 --> 00:12:41.720
+running process, and completed the exploit on the fly.
+
+00:12:43.560 --> 00:12:49.440
+That's exploit development against one server bug. The unemployment portals sound like a
+
+00:12:49.440 --> 00:12:56.140
+different problem. As IP described it, the signs were spikes in claims filed in the names of dead
+
+00:12:56.140 --> 00:13:01.480
+people and unusual numbers of changes to claimants' email and bank details.
+
+00:13:01.480 --> 00:13:07.020
+Right, that's fraud through the front door, not breaking into the server.
+
+00:13:07.700 --> 00:13:09.880
+The locksmith comparison still works, though.
+
+00:13:10.440 --> 00:13:12.980
+A fraud bot sends the same form over and over.
+
+00:13:13.620 --> 00:13:17.700
+An AI agent reads each page, copes with a field it hasn't seen,
+
+00:13:18.180 --> 00:13:21.640
+writes believable free text, and changes tactics when it's blocked.
+
+00:13:23.320 --> 00:13:25.140
+But here's what bothers me.
+
+00:13:25.620 --> 00:13:29.940
+Claims in dead people's names and swapped bank accounts don't need an AI.
+
+00:13:29.940 --> 00:13:35.540
+stolen identity lists and a decent script have done exactly that for years
+
+00:13:35.540 --> 00:13:43.120
+nothing in the reported signs tells you a model was involved I agree and I'd go
+
+00:13:43.120 --> 00:13:48.060
+further the signs IP described are what a fraud attack does not how it was run
+
+00:13:48.060 --> 00:13:53.380
+to tell AI from a script you'd look at behavior in the logs one sign is
+
+00:13:53.380 --> 00:13:57.840
+variation where every session takes a slightly different path another is
+
+00:13:57.840 --> 00:14:02.080
+adaptation where the attacker changes its approach within minutes of a new defense
+
+00:14:02.640 --> 00:14:06.560
+a third is free text answers that read like a fluent human wrote them
+
+00:14:08.640 --> 00:14:10.480
+and the strongest evidence of all
+
+00:14:12.560 --> 00:14:17.840
+evidence from the model provider's side if a lab could say these accounts on our platform
+
+00:14:17.840 --> 00:14:23.760
+drove this traffic that would be close to proof nobody has said that publicly about these incidents
+
+00:14:23.760 --> 00:14:30.480
+okay now cost because that's what the investor question really comes down to
+
+00:14:30.480 --> 00:14:38.760
+people keep saying AI makes attacks cheap is there an actual number the best one is still
+
+00:14:38.760 --> 00:14:46.440
+open AI describing its own pipeline in November it reported that a single run validated 948
+
+00:14:46.440 --> 00:14:52.680
+Linux kernel vulnerabilities with potential local root impact and generated patches for maintainer
+
+00:14:52.680 --> 00:14:58.600
+review. Those are exploits that turn an ordinary user account into full control of the machine.
+
+00:15:00.840 --> 00:15:07.660
+Compared with what? The sources don't give a clean comparison with what a human exploit developer
+
+00:15:07.660 --> 00:15:14.080
+costs, so I won't make one up. What changes is the shape of the cost. A person's time doesn't
+
+00:15:14.080 --> 00:15:23.920
+scale IPI credits do that's a well-funded lab with a model nobody else can use running on a sandbox it
+
+00:15:23.920 --> 00:15:32.660
+built itself real attackers don't get that model that budget or that sandbox true and that's the
+
+00:15:32.660 --> 00:15:38.500
+gap that matters the lab work shows what the best setup can do the question is how much of that
+
+00:15:38.500 --> 00:15:46.100
+reaches criminals through public models and at what price let's split this into what's established
+
+00:15:46.100 --> 00:15:52.900
+and what's only claimed established first all state filed a form 8k the report public companies
+
+00:15:52.900 --> 00:15:59.460
+used to disclose events between quarterly reports it says the company identified periods of suspicious
+
+00:15:59.460 --> 00:16:05.620
+activity in its technology environment took applications offline and suspended access to some
+
+00:16:05.620 --> 00:16:11.940
+systems. Which part of the form did they file it under? I think that matters.
+
+00:16:13.660 --> 00:16:22.440
+It does. They used item 8.01, other events, not item 1.05, the item for material cybersecurity
+
+00:16:22.440 --> 00:16:28.560
+incidents. The filing says Allstate does not expect a material impact on its financial condition.
+
+00:16:29.200 --> 00:16:35.200
+It also says, in its words, the full scope, nature, and impact of the incident are not yet known.
+
+00:16:35.620 --> 00:16:43.620
+So the AI label sits in a voluntary disclosure that says the investigation isn't finished.
+
+00:16:43.620 --> 00:16:46.620
+That's a belief stated in a legal document.
+
+00:16:46.620 --> 00:16:48.620
+It isn't a finding.
+
+00:16:48.620 --> 00:16:50.620
+That's a fair reading.
+
+00:16:50.620 --> 00:16:53.620
+The disruption itself is real.
+
+00:16:53.620 --> 00:17:04.620
+TechCrunch reported, from an internal meeting, that Allstate gave agents operating help of between $500 and $15,000 each, about $2,000 on average.
+
+00:17:04.620 --> 00:17:09.600
+And the states, what's actually confirmed there?
+
+00:17:31.980 --> 00:17:34.300
+Now the weak parts.
+
+00:17:34.620 --> 00:17:37.340
+Kansas called its outage a technical incident.
+
+00:17:38.040 --> 00:17:43.240
+IP itself said it wasn't clear that all nine states it saw offline had been attacked.
+
+00:17:43.240 --> 00:17:51.100
+And as far as I can see, the AI link goes back to one anonymous official and some general expert comment.
+
+00:17:52.840 --> 00:17:59.600
+Correct. The expert IP quoted most was Haywood Talcove of LexisNexis Risk Solutions Government,
+
+00:18:00.100 --> 00:18:03.040
+which sells fraud and identity tools to agencies.
+
+00:18:03.040 --> 00:18:09.880
+He said, now we have a situation for the first time that's generally public where infrastructure is being attacked.
+
+00:18:10.640 --> 00:18:16.460
+That's a reasonable worry from someone whose business benefits from it, not evidence of how the attack was run.
+
+00:18:18.400 --> 00:18:21.040
+CBS also had a useful counterweight.
+
+00:18:21.900 --> 00:18:30.440
+Ed Scudis of the Sands Technology Institute said, sometimes it's a self-inflicted wound of an outage caused by someone trying to patch a system.
+
+00:18:30.440 --> 00:18:37.580
+With labs finding bugs this fast, emergency patching becomes its own cause of outages.
+
+00:18:37.580 --> 00:18:40.340
+Good point.
+
+00:18:40.340 --> 00:18:42.200
+Now the lab claims.
+
+00:18:42.200 --> 00:18:51.360
+OpenAI's exploit post gives no trial count, covers one vulnerability and one test environment, and it hasn't been reproduced independently.
+
+00:18:52.160 --> 00:18:56.300
+It also depended on a live memory-reading bug and access to the source code.
+
+00:18:56.300 --> 00:19:07.680
+Startup Hub's critique called it a vendor demonstrating its own offensive tool, and on the memory reader it said, not every heap overflow comes with one.
+
+00:19:08.260 --> 00:19:13.040
+To be fair, the same piece said the adaptive approach answers a real problem.
+
+00:19:13.580 --> 00:19:17.760
+I'd accept that the technique works. I wouldn't accept that it generalizes.
+
+00:19:17.760 --> 00:19:26.900
+And Google. It says Titanium helped the Chrome team find 140 previously unknown Chromium vulnerabilities.
+
+00:19:27.800 --> 00:19:35.900
+It says a whiz test found a critical bypass in 15 minutes after more than 370 hours of earlier agent runs found nothing.
+
+00:19:36.600 --> 00:19:40.380
+All of that is self-reported, and outsiders can't check it yet.
+
+00:19:40.380 --> 00:19:49.680
+Google's launch post also says the world has seen a surge in A-assisted cyber attacks, without citing any data.
+
+00:19:50.320 --> 00:19:53.520
+That's the line a company writes when it's selling the defense.
+
+00:19:55.180 --> 00:19:58.140
+So how do serious people read the same facts?
+
+00:19:58.140 --> 00:20:00.960
+The AGI forward reading goes like this.
+
+00:20:00.960 --> 00:20:10.400
+Insurance Business, citing a UK government letter, reported that Frontier AI cyber offense capability is doubling roughly every four months.
+
+00:20:11.040 --> 00:20:15.240
+On that view, real-world disruption is exactly what you'd expect next.
+
+00:20:16.820 --> 00:20:23.160
+The AI Realist reading says these attacks look like familiar benefit fraud with a new label on it.
+
+00:20:23.160 --> 00:20:39.040
+The label is useful to almost everyone. Victims look less negligent. Vendors sell more and reporters get a better headline. Until someone shows agent behavior in the logs, the reasonable starting assumption is a conventional campaign.
+
+00:20:39.040 --> 00:20:42.800
+I'd push back on one point.
+
+00:20:43.320 --> 00:20:45.740
+The realist reading doesn't explain the timing well.
+
+00:20:46.380 --> 00:20:50.520
+AI attacks on at least 17 states' unemployment systems in one week,
+
+00:20:50.920 --> 00:20:55.100
+plus all state, plus A-assisted attacks on Canada's government systems
+
+00:20:55.100 --> 00:20:58.720
+that Canada itself has flagged, according to a Yahoo report.
+
+00:20:59.460 --> 00:21:02.020
+A cluster like that fits a cheaper way of attacking,
+
+00:21:02.520 --> 00:21:03.880
+even if it doesn't prove one.
+
+00:21:05.580 --> 00:21:07.940
+It fits. Lots of things fit.
+
+00:21:07.940 --> 00:21:10.740
+A coordinated fraud ring fits too.
+
+00:21:11.240 --> 00:21:13.520
+I'll grant that the cluster moves my estimate.
+
+00:21:13.880 --> 00:21:15.180
+It doesn't settle anything.
+
+00:21:17.420 --> 00:21:20.900
+The market reading is interesting because insurers haven't panicked.
+
+00:21:21.540 --> 00:21:28.140
+Insurance business said London cyber insurers grew from about 25 to about 45 over five years.
+
+00:21:28.800 --> 00:21:31.000
+Plenty of capacity, falling prices.
+
+00:21:32.680 --> 00:21:35.720
+And the policy wording is where it gets complicated.
+
+00:21:36.440 --> 00:21:40.780
+Lloyd's model exclusions for state-backed attacks depend on attribution.
+
+00:21:41.440 --> 00:21:47.680
+The Cloud Security Alliance pointed out that private parties rarely have the evidence those clauses assume.
+
+00:21:48.400 --> 00:21:54.560
+An AI attack by a state-linked group could trigger both a war exclusion and an AI exclusion.
+
+00:21:56.340 --> 00:21:58.740
+Which makes the policy reading concrete?
+
+00:21:59.360 --> 00:22:01.540
+Calling something AI-driven isn't free.
+
+00:22:02.220 --> 00:22:06.220
+Depending on the wording, it can help with regulators and hurt with your insurer.
+
+00:22:07.080 --> 00:22:14.460
+Maryland's emergency declaration and the Inspector General's investigation mean governments will eventually publish findings,
+
+00:22:14.720 --> 00:22:17.860
+and those findings will feed into insurance contracts.
+
+00:22:19.700 --> 00:22:21.400
+That's where I'd land, too.
+
+00:22:21.920 --> 00:22:25.140
+The facts support a cheaper attacker, shown in the lab.
+
+00:22:25.140 --> 00:22:28.440
+They don't yet support a cheaper attacker seen in the wild.
+
+00:22:28.440 --> 00:22:35.740
+Here's our read. We think the cost curve is real because the lab pipelines show it.
+
+00:22:36.260 --> 00:22:39.900
+Whether these specific outages were caused by AI is still open.
+
+00:22:40.580 --> 00:22:45.400
+For builders, though, the contract and insurance questions don't have to wait for that answer.
+
+00:22:47.200 --> 00:22:49.540
+Spell that out for a seed stage company.
+
+00:22:51.240 --> 00:22:55.480
+A startup that sells uptime is writing service-level agreements now.
+
+00:22:55.480 --> 00:23:05.360
+If a customer's outage is blamed on an AI-driven attack, does it count as force majora, the clause for events outside anyone's control, or as a breach?
+
+00:23:05.980 --> 00:23:13.560
+And does the startup's cyber policy have an AI exclusion or a state-backed exclusion that depends on attribution nobody can prove?
+
+00:23:15.200 --> 00:23:17.440
+So that's the diligence question.
+
+00:23:19.160 --> 00:23:21.940
+One question worth exploring might be this.
+
+00:23:21.940 --> 00:23:30.840
+If your largest customer went down for a week and blamed an AI-driven attack, walk us through your contract, your policy wording, and who pays.
+
+00:23:31.420 --> 00:23:35.080
+We'd want to see a founder answer that from the documents, not from memory.
+
+00:23:36.780 --> 00:23:38.600
+And the security wedges.
+
+00:23:39.080 --> 00:23:47.760
+Given that Google is selling titanium at $6 per million input tokens and $30 per million output tokens through Wiz.
+
+00:23:47.760 --> 00:23:55.360
+finding vulnerabilities is turning into a lab feature and titanium is aimed squarely at that
+
+00:23:55.360 --> 00:24:01.340
+the unemployment attacks point somewhere else at the application layer telling an agent from a
+
+00:24:01.340 --> 00:24:06.660
+person on a benefits form is an identity and fraud problem collecting attribution evidence
+
+00:24:06.660 --> 00:24:13.020
+that holds up with an insurer is another gap the csa note warns that evidence quality degrades
+
+00:24:13.020 --> 00:24:19.020
+rapidly in the days following an incident here's where we still disagree
+
+00:24:19.020 --> 00:24:24.200
+Bella you see an evidence collection wedge I see a feature that incident
+
+00:24:24.200 --> 00:24:29.020
+response firms and the big platforms add next quarter nothing yet shows a
+
+00:24:29.020 --> 00:24:34.500
+standalone company there can charge enough to stay independent
+
+00:24:34.500 --> 00:24:39.180
+fair what would change my mind is insurers refusing to pay over
+
+00:24:39.180 --> 00:24:44.680
+attribution. That would create the demand. If they keep paying, you may well be right.
+
+00:24:46.320 --> 00:24:52.480
+So what would settle this? First, published forensics. That could be the Labor Department
+
+00:24:52.480 --> 00:24:58.720
+Inspector General's findings, a state incident report, or a lab's threat report linking accounts
+
+00:24:58.720 --> 00:25:05.180
+on its platform to these attacks. That last one would carry the most weight with me,
+
+00:25:05.180 --> 00:25:08.160
+because it's evidence from the provider's own side.
+
+00:25:08.840 --> 00:25:10.680
+Second, I'd watch all state.
+
+00:25:11.280 --> 00:25:14.300
+Any updated 8K and its annual report,
+
+00:25:14.500 --> 00:25:17.320
+which large insurers typically file in February,
+
+00:25:17.740 --> 00:25:22.000
+will show whether the AI language survives once the lawyers have the facts.
+
+00:25:23.760 --> 00:25:26.100
+Third, the January renewals.
+
+00:25:26.100 --> 00:25:29.100
+If cyber policies add AA-specific exclusions
+
+00:25:29.780 --> 00:25:33.700
+or underwriters start asking how a company detects agent traffic,
+
+00:25:33.700 --> 00:25:38.340
+The market has decided the attribution matters, whatever the forensics say.
+
+00:25:40.500 --> 00:25:41.700
+And one for the labs.
+
+00:25:42.320 --> 00:25:49.160
+Google's 140 chromium bugs should show up as credited fixes in Chrome release notes over the coming months.
+
+00:25:49.760 --> 00:25:52.040
+OpenAI could release trial counts.
+
+00:25:52.640 --> 00:25:56.240
+Either would turn a launch claim into a record people can check.
+
+00:25:57.820 --> 00:26:02.900
+So for now, the cheaper attacker is shown in the lab and believed in the wild.
+
+00:26:03.520 --> 00:26:07.260
+The gap between those two is what we'll be watching over the next few months.
+
+00:26:09.080 --> 00:26:12.060
+That's the deep dive and today's AI briefing.
+
+00:26:12.800 --> 00:26:14.820
+Every source is linked in the show notes,
+
+00:26:14.820 --> 00:26:18.020
+and the AI briefing webpage has the written edition,
+
+00:26:18.500 --> 00:26:20.800
+this deep dive and every past episode.
+
+00:26:21.460 --> 00:26:23.240
+The daily briefing is back tomorrow.
