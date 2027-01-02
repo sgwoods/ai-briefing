@@ -1,0 +1,547 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.840
+On today's AI briefing, someone broke into a standalone Google testing environment over the holidays and copied code from two of its Gemini models.
+
+00:00:12.360 --> 00:00:15.060
+What else they took, Google still hasn't said.
+
+00:00:15.840 --> 00:00:20.020
+This is the AI briefing for Friday, January 1. I'm Michael.
+
+00:00:20.420 --> 00:00:24.700
+This briefing, like everyone, is written and read by AI from public sources.
+
+00:00:24.700 --> 00:00:31.700
+Today, a breach at Google, a scramble over one of mathematics most famous problems and an apology from Anthropic
+
+00:00:31.700 --> 00:00:37.540
+Google says an attacker copied code from two Gemini 4 models, hydrogen and carbon
+
+00:00:37.540 --> 00:00:40.860
+The open question is whether model weights went with it
+
+00:00:40.860 --> 00:00:42.620
+Then the Riemann hypothesis
+
+00:00:42.620 --> 00:00:45.780
+Open AI agents reportedly cracked it
+
+00:00:45.780 --> 00:00:49.960
+Three weeks after an Anthropic researcher announced a proof made with Claude's help
+
+00:00:49.960 --> 00:00:54.080
+On the same day, a Stanford researcher published a proof of their own
+
+00:00:54.080 --> 00:00:58.380
+and Anthropics head of engineering has apologized for two privacy incidents and
+
+00:00:58.380 --> 00:01:03.380
+for being slow to tell users the main stories come first then a handful of
+
+00:01:03.380 --> 00:01:08.960
+quick hits a question worth asking in diligence this week which AI tools can
+
+00:01:08.960 --> 00:01:15.500
+send your code off machine and how would you find out first story and it's an
+
+00:01:15.500 --> 00:01:19.560
+update on the Google breach we started following yesterday Google says the
+
+00:01:19.560 --> 00:01:24.080
+intrusion hit a standalone cloud testing environment over Christmas and code from
+
+00:01:24.080 --> 00:01:29.600
+Gemini for carbon and Gemini for hydrogen was copied resilient cyber notes what Google still
+
+00:01:29.600 --> 00:01:36.320
+hasn't said whether weights were taken who did it or how far it went T's V motion with headlined his
+
+00:01:36.320 --> 00:01:42.580
+take deep mind hacked though neither Google's nor Alphabet's disclosures mentioned deep mind as for
+
+00:01:42.580 --> 00:01:49.160
+the evidence this is Google's own account and only code theft is confirmed our read hasn't moved much
+
+00:01:49.160 --> 00:01:54.660
+A separate environment didn't stop the attacker, so we lean against calling this contained.
+
+00:01:55.320 --> 00:01:59.880
+Until Google addresses the weights, we treat it as a code leak, not model theft.
+
+00:02:00.660 --> 00:02:07.900
+For early-stage builders, startups that break test isolation in AI test environments may find a readier audience.
+
+00:02:08.460 --> 00:02:12.800
+There's a chart on this in today's notes, linked as always in the show notes.
+
+00:02:14.740 --> 00:02:18.640
+Our second story is about mathematics, and it is a messy one.
+
+00:02:19.160 --> 00:02:29.060
+TechCrunch reported yesterday, relaying a New York Times report, that open AI agents cracked the Riemann hypothesis using a method described as tensor geometry.
+
+00:02:29.740 --> 00:02:37.620
+That is the new claim. It comes three weeks after an anthropic researcher announced a proof of the same problem, one aided by Claude.
+
+00:02:37.800 --> 00:02:45.260
+And according to the report, Stanford's Alessandro Massello published a proof described as AI-free that same day.
+
+00:02:45.260 --> 00:02:50.800
+So there are now three rival claims on one of the most famous open problems in mathematics.
+
+00:02:51.620 --> 00:02:53.620
+None of them is verified in the report.
+
+00:02:54.340 --> 00:03:03.440
+For anyone building or backing AI research tools, this is a live test of whether a machine-aided result can be trusted before anyone has checked it.
+
+00:03:04.020 --> 00:03:06.220
+On the evidence, the headline is overstated.
+
+00:03:06.720 --> 00:03:08.300
+This is a second-hand report.
+
+00:03:08.780 --> 00:03:13.700
+It treats announced, unverified, and disputed proofs as if the problem were solved.
+
+00:03:13.700 --> 00:03:19.320
+no verification or checking is shown. There is a fair case for reading more into it.
+
+00:03:19.860 --> 00:03:25.120
+The AGI forward view holds that two labs reporting aided proofs of the same famous
+
+00:03:25.120 --> 00:03:31.580
+problem within weeks is itself a signal. On that reading, machine mathematics may be
+
+00:03:31.580 --> 00:03:37.740
+compounding faster than verification can keep up. We read it more cautiously. A Riemann proof is
+
+00:03:37.740 --> 00:03:43.080
+highly checkable, so the real test is a formal or refereed check, not an announcement.
+
+00:03:43.700 --> 00:03:49.640
+Three rival claims, none verified, look to us like a credit race rather than a result so far.
+
+00:03:50.080 --> 00:03:57.060
+The thing we would watch for is whether any of the three goes through formal checking or review by referees and what comes back.
+
+00:03:57.680 --> 00:04:00.740
+There is a possible opening for early stage companies here.
+
+00:04:00.740 --> 00:04:07.900
+If any of these proofs holds, startups offering formal verification of AI-generated proofs gain a buyer.
+
+00:04:08.640 --> 00:04:12.140
+Labs and journals racing to settle credit would be the ones paying.
+
+00:04:13.700 --> 00:04:19.980
+Third and the last of the main stories, Anthropic and Privacy, now on its third day with us.
+
+00:04:20.540 --> 00:04:25.960
+Rahul Paddle, who leads engineering at Anthropic, posted a personal apology relayed by TechMeme.
+
+00:04:26.400 --> 00:04:29.740
+He said the company disclosed two privacy incidents in the past week.
+
+00:04:29.740 --> 00:04:35.960
+He acknowledged users probably read about them elsewhere first, and that Anthropic was too slow to communicate.
+
+00:04:36.720 --> 00:04:43.500
+He promised published privacy principles, an audit of all vendor relationships, and an audit of its own data collection.
+
+00:04:43.700 --> 00:04:47.220
+He also pledged more staffing and infrastructure in the area.
+
+00:04:47.760 --> 00:04:50.220
+A community note attached to the post pushes back.
+
+00:04:50.720 --> 00:04:55.300
+It says chat titles had been shared with SIFT since June 2024 through cloak tracking.
+
+00:04:55.880 --> 00:05:01.440
+It adds that a device check was a secret test and that both came to light through outside discoveries.
+
+00:05:02.160 --> 00:05:09.800
+For anyone building on a model provider, what that vendor collects and who it shares it with is now squarely a diligence topic.
+
+00:05:11.820 --> 00:05:13.560
+Now, three quick ones.
+
+00:05:13.700 --> 00:05:21.840
+Open AI's Tebow says a June bug made the codex apps and local code changes to Open AI's servers, even with analytics off.
+
+00:05:22.340 --> 00:05:25.820
+He says data from users with training off isn't used for training.
+
+00:05:26.400 --> 00:05:29.980
+The person who flagged it says the diffs held credential-shaped data.
+
+00:05:30.600 --> 00:05:34.660
+Secrets leaving developer machines unnoticed is a real exposure.
+
+00:05:35.500 --> 00:05:39.740
+Second, Anthropic has restricted Claude's ability to help with AI research.
+
+00:05:39.740 --> 00:05:43.940
+Some affected companies are weighing a switch to OpenAI or Google models.
+
+00:05:44.500 --> 00:05:50.080
+As OpenAI prepares for a possible spring IPO, a provider's usage rules can move customers.
+
+00:05:50.800 --> 00:05:52.800
+And SpaceX has released Grok 5.
+
+00:05:53.420 --> 00:06:03.080
+Figures relayed by Latent Space put it third on GDPX, at 29.9% against 29.3% for GPT 6.3 Astra.
+
+00:06:03.500 --> 00:06:06.120
+Artificial analysis ranks it fourth overall.
+
+00:06:06.120 --> 00:06:10.980
+our evidence check calls the headline claims overstated a reminder that
+
+00:06:10.980 --> 00:06:16.500
+rankings depend on the yardstick before we go something to put to any team you
+
+00:06:16.500 --> 00:06:21.280
+back which of their AI tools can ship code off the machine and how would they
+
+00:06:21.280 --> 00:06:26.220
+even know and the one to watch were Gemini for hydrogen or carbon weights
+
+00:06:26.220 --> 00:06:31.440
+taken and by whom a Google statement or an outside forensic report would settle
+
+00:06:31.440 --> 00:06:37.920
+it. That's it for the briefing. Stick around. Bella takes you through today's deep dive on who
+
+00:06:37.920 --> 00:06:44.520
+adapts first, jobs, growth, and governments in 2027 right after this. The written version is
+
+00:06:44.520 --> 00:06:50.340
+on the AI Briefing webpage along with every past episode. The link is in the show notes.
+
+00:06:50.340 --> 00:07:03.840
+thanks michael this is the ai briefing deep dive for friday january 1 who adapts first
+
+00:07:03.840 --> 00:07:10.820
+jobs growth and governments in 2027 i'm bella like the briefing it is written and read by
+
+00:07:10.820 --> 00:07:19.780
+ai from public sources michael stays on to test the evidence part four of our preview of 2027
+
+00:07:19.780 --> 00:07:26.700
+of five this week we have followed the ai curves from raw capability to agents to the falling
+
+00:07:26.700 --> 00:07:32.860
+price of intelligence today we ask who feels it first workers the economy and governments
+
+00:07:32.860 --> 00:07:38.560
+the evidence has been piling up this month in mid-december anthropic published its latest
+
+00:07:38.560 --> 00:07:44.320
+economic index report which says ai has not visibly affected unemployment or wages
+
+00:07:45.040 --> 00:07:52.400
+earlier in december the november jobs report showed u.s payrolls down 6 000. in august stanford's
+
+00:07:52.400 --> 00:07:58.880
+digital economy lab found that young workers in the most a exposed jobs were about 19 below their
+
+00:07:58.880 --> 00:08:05.360
+expected path in november talks in geneva on autonomous weapons ended without a mandate to
+
+00:08:05.360 --> 00:08:12.560
+negotiate a binding treaty the december jobs report is due in early january it is who adapts
+
+00:08:12.560 --> 00:08:20.320
+first and how fast start with jobs because the finding is easy to misread stanford's researchers
+
+00:08:20.320 --> 00:08:27.840
+used adp payroll data they compared 22 to 25 year olds in highly a exposed occupations with peers
+
+00:08:27.840 --> 00:08:35.840
+in less exposed ones by june 2026 employment in the exposed group sat about 19 below its expected
+
+00:08:35.840 --> 00:08:44.680
+path in the july 2025 data that gap was 15 since november 2022 employment for these young workers
+
+00:08:44.680 --> 00:08:52.820
+fell about 11 in the most exposed jobs in the least exposed jobs it rose about 10 how it happens
+
+00:08:52.820 --> 00:08:58.560
+matters the adjustment runs mainly through less hiring not through people being let go in the
+
+00:08:58.560 --> 00:09:04.120
+author's words experienced workers show no comparable gap the declines cluster where ai
+
+00:09:04.120 --> 00:09:09.700
+automates the work where it complements the work employment is flat or rising here is a worked
+
+00:09:09.700 --> 00:09:15.280
+example of our own picture a firm that hires 10 junior analysts every autumn one year it hires
+
+00:09:15.280 --> 00:09:22.060
+eight nobody is laid off pay is unchanged and the senior staff are busier than ever whatever day it
+
+00:09:22.060 --> 00:09:27.540
+is on the pond, the hiring door is where the water reaches first. The doorway is narrowing,
+
+00:09:27.800 --> 00:09:34.760
+but the building is not emptying. Now scale that up. Anthropic notes that graduates aged 22 to 24
+
+00:09:34.760 --> 00:09:40.340
+are about 2% of the labor force. So even a sharp squeeze on them barely moves the headline
+
+00:09:40.340 --> 00:09:45.900
+unemployment rate. That is how two statements can both be true. A real effect on the young
+
+00:09:45.900 --> 00:09:52.640
+and Stanford's own line. We do not see widespread, economy-wide job displacement associated with AI.
+
+00:09:53.580 --> 00:09:59.920
+Money works the same way, a narrow signal inside a big total. A Chicago Fed letter from September
+
+00:09:59.920 --> 00:10:06.580
+says productivity has been growing by about 2.5% per year compared with the pre-pandemic average
+
+00:10:06.580 --> 00:10:14.880
+of 1.1%. It adds, with care, perhaps coincidentally, the faster productivity growth began soon after
+
+00:10:14.880 --> 00:10:16.940
+the public debut of chat GPT.
+
+00:10:17.700 --> 00:10:23.260
+A Chicago Fed working paper surveyed five groups, from academic economists and AA company
+
+00:10:23.260 --> 00:10:24.780
+employees to the general public.
+
+00:10:25.400 --> 00:10:29.820
+Their median expectation was about 2.5% a year of GDP growth.
+
+00:10:30.420 --> 00:10:34.800
+Even if AI progresses rapidly, the experts projected about 4%.
+
+00:10:34.800 --> 00:10:38.340
+Some in the industry talk about growth near 10% a year.
+
+00:10:38.960 --> 00:10:43.680
+Nothing we read gives evidence for that number, and that gap is what this episode is about.
+
+00:10:44.880 --> 00:11:12.020
+Start with what is solid. The Stanford numbers come from payroll records, not surveys, and the authors are candid about the limits. In their words, these are descriptive patterns, not causal estimates of the effect of AI. The Fed data points the same way. The effect is real but narrow. The Kansas City Fed found that the pickup is not yet broad-based. A small set of industries accounts for most gains.
+
+00:11:12.020 --> 00:11:22.340
+The St. Louis Fed notes that adjusted total factor productivity grew only 0.07% over the four quarters to early 2026.
+
+00:11:22.540 --> 00:11:32.120
+Hold on. The line that AI has had no visible effect comes from Anthropic, which sells the models. Isn't that a lab grading its own homework?
+
+00:11:32.740 --> 00:11:40.300
+It is self-reported, and it draws partly on a survey of Claude users. This briefing is itself produced with Claude.
+
+00:11:40.300 --> 00:11:45.900
+The authors also say they picked their 2025 start date partly by looking at the data.
+
+00:11:46.680 --> 00:11:54.240
+Their cautious estimate is that AI has added 0.3 to 1 point a year to U.S. labor productivity growth.
+
+00:11:54.900 --> 00:11:56.200
+Notice the direction, though.
+
+00:11:56.740 --> 00:12:02.700
+A company with a commercial interest is reporting a small effect on jobs, not a large one.
+
+00:12:02.700 --> 00:12:09.720
+And the unemployment gap between more and less exposed workers has held at about one point since 2022.
+
+00:12:10.300 --> 00:12:17.420
+Fair, and the investor side. We keep hearing about startups reaching $100 million in revenue in a year or two.
+
+00:12:17.420 --> 00:12:19.900
+That is where the evidence is weakest.
+
+00:12:20.580 --> 00:12:31.520
+Bessemer's State of AI report found that the fastest-growing group of AI startups it studied averaged about $40 million in annual recurring revenue in their first year.
+
+00:12:31.520 --> 00:12:41.960
+By their second year, that was about $125 million, but their gross margin averaged about 25%, often negative.
+
+00:12:42.600 --> 00:12:51.280
+One AI coding company reportedly passed $2 billion in annualized revenue, but that rests on a single anonymous source.
+
+00:12:52.040 --> 00:12:56.380
+None of these figures is audited, and run rate is rarely defined.
+
+00:12:56.500 --> 00:13:01.000
+So the jobs signal holds up, and the boom story is mostly a forecast.
+
+00:13:01.520 --> 00:13:03.100
+What is claimed but not shown?
+
+00:13:03.460 --> 00:13:05.320
+In our read, three things.
+
+00:13:05.820 --> 00:13:08.840
+First, that AI is causing the young worker gap,
+
+00:13:08.840 --> 00:13:12.080
+rather than interest rates, trade, or remote work,
+
+00:13:12.240 --> 00:13:14.440
+which Anthropic lists as possible causes.
+
+00:13:15.080 --> 00:13:17.520
+Second, that the productivity gains will spread.
+
+00:13:18.100 --> 00:13:23.260
+The St. Louis Fed found about 95% of AI productivity talk on earnings calls
+
+00:13:23.260 --> 00:13:24.840
+is about future gains.
+
+00:13:25.540 --> 00:13:28.400
+Third, that growth near 10% is coming,
+
+00:13:28.400 --> 00:13:33.160
+when the surveyed experts say about 4% even with rapid progress.
+
+00:13:33.880 --> 00:13:36.240
+The same facts read differently.
+
+00:13:36.920 --> 00:13:39.560
+The AGI forward reading starts from the trend.
+
+00:13:40.180 --> 00:13:45.160
+Stanford's gap went from 15% to 19% in about a year of data.
+
+00:13:45.840 --> 00:13:51.780
+On that reading, entry-level work is the leading edge and the national numbers lag behind it.
+
+00:13:51.780 --> 00:13:55.740
+Its strongest point is in the Chicago Fed survey itself,
+
+00:13:55.740 --> 00:14:01.660
+which finds people disagree mainly about AI's economic effects, not its pace.
+
+00:14:02.280 --> 00:14:09.200
+Our best statement of that case, surveys of today's economists may underweight a genuine break from the past.
+
+00:14:09.780 --> 00:14:10.980
+And the A-realist reading.
+
+00:14:11.560 --> 00:14:14.080
+It says the softness may not be AI at all.
+
+00:14:14.700 --> 00:14:19.640
+November payrolls fell 6,000, yet unemployment fell to 4.0%.
+
+00:14:19.640 --> 00:14:29.640
+The New York Fed puts recent graduate unemployment at 5.2%, the lowest in more than a year, though underemployment edged up to 42.5%.
+
+00:14:30.160 --> 00:14:39.900
+Moody's, as CNBC reports it, says AI has added 800,000-plus more jobs than it automated since late 2022.
+
+00:14:40.540 --> 00:14:43.560
+Bella, who gets richer, and can governments keep up?
+
+00:14:44.060 --> 00:14:48.880
+People keep floating dividend ideas where everyone gets a share of what the machines earn.
+
+00:14:48.880 --> 00:15:06.520
+For markets, the key is how central banks respond. The Chicago Fed Letters model says that fully anticipated productivity growth of one percentage point per year over 10 years leads to an interest rate increase of about 50 basis points for the length of the surge.
+
+00:15:06.520 --> 00:15:13.960
+If the central bank waits, in its words, the economy will overheat today and inflation will rise.
+
+00:15:14.660 --> 00:15:20.340
+On who shares the gains, the survey found experts prefer targeted measures like retraining.
+
+00:15:20.800 --> 00:15:25.580
+The public also backs a job guarantee and a universal basic income.
+
+00:15:26.160 --> 00:15:29.580
+On dividends, we found preferences, not outcomes.
+
+00:15:30.240 --> 00:15:32.620
+On governments, the policy reading is mixed.
+
+00:15:32.620 --> 00:15:38.160
+Under a provisional deal, the EU moved its high-risk rules to December 2027.
+
+00:15:38.820 --> 00:15:44.240
+A U.S. executive order set 30- and 90-day deadlines for challenging state AI laws.
+
+00:15:44.820 --> 00:15:49.340
+The slow case is Geneva, where the U.S. and Russia blocked a treaty mandate.
+
+00:15:50.060 --> 00:15:59.380
+Meanwhile, Canada's privacy bill, C-36, adds automated decision transparency with penalties of up to $10 million or 3%.
+
+00:15:59.380 --> 00:16:06.200
+our read is that adaptation starts inside firms at the hiring door long before it shows up in
+
+00:16:06.200 --> 00:16:11.880
+the national numbers we assume entry-level hiring in automatable white-collar work keeps shrinking
+
+00:16:11.880 --> 00:16:19.360
+through 2027 we also assume it does not show up in aggregate unemployment before 2028 if that holds
+
+00:16:19.360 --> 00:16:26.280
+the pressure lands on customers org charts before it lands on gdp that matters for any company that
+
+00:16:26.280 --> 00:16:31.700
+charges per seat because its customers may be cutting seats we also assume the time it takes
+
+00:16:31.700 --> 00:16:36.700
+to reach 100 million dollars in revenue keeps getting shorter and that margins and staying
+
+00:16:36.700 --> 00:16:42.120
+power will decide the winners that venture studies split suggests speed and quality are different
+
+00:16:42.120 --> 00:16:49.960
+things about 25 gross margin for the fastest group about 60 for the steadier one capital is
+
+00:16:49.960 --> 00:16:56.400
+concentrated, too. Crunchbase reports that four rounds took 65% of venture dollars in the first
+
+00:16:56.400 --> 00:17:03.060
+quarter. Third quarter funding then fell 25% from the second. One question worth exploring in
+
+00:17:03.060 --> 00:17:08.800
+diligence. If your customer hires fewer juniors next year, does your revenue grow or shrink?
+
+00:17:09.380 --> 00:17:14.860
+And what is your gross margin after inference costs? Three things would settle much of this.
+
+00:17:14.860 --> 00:17:22.120
+first the jobs data the december report lands in early january and stanford updates its ai
+
+00:17:22.120 --> 00:17:27.420
+indicators every month if the young worker gap keeps widening while experienced workers hold
+
+00:17:27.420 --> 00:17:33.860
+steady the hiring door story gets stronger second breadth we would want productivity gains to spread
+
+00:17:33.860 --> 00:17:41.080
+beyond a small set of industries and total factor productivity to start moving third the state the
+
+00:17:41.080 --> 00:17:48.440
+EU's December 2027 date for high-risk rules and the Geneva Chairs update during 2027 will show
+
+00:17:48.440 --> 00:17:54.760
+whether governance can keep pace with the curve. Tomorrow, in Part 5, the whole assumptions ledger
+
+00:17:54.760 --> 00:18:01.840
+goes up for debate. That's the deep dive and today's AI briefing. Every source is linked in
+
+00:18:01.840 --> 00:18:08.020
+the show notes, and the AI briefing webpage has the written edition, this deep dive and every past
+
+00:18:08.020 --> 00:18:10.120
+episode. The Daily Briefing
+
+00:18:10.120 --> 00:18:10.960
+is back tomorrow.

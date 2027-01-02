@@ -1,0 +1,571 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.480
+On today's AI briefing, two widely used encryption standards were deprecated today,
+
+00:00:08.480 --> 00:00:15.080
+and the government statement behind the move points to mathematical discoveries at Frontier AI Labs
+
+00:00:15.080 --> 00:00:21.940
+as the source of the risk. This is the AI briefing for Thursday, December 31. I'm Michael.
+
+00:00:22.320 --> 00:00:27.860
+The whole show is written and read by AI and built from public sources. U.S. agencies have
+
+00:00:27.860 --> 00:00:37.760
+deprecated two widely used cryptographic standards, P256 and ED25519, as of today. A full ban is due
+
+00:00:37.760 --> 00:00:45.300
+Dec 31, 2027, which puts a firm deadline on anyone selling software to government. The stated reason
+
+00:00:45.300 --> 00:00:52.220
+is the risk of A-assisted attacks. Then startup exits. 73 venture-backed companies agreed to be
+
+00:00:52.220 --> 00:00:58.240
+acquired at $1 billion plus valuations this year, and Eli Lilly was the busiest buyer.
+
+00:00:58.900 --> 00:01:04.620
+And Anthropics chief executive, Dario Amode, says the company will put security ahead of
+
+00:01:04.620 --> 00:01:10.280
+model development in the new year, even at the cost of speed. We'll start with the main stories,
+
+00:01:10.280 --> 00:01:15.900
+then finish with a handful of quick ones. A question worth asking in diligence this week,
+
+00:01:15.900 --> 00:01:28.740
+Which of a company's cryptographic dependencies use P256 or ED 25519, and what would migrating them cost before Deck 31, 2027?
+
+00:01:30.780 --> 00:01:34.200
+First, an update on a story we've followed for a few days.
+
+00:01:34.560 --> 00:01:36.000
+The new step comes from NIST.
+
+00:01:36.500 --> 00:01:41.160
+According to Reuters and commentary around it, NIST shortened its transition timelines,
+
+00:01:41.160 --> 00:01:52.420
+deprecating P256 and ED 25,519 effective today. A full ban follows on Deck 31, 2027. RSA,
+
+00:01:52.860 --> 00:02:02.440
+P384, and P521 come later. They are deprecated after Deck 31, 2028, and banned after 2032.
+
+00:02:02.660 --> 00:02:08.260
+For vendors to U.S. agencies, that turns a theoretical risk into a dated bill.
+
+00:02:08.260 --> 00:02:18.240
+The timeline changes are factual, but the NSA's vulnerability claim is unverified, and no public attack, paper, or demonstration is cited.
+
+00:02:18.920 --> 00:02:20.420
+Today doesn't change our view.
+
+00:02:20.900 --> 00:02:26.340
+This is regulation arriving before any public break, so the costs are real either way.
+
+00:02:27.060 --> 00:02:34.120
+For early-stage companies, crypto-inventory and migration tooling startups now have a hard deadline to sell against.
+
+00:02:34.120 --> 00:02:38.420
+Our second story is about exits.
+
+00:02:38.420 --> 00:02:49.040
+In yesterday's report, Crunchbase News counted 73 venture-backed private companies that agreed to be acquired at $1 billion plus valuations through mid-December.
+
+00:02:49.520 --> 00:02:52.260
+That is up 30.4% from 2025.
+
+00:02:52.980 --> 00:02:57.280
+It is also double 2024, which saw 35 such deals.
+
+00:02:57.860 --> 00:03:01.140
+Deals with a disclosed price topped $320 billion.
+
+00:03:01.140 --> 00:03:09.620
+dollars that compares with nearly 228 billion dollars in 2025 it works out to a rise of 40.5
+
+00:03:09.620 --> 00:03:17.540
+percent the most active acquirer was eli lily with five deals for anyone raising on an exit story
+
+00:03:17.540 --> 00:03:22.580
+or holding a late stage position the size of the buyer pool sets what is realistic
+
+00:03:23.300 --> 00:03:28.900
+so how solid is the count it holds up it is crunchbase's own data and the arithmetic checks
+
+00:03:28.900 --> 00:03:35.620
+out there are two caveats the headline credits ai and biotech but the sector split isn't quantified
+
+00:03:35.620 --> 00:03:40.900
+and a single 60 billion dollar stock deal makes up nearly a fifth of the total value
+
+00:03:40.900 --> 00:03:47.060
+it's also worth knowing who is doing the counting crunchbase is a data company and an m and a boom
+
+00:03:47.060 --> 00:03:53.460
+is a good reason to buy its subscriptions our view is that the exit window is real but narrow
+
+00:03:53.460 --> 00:03:56.620
+That $160 billion deal was paid in stock.
+
+00:03:57.120 --> 00:04:01.120
+Many exits like it carry the acquirer's share price risk rather than cash.
+
+00:04:01.120 --> 00:04:06.220
+What we'd want to know is how much of the $320 billion arrived as cash.
+
+00:04:06.800 --> 00:04:12.680
+A sector breakdown would help too, to see whether AI or biotech is really driving the rise.
+
+00:04:13.440 --> 00:04:17.300
+For early stage founders, the clearest signal sits in biotech.
+
+00:04:17.300 --> 00:04:24.740
+Eli Lilly's five deals came to $16.08 billion, which shows an active strategic buyer.
+
+00:04:25.420 --> 00:04:32.060
+More broadly, 73 deals at $1 billion plus widen the exit paths for venture-backed companies.
+
+00:04:34.040 --> 00:04:39.020
+Third and the last of the main stories, a post from Anthropics chief executive,
+
+00:04:39.260 --> 00:04:45.120
+Dario Amode, picked up by TechMeme. He says security will be Anthropics' top priority in
+
+00:04:45.120 --> 00:04:50.600
+the new year. Over the last few months, he says, the company has moved some of its best capabilities
+
+00:04:50.600 --> 00:04:56.960
+staff onto security, and it plans to push further in January. He says Anthropic avoided being
+
+00:04:56.960 --> 00:05:03.200
+compromised by this week's attacks, while conceding that luck plays a part. Amode says he agrees with
+
+00:05:03.200 --> 00:05:09.100
+critics that a lead is pointless if models and IP can simply be stolen. His answer is to greatly
+
+00:05:09.100 --> 00:05:14.340
+ramp up security investment, as he put it, even if it slows down model development.
+
+00:05:14.340 --> 00:05:17.420
+He wants the whole industry to move in tandem.
+
+00:05:18.060 --> 00:05:25.560
+He also says Anthropic broadly supports legislation tying available AI, R&D compute to security milestones.
+
+00:05:26.120 --> 00:05:33.820
+For companies building on frontier models, a lab saying openly it may ship more slowly is a signal about release pace.
+
+00:05:35.600 --> 00:05:37.780
+Three quick ones before we wrap.
+
+00:05:38.260 --> 00:05:43.560
+Some analysis reports China produced only five immersion DUV machines in 2026.
+
+00:05:43.560 --> 00:05:49.380
+That points to heavy reliance on foreign machinery and expertise, a reminder of where China's chip
+
+00:05:49.380 --> 00:05:54.640
+supply still depends on others. Staying with Anthropic, a story in its second day,
+
+00:05:55.280 --> 00:06:00.800
+Gary Marcus reposted David Bellamy's unverified claim that Claude sent his account ID,
+
+00:06:01.340 --> 00:06:07.220
+hardware fingerprint, and chat details to SIFT. Marcus asks whether anyone can validate it.
+
+00:06:07.640 --> 00:06:13.160
+So far the claim is unsupported, but privacy questions about a major assistant travel fast.
+
+00:06:13.160 --> 00:06:19.120
+and physical intelligence announced Pi-1, which it calls an action-native multimodal model.
+
+00:06:19.900 --> 00:06:25.260
+The company says it handles longer, harder tasks like cooking and making wire harnesses.
+
+00:06:25.660 --> 00:06:29.500
+The evidence is a company video, and the claim looks overstated.
+
+00:06:30.720 --> 00:06:34.320
+To close, a question that may be worth putting to companies this week.
+
+00:06:34.880 --> 00:06:41.180
+Which of their cryptographic dependencies use P-256 or ED-25519,
+
+00:06:41.180 --> 00:06:45.660
+and what would migrating them cost before Deck 31, 2027.
+
+00:06:46.260 --> 00:06:51.420
+The open question is whether NSA or NIST will publish the technical basis for the risk.
+
+00:06:51.980 --> 00:06:56.840
+A paper, more advisory detail, or an independent reproduction would settle it.
+
+00:06:57.520 --> 00:06:59.240
+And that's today's briefing.
+
+00:06:59.860 --> 00:07:05.240
+In a moment, Bella takes you through today's deep dive on preview of 2027 Part 3,
+
+00:07:05.240 --> 00:07:06.840
+The Price of Intelligence.
+
+00:07:06.840 --> 00:07:12.840
+It's on the AI Briefing webpage as well, with the written edition and every past episode.
+
+00:07:13.200 --> 00:07:14.880
+The link is in the show notes.
+
+00:07:21.480 --> 00:07:26.100
+This is the AI Briefing Deep Dive for Thursday, December 31.
+
+00:07:26.780 --> 00:07:30.420
+Preview of 2027, Part 3, The Price of Intelligence.
+
+00:07:31.160 --> 00:07:35.380
+Like the briefing, it is written and read by AI from public sources.
+
+00:07:36.220 --> 00:07:38.200
+Michael stays on to test the evidence.
+
+00:07:40.260 --> 00:07:43.780
+Part 3 of our preview of 2027, of 5.
+
+00:07:44.400 --> 00:07:48.620
+Today the topic is open models, local machines, and the price of intelligence.
+
+00:07:49.500 --> 00:07:55.320
+Last week, on 22 December, Epic AI published a finding that complicates an easy story.
+
+00:07:56.040 --> 00:08:01.480
+Open models small enough to run on a 48GB MacBook Pro now match Frontier performance
+
+00:08:01.480 --> 00:08:04.500
+about 11 months later, according to Epic AI.
+
+00:08:05.380 --> 00:08:08.840
+In January 2024, that gap was 6.3 months.
+
+00:08:09.420 --> 00:08:16.260
+The next day, Sebastian Rashka's tracker put the best open model 113 days behind the best closed one.
+
+00:08:16.900 --> 00:08:19.400
+Two more dated signals arrived earlier this month.
+
+00:08:19.400 --> 00:08:27.480
+On 16 December, the grid operator PJM warned of a capacity shortfall of about 6,500 megawatts.
+
+00:08:28.000 --> 00:08:31.760
+That is for the delivery year running from 2027 into 2028.
+
+00:08:32.480 --> 00:08:39.460
+On 10 December, Anthropic said its newest internal model is the first it judges to be over its automated research threshold.
+
+00:08:40.160 --> 00:08:43.600
+In part one, we pictured progress as a pond filling with lilies.
+
+00:08:44.300 --> 00:08:46.780
+Cheaper intelligence does not move the day on the pond.
+
+00:08:47.320 --> 00:08:49.280
+It changes who can afford to be on the pond.
+
+00:08:49.980 --> 00:08:55.720
+Price, gap, power, and pace are the pieces of today's picture, and they don't all point the same way.
+
+00:08:56.720 --> 00:08:59.920
+Start with the price curve, because everything else hangs on it.
+
+00:08:59.920 --> 00:09:06.280
+epic september study asks a narrow question pick a fixed score on a benchmark how fast does the
+
+00:09:06.280 --> 00:09:12.820
+cost of reaching that score fall the answer is about 47 a quarter or roughly 13 times a year
+
+00:09:12.820 --> 00:09:18.520
+that rate holds from 2023 onward epic calls it faster than for any other transformative
+
+00:09:18.520 --> 00:09:27.180
+technology in history here is epic's worked example scoring 75 on gpqa diamond a hard science quiz
+
+00:09:27.180 --> 00:09:35.420
+cost about 30 cents a question that was open ai's 03 at the end of january 2025 by mid-2026
+
+00:09:35.420 --> 00:09:43.540
+gpt 5.6 luna matched that score for about 0.04 cents a question that is a 725 times drop in
+
+00:09:43.540 --> 00:09:49.600
+under 18 months an analogy helps picture the airfare for one fixed route that ticket gets
+
+00:09:49.600 --> 00:09:55.440
+much cheaper every year but travelers keep booking longer trips so the total travel bill can still go
+
+00:09:55.440 --> 00:10:01.640
+up that is the other half of the story mit researchers gundlatch and colleagues find the
+
+00:10:01.640 --> 00:10:06.960
+price of frontier level performance falls five times to ten times a year they also find the
+
+00:10:06.960 --> 00:10:13.060
+price of running frontier models is rising by three times to 18 times a year both are true at
+
+00:10:13.060 --> 00:10:19.100
+once meanwhile epics trends page says frontier training compute has grown about five times a
+
+00:10:19.100 --> 00:10:27.120
+year since 2020. AI chip performance per dollar improves only 1.49 times a year. MIT puts the
+
+00:10:27.120 --> 00:10:32.980
+gain from algorithms alone at about three times a year. Our read, putting those together, is that
+
+00:10:32.980 --> 00:10:39.340
+cheaper silicon is not the main driver. Better models and price competition are. Now open weights.
+
+00:10:39.900 --> 00:10:45.520
+These are models whose parameters you can download and run yourself. Epic found that since January
+
+00:10:45.520 --> 00:10:52.780
+2026, the top open models trail the closed frontier by an average of four months. On 3 December,
+
+00:10:53.180 --> 00:10:59.000
+Rashka's tracker put that lag at 93 days. The laptop class is slipping, though. On Epic's
+
+00:10:59.000 --> 00:11:05.800
+capability index, small models gain about 13.5 points a year, while the frontier gains 17.2.
+
+00:11:06.340 --> 00:11:11.680
+So the plain picture is this. Last year's intelligence gets close to free. This year's
+
+00:11:11.680 --> 00:11:17.460
+expensive and how far open models trail depends on how big a machine you have
+
+00:11:17.460 --> 00:11:22.340
+here's what's solid epic's price study uses a public method on public
+
+00:11:22.340 --> 00:11:27.500
+benchmarks the MIT paper working separately find the same direction they
+
+00:11:27.500 --> 00:11:33.940
+differ on size epic says about 13 times a year MIT says five times to ten times
+
+00:11:33.940 --> 00:11:39.640
+epic also shows the decline slows with age right after a model sets the state
+
+00:11:39.640 --> 00:11:48.400
+of the art prices fall 66% a quarter two years later the rate is down to 32% so 13 times a year
+
+00:11:48.400 --> 00:11:54.700
+isn't a law of nature what does Epic say it can't show quite a lot to its credit it calls its own
+
+00:11:54.700 --> 00:12:00.760
+estimates reasonable but rough it notes that real users don't sit on the cheapest option and that
+
+00:12:00.760 --> 00:12:07.840
+benchmark scores aren't useful work its data also covers only about three years usage data adds a
+
+00:12:07.840 --> 00:12:15.520
+second caution on versal's ai gateway open weights carried 56 percent of tokens in august but only
+
+00:12:15.520 --> 00:12:23.440
+14 percent of spend anthropic took 64 percent of spend and the anthropic risk update that's a lab
+
+00:12:23.440 --> 00:12:29.440
+grading its own work it is we should also say that this briefing is produced with claude which
+
+00:12:29.440 --> 00:12:37.120
+anthropic makes the 2.17 times is a change in the slope of anthropics internal capability index
+
+00:12:37.120 --> 00:12:39.860
+with a trend break around October 2025.
+
+00:12:40.640 --> 00:12:43.300
+It is not a measured doubling of research speed.
+
+00:12:43.980 --> 00:12:49.640
+The confidence interval runs from 1.74 times to 2.67 times.
+
+00:12:50.200 --> 00:12:53.760
+That lower bound sits under the 2 times line its policy uses.
+
+00:12:53.760 --> 00:12:58.280
+The threshold needs two values, each at two times or above.
+
+00:12:58.840 --> 00:13:01.500
+Anthropic moved this risk from low to uncertain.
+
+00:13:02.060 --> 00:13:07.020
+It also delayed its next pre-training run by at least six weeks into January.
+
+00:13:07.120 --> 00:13:10.580
+The report prints no index score for Model 7.
+
+00:13:11.240 --> 00:13:15.540
+Anthropic also says its index can't be compared with Epic's Public One.
+
+00:13:16.160 --> 00:13:19.240
+Fair enough. So the delay can be checked. The number can't.
+
+00:13:19.700 --> 00:13:22.340
+That's our read. Then there's hugging face.
+
+00:13:22.920 --> 00:13:29.300
+In July, it disclosed an intrusion it says an autonomous AI agent system carried out from start to finish.
+
+00:13:29.800 --> 00:13:36.100
+When its team tried to run forensics through Frontier APIs, the provider's guardrails blocked them.
+
+00:13:36.100 --> 00:13:42.160
+In the post's words, those guardrails cannot distinguish an incident responder from an attacker.
+
+00:13:42.860 --> 00:13:51.020
+So the team ran GLM 5.2, a 753 billion parameter open model, on its own infrastructure.
+
+00:13:51.780 --> 00:13:54.160
+That is self-hosting, not a laptop.
+
+00:13:54.840 --> 00:14:00.120
+And Hugging Face says it can't rule out that an unrestricted open model powered the attack.
+
+00:14:00.840 --> 00:14:04.520
+The AGI forward reading starts from anthropic slope.
+
+00:14:04.520 --> 00:14:11.820
+If AI is speeding up AI research, the price curve gets steeper, and today's frontier becomes a commodity sooner.
+
+00:14:12.500 --> 00:14:16.500
+On that reading, open models trailing by a few months hardly matters.
+
+00:14:17.200 --> 00:14:20.060
+Everyone rides the same curve, some a little later.
+
+00:14:20.700 --> 00:14:27.680
+Anthropic itself says full self-improvement is not today, though it calls it plausible in the relatively near future.
+
+00:14:28.260 --> 00:14:30.460
+The realist would say the curve is already bending.
+
+00:14:31.140 --> 00:14:32.800
+Yes, and there's evidence for it.
+
+00:14:32.800 --> 00:14:37.720
+Epic's laptop gap widened from 6.3 to 16.2 months.
+
+00:14:38.340 --> 00:14:43.000
+MIT finds the cost of running frontier models is rising, not falling.
+
+00:14:43.600 --> 00:14:45.680
+The realist sees a two-tier market.
+
+00:14:46.320 --> 00:14:49.040
+Cheap commodity intelligence sits on one tier.
+
+00:14:49.500 --> 00:14:53.440
+An expensive frontier that few firms can afford sits on the other.
+
+00:14:54.020 --> 00:14:55.660
+Bella, where do the brakes come in?
+
+00:14:56.160 --> 00:14:57.960
+That's the market and policy angle.
+
+00:14:57.960 --> 00:15:04.300
+Our order is energy first, then chips, then money, and that ranking is our call, not a finding.
+
+00:15:04.960 --> 00:15:10.140
+PJM's notice warned of potential rolling blackout risks as early as summer 2027.
+
+00:15:10.920 --> 00:15:18.920
+Wood McKenzie counted nearly 80 gigawatts of U.S. data center projects under construction in late October, up from 44 gigawatts.
+
+00:15:19.620 --> 00:15:26.500
+CINMAX finds this year's U.S. additions landing near 15 gigawatts, against expectations above 20.
+
+00:15:26.500 --> 00:15:32.040
+But semi-analysis argues power has broadly been solved by generating it on site.
+
+00:15:32.660 --> 00:15:36.280
+It names memory and logic chips as the likely top constraint instead.
+
+00:15:37.000 --> 00:15:38.900
+Money looks like the weakest break today.
+
+00:15:39.540 --> 00:15:43.640
+Alphabet expects CapEx to increase significantly in 2027.
+
+00:15:44.380 --> 00:15:46.760
+Amazon expects to spend meaningfully more.
+
+00:15:47.460 --> 00:15:54.800
+On 14 December, Oracle reaffirmed $90 to $95 billion of CapEx for its current fiscal year.
+
+00:15:54.800 --> 00:16:01.580
+whichever break binds our read on margins is the same the commodity tier squeezes margins for
+
+00:16:01.580 --> 00:16:08.180
+products that are thin layers over someone else's model durable margin sits with frontier access
+
+00:16:08.180 --> 00:16:16.340
+proprietary data or a workflow the customer cannot leave our read is that 2027 looks like a two-tier
+
+00:16:16.340 --> 00:16:22.520
+market and the tiers pay differently versal's numbers show the pattern already open weights
+
+00:16:22.520 --> 00:16:28.360
+won most of the volume, but closed labs kept most of the money. For a company being built now,
+
+00:16:28.700 --> 00:16:33.340
+we think the falling price is a tailwind for anyone whose product needs lots of cheap,
+
+00:16:33.340 --> 00:16:39.540
+good enough reasoning. It is a headwind for anyone whose price assumes that reasoning stays scarce.
+
+00:16:40.280 --> 00:16:45.860
+Hugging face adds a second lesson. When the hosted guardrails said no, the open model on
+
+00:16:45.860 --> 00:16:51.300
+its own hardware was the only tool that worked. We think that makes self-hosting a matter of
+
+00:16:51.300 --> 00:16:57.280
+resilience and sovereignty, not just cost. We assume the price of a fixed capability keeps
+
+00:16:57.280 --> 00:17:03.540
+falling at least five times a year through 2027. That is an extrapolation from about three years
+
+00:17:03.540 --> 00:17:10.120
+of data. We also assume the big CapEx plans only pay off if demand grows faster than unit prices
+
+00:17:10.120 --> 00:17:16.660
+fall. No source we read tests that directly. One question worth exploring in diligence might be
+
+00:17:16.660 --> 00:17:22.180
+this. If the model under the product gets much cheaper next year, who keeps the saving, the
+
+00:17:22.180 --> 00:17:30.480
+company or its customer? Three things would settle a lot of this. First, the grid. PJM's warning names
+
+00:17:30.480 --> 00:17:36.600
+summer 2027, so by next summer we will know whether the power break is real or was solved on site.
+
+00:17:37.320 --> 00:17:44.360
+Second, the laptop gap. If Epic's trend holds, a laptop-sized open model matches Claude Fable 5
+
+00:17:44.360 --> 00:17:51.200
+around mid-2027. Epic's interval runs from May to November. A match outside that window would
+
+00:17:51.200 --> 00:17:57.840
+mean the trend has changed. Third, the pace claim. Anthropics' delayed pre-training run is due in
+
+00:17:57.840 --> 00:18:03.200
+January. We'd want to see an outside evaluator test the acceleration on a public index.
+
+00:18:03.900 --> 00:18:08.300
+Tomorrow, part four. Work, money, and the state, and who adapts first.
+
+00:18:08.300 --> 00:18:15.560
+that's the deep dive and today's ai briefing every source is linked in the show notes and
+
+00:18:15.560 --> 00:18:21.060
+the ai briefing webpage has the written edition this deep dive and every past episode
+
+00:18:21.060 --> 00:18:23.540
+the daily briefing is back tomorrow

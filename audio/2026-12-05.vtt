@@ -1,0 +1,829 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.280
+On today's AI briefing, we think the China question matters more than the late filing.
+
+00:00:09.960 --> 00:00:16.860
+This is the AI briefing for Saturday, December 5. I'm Michael. Like everything here, this briefing
+
+00:00:16.860 --> 00:00:23.800
+is written and read by AI from public sources. NVIDIA has delayed a quarterly filing and flagged
+
+00:00:23.800 --> 00:00:30.480
+weaknesses in its financial controls. That comes as claims grow that more than 1.5 gigawatts of
+
+00:00:30.480 --> 00:00:36.640
+restricted chips reach China. If export controls are leaking at that scale, the response could
+
+00:00:36.640 --> 00:00:43.180
+tighten chip supply for everyone. OpenAI's annualized revenue is reportedly holding at
+
+00:00:43.180 --> 00:00:49.560
+about $50 billion, flat for two months even as its newest model got cheaper. That is the first
+
+00:00:49.560 --> 00:00:54.640
+real look at whether demand keeps pace with price cuts. We also cover a dispute over how much
+
+00:00:54.640 --> 00:01:00.440
+access OpenAI gave Apollo research in a safety pilot, and an Anthropic co-founder has published
+
+00:01:00.440 --> 00:01:05.420
+the company's retraining loss curve, which stayed flat while measured capability rose.
+
+00:01:06.040 --> 00:01:09.120
+The main stories come first, then a couple of quick hit.
+
+00:01:11.820 --> 00:01:19.060
+First story, an update on NVIDIA, which we began following yesterday. NVIDIA has flagged material
+
+00:01:19.060 --> 00:01:26.180
+weaknesses in its financial controls, as Marriott Shock pointed out. It also delayed its Q4-2026
+
+00:01:26.180 --> 00:01:33.720
+filing while the board probes C.E.O. Jensen Huang's conduct. Semi-analysis reports that over 1.5
+
+00:01:33.720 --> 00:01:38.800
+gigawatts of restricted chips reached China, with trade data showing a discrepancy.
+
+00:01:39.460 --> 00:01:46.240
+The All In podcast says Congress scrutinized Alice Huang, Jensen Huang's wife, over espionage
+
+00:01:46.240 --> 00:01:52.000
+allegations, but those hearing details are unconfirmed. A separate claim about circular
+
+00:01:52.000 --> 00:01:58.180
+financing has no evidence behind it. Our read stands. The China question matters more than
+
+00:01:58.180 --> 00:02:04.540
+the late filing. If that much restricted hardware moved, export controls are leaking at scale,
+
+00:02:04.540 --> 00:02:07.940
+and the political response could tighten supply for everyone.
+
+00:02:09.300 --> 00:02:15.020
+With NVIDIA re-evaluating Taiwan's shipments, startups counting on its capacity may see
+
+00:02:15.020 --> 00:02:24.440
+slower deliveries, and a second compute provider is worth more. The second story is about OpenAI's
+
+00:02:24.440 --> 00:02:30.120
+money. TechCrunch reported today that OpenAI's annualized revenue reached about $50 billion
+
+00:02:30.120 --> 00:02:36.400
+by November. That is unchanged from two months earlier. The flat line comes at a busy moment.
+
+00:02:37.040 --> 00:02:43.620
+OpenAI launched its GPT 6.2 models last month, and a billing issue meant users got discounts
+
+00:02:43.620 --> 00:02:50.340
+until it was fixed. So how solid is the report? It is second-hand but credible, and the flat run
+
+00:02:50.340 --> 00:02:57.160
+rate looks well supported. What it cannot yet tell us is why. It is too early to blame the new models.
+
+00:02:57.700 --> 00:03:03.960
+Here is how we read it. Two flat months at about $50 billion while Astra got 20% cheaper
+
+00:03:03.960 --> 00:03:10.960
+is the first real test of whether demand can outrun price cuts. So far, demand is not outrunning them.
+
+00:03:10.960 --> 00:03:17.500
+That matters for anyone building on OpenAI. Apps there now get Astra tokens 20% cheaper.
+
+00:03:18.060 --> 00:03:21.620
+A startup that prices per task keeps that saving as margin.
+
+00:03:22.460 --> 00:03:28.340
+A per-token reseller likely has to pass it on to customers. So a useful question for a company
+
+00:03:28.340 --> 00:03:34.100
+built on these models might be whether it charges per task or per token. The market reads the same
+
+00:03:34.100 --> 00:03:40.180
+numbers differently. On that reading, a run rate of about $50 billion that held through a billing
+
+00:03:40.180 --> 00:03:46.560
+glitch and forced discounts shows resilience, not a stall. And two months is too short a window to
+
+00:03:46.560 --> 00:03:51.080
+call a plateau. A few more months of data should tell us which reading is right.
+
+00:03:53.940 --> 00:04:00.020
+Our third story stays with OpenAI, but moves from its revenue to how it handles outside scrutiny.
+
+00:04:00.720 --> 00:04:06.160
+TechCrunch reported yesterday on a dispute over Apollo Research's access in an OpenAI safety
+
+00:04:06.160 --> 00:04:11.880
+pilot. Apollo's Alex Mank says OpenAI scoped the assessment to one part of one model's training.
+
+00:04:12.540 --> 00:04:18.020
+The sharper charge comes from Nightingale, not Mank. That charge is that this falls short of
+
+00:04:18.020 --> 00:04:25.540
+Altman's employee-like promise. OpenAI's Mark Chen pushes back. In Chen's account, Apollo got
+
+00:04:25.540 --> 00:04:31.560
+the company's highest compute RL run to date, plus transcripts and access to staff. How well
+
+00:04:31.560 --> 00:04:33.360
+How does the reporting hold up?
+
+00:04:33.360 --> 00:04:36.560
+Well, both sides agree on what Apollo received.
+
+00:04:36.560 --> 00:04:38.940
+They disagree on whether it was enough.
+
+00:04:38.940 --> 00:04:42.320
+TechCrunch reports the conflict without taking a side.
+
+00:04:42.320 --> 00:04:43.800
+Where we come down is this.
+
+00:04:43.800 --> 00:04:49.340
+A review whose scope the lab sets sits closer to self-assessment than to an audit.
+
+00:04:49.340 --> 00:04:52.840
+That gap is also an opening.
+
+00:04:52.840 --> 00:04:57.340
+Independent evaluators who can secure access terms in writing before the work starts have
+
+00:04:57.340 --> 00:04:59.240
+something real to offer.
+
+00:04:59.240 --> 00:05:04.800
+For safety evaluation startups, the product exists, but their revenue depends on access
+
+00:05:04.800 --> 00:05:06.640
+terms the lab sets.
+
+00:05:06.640 --> 00:05:11.880
+So the first diligence question for one of them might simply be who controls the scope.
+
+00:05:11.880 --> 00:05:17.340
+That question of who sets the terms carries into our last main story, where a lab publishes
+
+00:05:17.340 --> 00:05:22.040
+numbers about itself.
+
+00:05:22.040 --> 00:05:25.720
+The fourth and last of the main stories comes from Anthropic.
+
+00:05:25.720 --> 00:05:30.960
+Co-founder and chief science officer, Jard Kaplan published the company's per-training loss curve.
+
+00:05:31.540 --> 00:05:35.040
+It includes Anthropik's most capable internally deployed model.
+
+00:05:35.680 --> 00:05:37.820
+Latent Space picked out the striking detail.
+
+00:05:38.520 --> 00:05:43.500
+Sonnet 3.5 through 3.7 showed nearly identical per-training loss.
+
+00:05:43.500 --> 00:05:52.720
+Yet on Anthropik's internal capabilities index, those models climbed from 130 to 133, then to 140.
+
+00:05:52.720 --> 00:05:59.080
+Kaplan's verdict was that loss is clearly informative, and the Post backs it as part
+
+00:05:59.080 --> 00:06:04.960
+of a pacing regime. But Kaplan also argued that gains from RL are invisible in loss.
+
+00:06:04.960 --> 00:06:10.640
+A loss cap on its own, the Post says, would push labs toward more RL. How much weight
+
+00:06:10.640 --> 00:06:16.640
+can this bear? The evidence is mixed. The curve release itself is verified. The Post
+
+00:06:16.640 --> 00:06:22.000
+training gains, the index improvements, and the claims about flop thresholds all rest
+
+00:06:22.000 --> 00:06:29.560
+on internal metrics. Nobody outside has validated the loss or capability data. Our take is simple.
+
+00:06:30.160 --> 00:06:35.880
+Strip away the framing and the plain result is flat loss while the internal index rose from 130
+
+00:06:35.880 --> 00:06:42.700
+to 140. We read that as evidence that post-training now drives capability, measured entirely on
+
+00:06:42.700 --> 00:06:50.000
+Anthropics' own yardsticks. If so, startups selling post-training, RL environments and evals gain
+
+00:06:50.000 --> 00:06:57.840
+ground. Seed bets on pro-training alone get harder to justify. The AGI forward reading of the same
+
+00:06:57.840 --> 00:07:04.100
+chart is more bullish. Flat loss with rising capability shows RL and post-training still
+
+00:07:04.100 --> 00:07:10.280
+compounding. On that view, progress has found a new scaling axis rather than hit a ceiling.
+
+00:07:10.940 --> 00:07:16.760
+An outside check on anthropics numbers would go a long way towards settling which reading holds.
+
+00:07:20.000 --> 00:07:22.000
+Two quick ones before we close.
+
+00:07:22.240 --> 00:07:23.760
+First, an update.
+
+00:07:23.920 --> 00:07:29.120
+Anthropics Levin-Alperge claims an A-assisted proof of the generalized Riemann hypothesis
+
+00:07:29.240 --> 00:07:31.520
+using an unreleased Claude model.
+
+00:07:31.760 --> 00:07:35.360
+Unnamed lean researchers say it passes lean and mathlib.
+
+00:07:35.520 --> 00:07:39.440
+An Anthropic colleague has since cut it to 300,000 lines.
+
+00:07:39.680 --> 00:07:43.680
+Until independent review finishes, the claim looks overstated.
+
+00:07:43.840 --> 00:07:49.520
+An OpenAI scrapped GPT 6.1 Astra after weaker safety evals.
+
+00:07:50.000 --> 00:07:57.140
+Its replacement, GPT 6.2 Astra, costs 20% less per token than the original.
+
+00:07:57.860 --> 00:08:06.380
+It trails Claude Fable 5.2 on most independent tests but costs far less, so the pitch is price, not peak quality.
+
+00:08:08.120 --> 00:08:19.200
+Worth asking a company this week, if its GPU supplier or model provider hit an export, filing or billing shock tomorrow, what would it switch to and how fast?
+
+00:08:19.200 --> 00:08:25.420
+and the one to watch is NVIDIA's filed 10Q restated figures or China shipment numbers
+
+00:08:25.420 --> 00:08:31.500
+with the auditor's view on controls will show whether this is governance or revenue quality.
+
+00:08:33.340 --> 00:08:39.460
+That's the briefing. Stay with me. Right after this, Bella takes you through today's deep dive
+
+00:08:39.460 --> 00:08:45.900
+on price, not parity, who keeps the savings. You can also read it or listen to it on its own on
+
+00:08:45.900 --> 00:08:50.960
+the AI Briefing webpage, where you'll find the written edition in every past episode.
+
+00:08:51.380 --> 00:08:53.160
+The link is in the show notes.
+
+00:09:00.700 --> 00:09:06.380
+Thanks, Michael. This is the AI Briefing weekly deep dive for Saturday, December 5.
+
+00:09:06.800 --> 00:09:12.560
+Price, not parody. Who keeps the savings? I'm Bella, and with me is Michael, whose job this
+
+00:09:12.560 --> 00:09:18.400
+week is to push back. Like the briefing, it is written and read by AI from public sources.
+
+00:09:21.180 --> 00:09:26.400
+For the past few weeks, the most interesting number in AI hasn't been a benchmark score.
+
+00:09:26.980 --> 00:09:32.080
+It's been the cost of finishing a task. OpenAI's GPT 6.1,
+
+00:09:32.080 --> 00:09:36.200
+SOL scored 52 on Artificial Analysis Intelligence Index,
+
+00:09:36.680 --> 00:09:40.500
+one point below the flagship GPT-6 Astra at 53.
+
+00:09:42.560 --> 00:09:47.820
+Artificial analysis measured SOL at $0.72 per task.
+
+00:09:48.460 --> 00:09:51.240
+Astra cost $3.26 per task.
+
+00:09:54.040 --> 00:09:57.580
+Before we celebrate Bella, whose numbers are those,
+
+00:09:58.080 --> 00:10:00.660
+is this OpenAI grading its own homework?
+
+00:10:03.680 --> 00:10:06.000
+Partly, and the parts are easy to separate.
+
+00:10:06.700 --> 00:10:10.760
+OpenAI claims near parity with Astra at one-fifth of the per token price.
+
+00:10:11.420 --> 00:10:16.900
+Artificial Analysis, an independent benchmarking firm, ran the per-task tests itself.
+
+00:10:17.600 --> 00:10:21.500
+The batch reports that those tests largely support OpenAI's claim,
+
+00:10:21.900 --> 00:10:24.860
+though Anthropic and Google models lead on some measures.
+
+00:10:27.660 --> 00:10:31.360
+Fair enough. And the claim that Meta joined the frontier.
+
+00:10:34.260 --> 00:10:37.420
+Meta released MuseWonder and MuseWonder Full.
+
+00:10:38.220 --> 00:10:46.080
+Simon Willison reports that artificial analysis scores Muse Wonder at max reasoning as equivalent to GPT 6.1 Sol.
+
+00:10:46.700 --> 00:10:54.320
+Then on December 1, Amazon released Ergo, its first open-weight model, and made it available through Amazon Bedrock.
+
+00:10:57.140 --> 00:11:01.040
+So the top of the market is getting crowded and prices are sliding.
+
+00:11:01.700 --> 00:11:07.320
+My question is whether the frontier itself is getting cheaper or only the tier just below it.
+
+00:11:07.420 --> 00:11:09.640
+Those are very different stories.
+
+00:11:12.560 --> 00:11:15.240
+That's the question this episode is built around.
+
+00:11:15.840 --> 00:11:19.920
+If capability is converging and price is falling, who keeps the money?
+
+00:11:20.400 --> 00:11:23.440
+The labs, the apps built on top, or the customer?
+
+00:11:24.140 --> 00:11:27.840
+And what does a falling model bill actually do to a startup's gross margin,
+
+00:11:28.200 --> 00:11:31.580
+the share of revenue left after the direct cost of serving it?
+
+00:11:33.300 --> 00:11:34.480
+Start with the unit.
+
+00:11:34.480 --> 00:11:40.120
+Labs quote prices per million tokens, the chunks of text a model reads and writes.
+
+00:11:40.800 --> 00:11:43.440
+SAW lists at $2 in and $10 out.
+
+00:11:44.000 --> 00:11:46.840
+Astra lists at $10 in and $50 out.
+
+00:11:48.440 --> 00:11:51.320
+And that's the number everyone puts on a slide.
+
+00:11:51.800 --> 00:11:52.720
+Why isn't it enough?
+
+00:11:54.460 --> 00:11:57.280
+Because nobody buys tokens for their own sake.
+
+00:11:57.760 --> 00:11:58.860
+You buy finished work.
+
+00:11:59.340 --> 00:12:01.540
+Think of fuel price against cost per trip.
+
+00:12:01.540 --> 00:12:05.900
+Cheap fuel doesn't help if the car burns three times as much getting there.
+
+00:12:07.980 --> 00:12:10.040
+Amazon's Ergo shows this well.
+
+00:12:10.760 --> 00:12:17.560
+Latent Space reports that Ergo matches GPT 6.1 Terra at medium reasoning on the overall index.
+
+00:12:18.140 --> 00:12:26.640
+But Ergo uses about 139,000 output tokens per task, including reasoning, against about 11,000 for Terra.
+
+00:12:26.640 --> 00:12:33.760
+So, Ergo's cheap per token price could be swallowed by a model that thinks out loud
+
+00:12:33.760 --> 00:12:35.820
+12 times longer.
+
+00:12:35.820 --> 00:12:37.680
+That's the mileage problem.
+
+00:12:37.680 --> 00:12:42.820
+What does artificial analysis actually measure then?
+
+00:12:42.820 --> 00:12:46.120
+The Intelligence Index combines 10 benchmarks.
+
+00:12:46.120 --> 00:12:51.920
+For each model, artificial analysis adds up input, cached, reasoning, and answer tokens
+
+00:12:51.920 --> 00:12:56.260
+at that model's prices, then divides by the number of tasks.
+
+00:12:56.260 --> 00:13:03.940
+trip cost not a fuel price it's a trip cost on their roads Bella a legal review
+
+00:13:03.940 --> 00:13:08.620
+or a support ticket isn't one of their ten benchmarks what would a smart
+
+00:13:08.620 --> 00:13:15.100
+listener running a product want to know whether the pricing has fine print it
+
+00:13:15.100 --> 00:13:22.060
+usually does anthropics new Claude haiku 5.5 matches GPT 6 Luna exactly at 10
+
+00:13:22.060 --> 00:13:26.280
+cents in and 50 cents out, but only up to 100,000 tokens.
+
+00:13:27.060 --> 00:13:30.060
+Past that, Haiku's price rises five times.
+
+00:13:32.260 --> 00:13:38.200
+Willison also found that Haiku 5.5's new tokenizer splits the same long prompt into
+
+00:13:38.200 --> 00:13:43.120
+about 1.25 times as many tokens as Haiku 4.5.
+
+00:13:43.780 --> 00:13:46.600
+In his words, there's a hidden price increase there.
+
+00:13:46.600 --> 00:13:54.560
+So, identical sticker prices can hide a different build depending on prompt length and how text is chopped up.
+
+00:13:55.140 --> 00:13:58.140
+Now do the margin arithmetic for me. Slowly.
+
+00:14:00.080 --> 00:14:01.340
+Here's a hypothetical.
+
+00:14:03.240 --> 00:14:06.240
+That's the pitch deck version. Here's the catch.
+
+00:14:06.760 --> 00:14:09.900
+Every competitor gets the same price cut on the same day.
+
+00:14:10.380 --> 00:14:12.520
+Why would the customer keep paying $5?
+
+00:14:12.520 --> 00:14:17.620
+They probably won't, at least not for long.
+
+00:14:18.160 --> 00:14:21.340
+The falling bill is a tide that lifts every boat at once.
+
+00:14:21.340 --> 00:14:25.400
+It improves margins only until rivals reprice to win deals.
+
+00:14:27.020 --> 00:14:28.780
+And there's a second catch.
+
+00:14:29.300 --> 00:14:30.120
+Agents loop.
+
+00:14:30.560 --> 00:14:33.400
+They reread long contexts and take many steps.
+
+00:14:33.960 --> 00:14:41.420
+If the cheaper model needs more steps or the product starts doing more per task, the token count rises and eats the saving.
+
+00:14:43.500 --> 00:14:44.140
+Agreed.
+
+00:14:44.480 --> 00:14:46.140
+So the plain version is this.
+
+00:14:46.620 --> 00:14:49.380
+The price of a fixed level of capability is collapsing.
+
+00:14:50.040 --> 00:14:53.840
+Whether any of that becomes profit depends on who can avoid passing it on.
+
+00:14:55.660 --> 00:14:58.340
+Let's separate what's measured from what's claimed.
+
+00:14:58.960 --> 00:15:02.100
+The strongest long-run evidence comes from Epic AI,
+
+00:15:02.640 --> 00:15:04.300
+an independent research group.
+
+00:15:05.920 --> 00:15:08.980
+That works out to roughly 13 times per year.
+
+00:15:09.660 --> 00:15:13.080
+Epic also found the speed depends on how new the capability is.
+
+00:15:13.800 --> 00:15:17.800
+Newly's state-of-the-art performance gets cheaper at 75 times a year,
+
+00:15:18.180 --> 00:15:21.780
+and two years later the rate slows to 4.7 times.
+
+00:15:23.660 --> 00:15:28.180
+That's the most important number in this episode, and it cuts against the hype.
+
+00:15:28.820 --> 00:15:32.080
+Capability gets cheap fast once it's yesterday's frontier.
+
+00:15:32.920 --> 00:15:37.720
+Epic's own caveats include bench-maxing, meaning models tuned for the tests,
+
+00:15:37.720 --> 00:15:39.840
+and only three years of data.
+
+00:15:41.380 --> 00:15:44.080
+A second estimate points the same way.
+
+00:15:44.820 --> 00:15:48.640
+Andresen Horowitz, which invests heavily in AI applications,
+
+00:15:49.340 --> 00:15:52.600
+argued in 2024 that the cost for equivalent performance
+
+00:15:52.600 --> 00:15:54.980
+was falling by 10 times every year.
+
+00:15:57.480 --> 00:16:01.800
+I-16Z benefits if founders believe input costs will melt away.
+
+00:16:02.400 --> 00:16:06.620
+To be fair, the same post said the declines rate may slow down.
+
+00:16:06.620 --> 00:16:13.680
+It also noted that OpenAI kept its top model at GPT-3's launch price per output token.
+
+00:16:15.260 --> 00:16:17.540
+Which supports your point about the frontier.
+
+00:16:18.220 --> 00:16:19.620
+Look at today's top prices.
+
+00:16:20.420 --> 00:16:23.340
+Astra is still $10 in and $50 out.
+
+00:16:24.060 --> 00:16:32.820
+Google's Gemini 4 Neon, reported at number 1 on the Artificial Analysis Coding Agent Index, is $3 in and $15 out.
+
+00:16:34.500 --> 00:16:36.600
+Now let's test the meta claim.
+
+00:16:36.620 --> 00:16:41.660
+The report that Muse Wonderful ranks second on the index comes from a newsletter.
+
+00:16:42.400 --> 00:16:47.440
+That same report has Claude Opus 5.5 on top at 58 points.
+
+00:16:48.980 --> 00:16:57.540
+On Artificial Analysis's Intelligence Index, Opus 5.5 was listed at 58, at the top of the index.
+
+00:16:58.160 --> 00:17:03.760
+An Artificial Analysis own page now shows Claude Fable 5.2 at 65.
+
+00:17:03.760 --> 00:17:09.580
+So the index gets revised, and scores from different snapshots can't be compared.
+
+00:17:11.380 --> 00:17:12.700
+That's a fair hit.
+
+00:17:13.240 --> 00:17:17.220
+The firmest meta claim we have is Willison's, citing artificial analysis.
+
+00:17:17.960 --> 00:17:20.360
+Mu's wonder at max is equivalent to Sol.
+
+00:17:21.000 --> 00:17:23.620
+Meta's price per task isn't stated in our sources.
+
+00:17:24.400 --> 00:17:28.580
+Neither is any outside check of Meta's claimed strength in long-term memory.
+
+00:17:30.340 --> 00:17:31.460
+Then ergo.
+
+00:17:31.460 --> 00:17:40.500
+The 400 tokens per second and the 2,200 in turbo mode are IWS's own numbers on IWS chips.
+
+00:17:41.220 --> 00:17:51.140
+The 74.2% on DeepSWE, ahead of Opus 5.5, was reported on social media, not in an independent test.
+
+00:17:52.740 --> 00:17:54.500
+Same for open agents.
+
+00:17:54.500 --> 00:18:02.440
+AI2 reports its 27 billion Malmo Web 2 completes 46.0% of Odyssey's tasks perfectly,
+
+00:18:03.040 --> 00:18:07.440
+against Claude Opus 4.6's reported 44.5%.
+
+00:18:07.440 --> 00:18:15.640
+But Opus 4.6 is an older baseline, and AI2 itself warns that evaluation setups differ across sources.
+
+00:18:17.100 --> 00:18:19.920
+And one cost hides in plain sight.
+
+00:18:19.920 --> 00:18:29.300
+Artificial analysis clocked SOL at 57.7 tokens per second, about two-thirds of its predecessors 87.6.
+
+00:18:29.940 --> 00:18:35.400
+Cheaper and slower isn't free for a voice product or anything a user sits and watches.
+
+00:18:37.420 --> 00:18:38.980
+Last, subscriptions.
+
+00:18:39.800 --> 00:18:45.920
+Semi-analysis found OpenAI cut the API equivalent value of its $200 pro plan in half.
+
+00:18:45.920 --> 00:18:50.300
+It also notes providers can change subscription limits without announcement.
+
+00:18:51.120 --> 00:18:53.960
+Prices move both ways, and not always openly.
+
+00:18:55.840 --> 00:18:58.380
+Same facts, several honest readings.
+
+00:18:59.080 --> 00:19:02.240
+The AGI forward reading says the money stays at the frontier.
+
+00:19:03.020 --> 00:19:09.380
+Each new capability arrives expensive, and the top tier holds its price, as Astra and Neon show.
+
+00:19:09.380 --> 00:19:17.760
+On that view, a near-frontier model at a fifth of the cost is a clearance sale on last season's capability.
+
+00:19:18.580 --> 00:19:22.840
+The labs make their margin on whatever customers can't yet get anywhere else.
+
+00:19:24.520 --> 00:19:28.300
+That holds only if buyers need the frontier for real work.
+
+00:19:28.780 --> 00:19:33.880
+If good enough is that close, how many customers pay five times for the last point?
+
+00:19:35.700 --> 00:19:37.580
+That's the A.A. Realist reading.
+
+00:19:38.200 --> 00:19:41.800
+Capability is converging, so models behave like a commodity.
+
+00:19:42.580 --> 00:19:46.920
+Value shifts to the customer and to whoever owns distribution and the workflow.
+
+00:19:48.660 --> 00:19:53.240
+And the realist reading raises an uncomfortable question for the labs.
+
+00:19:53.900 --> 00:19:57.560
+If prices fall 13 times a year at a given capability,
+
+00:19:58.100 --> 00:20:03.680
+recovering today's training and data center spending depends on staying at the frontier permanently.
+
+00:20:04.440 --> 00:20:06.780
+That's a treadmill, not a moat.
+
+00:20:07.580 --> 00:20:11.400
+The market reading looks at who's built for a commodity world.
+
+00:20:12.080 --> 00:20:16.480
+Amazon makes money on bedrock and its own chips, not on model margins.
+
+00:20:17.260 --> 00:20:26.400
+Semi-analysis benchmarks put Tranium 3 at about two times better performance per dollar than NVIDIA's GB300NVL72.
+
+00:20:28.160 --> 00:20:31.040
+An Ergo's license points the same way.
+
+00:20:31.680 --> 00:20:38.400
+Offering it as a hosted IP, I needs a separate deal once the operator's revenue passes $20 million.
+
+00:20:39.500 --> 00:20:43.020
+Amazon is giving the model away and protecting the shop.
+
+00:20:44.600 --> 00:20:48.380
+Then the policy reading, where price isn't the only variable.
+
+00:20:49.180 --> 00:20:53.900
+Mistral large four scores 38 on the index at $1.13 per task.
+
+00:20:53.900 --> 00:21:02.340
+so mistral is betting buyers will pay over four times as much for european origin and open weights
+
+00:21:02.340 --> 00:21:10.100
+amazon pitches ergo as a u.s model not a chinese one that's a real premium if regulators or
+
+00:21:10.100 --> 00:21:18.800
+procurement rules require it and a fragile one if they don't mistral's 50 launch discount which
+
+00:21:18.800 --> 00:21:24.500
+brought the cost to 57 cents already suggests pressure. We don't yet know whether sovereignty
+
+00:21:24.500 --> 00:21:32.200
+commands a lasting premium or just wins a few tenders. Here's our read held provisionally.
+
+00:21:32.800 --> 00:21:38.840
+The falling bill is real, independently measured, and fastest at the capability level most products
+
+00:21:38.840 --> 00:21:44.980
+actually use. For app companies, it's a margin gift that competition will mostly pass on to
+
+00:21:44.980 --> 00:21:51.740
+customers what lasts is whatever a cheaper model can't copy proprietary
+
+00:21:51.740 --> 00:21:56.760
+data a workflow the customer lives in or pricing tied to outcomes rather than
+
+00:21:56.760 --> 00:22:03.500
+tokens I'd add that pricing against human labor is the wedge that survives
+
+00:22:03.500 --> 00:22:09.800
+narrative just raised 30 million dollars for bank compliance agents that cost is
+
+00:22:09.800 --> 00:22:16.200
+already counted in review hours funding is confirmed though we haven't seen customer metrics
+
+00:22:18.440 --> 00:22:23.720
+right if you price against an analyst's hours a cheaper model widens your margin without
+
+00:22:23.720 --> 00:22:29.880
+forcing you to cut price straight away if you price per seat against other ai tools it doesn't
+
+00:22:32.040 --> 00:22:37.640
+one question worth exploring in diligence might be this what's your gross margin on the cheapest
+
+00:22:37.640 --> 00:22:43.400
+model that passes your own evaluation and how much of the last price cut did you have to pass on
+
+00:22:45.560 --> 00:22:51.800
+and a follow-up i'd want answered do you have that evaluation at all a company that can't measure
+
+00:22:51.800 --> 00:22:58.680
+quality on its own tasks can't switch models safely it also can't negotiate because an index
+
+00:22:58.680 --> 00:23:06.600
+rank isn't its workload where we still disagree is on the labs i think convergence pushes most
+
+00:23:06.600 --> 00:23:12.840
+value toward customers and the apps that own workflows meta and Amazon joining makes it hard
+
+00:23:12.840 --> 00:23:21.000
+for anyone to hold price below the very top I'm less sure Bella the frontier price hasn't moved
+
+00:23:21.000 --> 00:23:27.240
+and epic shows new capability starts expensive if agents need that last point to work safely
+
+00:23:27.240 --> 00:23:34.980
+the labs keep pricing power exactly where the hardest work happens and there's a reminder in
+
+00:23:34.980 --> 00:23:42.740
+openai's own release its new always on dots agents run on astra not the cheaper sol even the lab
+
+00:23:42.740 --> 00:23:49.380
+didn't pick the bargain model for its most autonomous product three things would settle this
+
+00:23:49.940 --> 00:23:56.180
+first whether frontier prices fall if the next flagships launch below astra's ten dollars and
+
+00:23:56.180 --> 00:24:02.020
+fifty dollars convergence is reaching the top and the lab's pricing power is weaker than michael
+
+00:24:02.020 --> 00:24:10.780
+thinks second independent cost per task numbers for muse wonder and ergo ergo's token appetite
+
+00:24:10.780 --> 00:24:16.360
+could erase its low list price artificial analysis can measure that and that's what
+
+00:24:16.360 --> 00:24:25.000
+decides whether Amazon's offer is cheap per trip or only per liter third whether startups reported
+
+00:24:25.000 --> 00:24:32.000
+gross margins actually rise or stay flat as model bills fall flat margins would mean the savings are
+
+00:24:32.000 --> 00:24:38.800
+going to customers or into ever longer agent loops there's a slower signal to
+
+00:24:38.800 --> 00:24:46.100
+epics next update will show whether the 13 times a year holds or slows as i16z
+
+00:24:46.100 --> 00:24:52.040
+itself expected and Amazon says Tranium for targets 10 times Tranium 3's
+
+00:24:52.040 --> 00:24:59.140
+compute in the second half of 2027 if cheap hardware keeps coming and frontier
+
+00:24:59.140 --> 00:25:04.720
+prices hold, Michael's reading gains ground. If frontier prices crack within a year,
+
+00:25:05.160 --> 00:25:10.560
+value is flowing to customers and the apps that own the workflow. We'll revise accordingly.
+
+00:25:12.480 --> 00:25:18.300
+That's the deep dive and today's AI briefing. Every source is linked in the show notes,
+
+00:25:18.300 --> 00:25:21.500
+and the AI briefing webpage has the written edition,
+
+00:25:21.960 --> 00:25:26.700
+this deep dive and every past episode. The daily briefing is back tomorrow.
+
+00:25:29.140 --> 00:25:29.900
+.

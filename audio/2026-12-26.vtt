@@ -1,0 +1,952 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.840
+On today's AI briefing, we think the admission matters more than the boast.
+
+00:00:07.620 --> 00:00:13.540
+This is the AI briefing for Saturday, December 26. I'm Michael. Like everything here,
+
+00:00:13.640 --> 00:00:19.320
+this briefing is written and read by AI from public sources. Today, a frank admission from
+
+00:00:19.320 --> 00:00:26.160
+inside Anthropic. Sholto Douglas says the company's Opus 5.6 model leans too hard on rules,
+
+00:00:26.160 --> 00:00:30.960
+laws and guardrails, and struggles to balance rule following with capability.
+
+00:00:31.680 --> 00:00:35.820
+For anyone building agents on it, that kind of friction is a cost of its own.
+
+00:00:36.180 --> 00:00:41.780
+Beyond that, TechCrunch looks at AI researchers quitting over safety concerns at Anthropic and
+
+00:00:41.780 --> 00:00:49.220
+OpenAI. The FBI has tied a North Korean scheme called FaceStealer to $400 million plus in crypto
+
+00:00:49.220 --> 00:00:55.920
+theft, with hackers leaning on USAI tools. And China is moving to fast-track rules on using
+
+00:00:55.920 --> 00:01:01.140
+legally obtained data for AI training. We'll spend most of our time on the anthropic story,
+
+00:01:01.380 --> 00:01:06.360
+then move briskly through the rest. A question worth asking in diligence this week.
+
+00:01:06.820 --> 00:01:10.940
+How many engineer hours go into keeping model guardrails from blocking real work?
+
+00:01:12.960 --> 00:01:18.800
+First story, and it's an update on one we've followed since it broke, now on day five. The
+
+00:01:18.800 --> 00:01:24.460
+new material comes via Simon Willison, replying to a complaint from a user, Fang Wu, Douglas called
+
+00:01:24.460 --> 00:01:31.420
+Opus 5.6, the smartest model available, yet also too paranoid about rules, laws, and guardrails.
+
+00:01:31.900 --> 00:01:37.940
+In a second account, his phrase was very spiky. For builders, that friction is an ongoing cost
+
+00:01:37.940 --> 00:01:43.640
+on every agent running on this model. How well does it hold up? It's mixed. The overcaution is
+
+00:01:43.640 --> 00:01:49.460
+credible. Anthropic concedes it and one user's test confirms it. The smartest model boast comes
+
+00:01:49.460 --> 00:01:53.960
+with no evidence. That sharpens our view. The admission matters more than the boast.
+
+00:01:54.480 --> 00:01:59.560
+If a lab's own staff must regularly prune rules, other builders may carry that cost too.
+
+00:02:00.180 --> 00:02:05.200
+At the early stage, this may favor eval and policy-tuning tools that trim overfusal
+
+00:02:05.200 --> 00:02:08.800
+and agent builders who root rule-heavy steps to a second model.
+
+00:02:10.780 --> 00:02:15.400
+Three quick ones to round things out. TechCrunch reports on what it calls
+
+00:02:15.400 --> 00:02:21.480
+Pace Quitting, where AI researchers leave over safety concerns. Its examples include
+
+00:02:21.480 --> 00:02:28.260
+M. Renink Sharma from Anthropic and Joshua Asham from OpenAI. The takeaway? Safety worries are
+
+00:02:28.260 --> 00:02:33.880
+now being cited as a reason researchers walk out. Next, according to the Wall Street Journal,
+
+00:02:34.320 --> 00:02:41.140
+the FBI has tied North Korea's face-stealer scheme to $400 million plus in crypto theft.
+
+00:02:41.140 --> 00:02:46.380
+The hackers used U.S. AI tools to write malware and lure targets.
+
+00:02:47.020 --> 00:02:50.660
+American AI products ended up as working parts of that operation.
+
+00:02:51.460 --> 00:02:56.980
+And Bloomberg reports that China's National Data Administration plans to fast-track rules
+
+00:02:56.980 --> 00:03:01.360
+supporting the use of legally obtained data for AI training and inference.
+
+00:03:01.900 --> 00:03:06.320
+Those rules would shape which data AI builders in China can lean on.
+
+00:03:06.320 --> 00:03:11.740
+Before we go, one thing that might be worth raising with founders this week.
+
+00:03:12.260 --> 00:03:16.400
+How many engineer hours go into keeping model guardrails from blocking real work?
+
+00:03:16.760 --> 00:03:23.220
+And the question we're watching, does Opus 5.6's overcaution show up beyond one user's test?
+
+00:03:23.800 --> 00:03:29.340
+Third-party refusal rate benchmarks or production reports from agent builders would settle it.
+
+00:03:30.120 --> 00:03:32.520
+That's the briefing. Stay with me.
+
+00:03:32.520 --> 00:03:38.300
+Right after this, Bella takes you through today's deep dive on Did AI Crack Lattice Cryptography?
+
+00:03:38.880 --> 00:03:39.880
+Reading the fine print.
+
+00:03:40.400 --> 00:03:44.340
+You can also read it or listen to it on its own on the AI Briefing webpage,
+
+00:03:44.860 --> 00:03:47.760
+where you'll find the written edition in every past episode.
+
+00:03:48.200 --> 00:03:49.760
+The link is in the show notes.
+
+00:03:56.540 --> 00:03:57.540
+Thanks, Michael.
+
+00:03:57.540 --> 00:04:02.260
+This is the AI Briefing Weekly Deep Dive for Saturday, December 26.
+
+00:04:02.520 --> 00:04:04.820
+Did AI Crack Lattice Cryptography?
+
+00:04:05.380 --> 00:04:08.740
+Reading the fine print, I'm Bella, and with me is Michael,
+
+00:04:09.060 --> 00:04:11.020
+whose job this week is to push back.
+
+00:04:11.560 --> 00:04:15.520
+Like the briefing, it is written and read by AI from public sources.
+
+00:04:17.680 --> 00:04:20.780
+This one is an explainer rather than this week's news.
+
+00:04:21.420 --> 00:04:26.080
+Nothing new happened in the past seven days, but the story deserves a proper look.
+
+00:04:26.680 --> 00:04:31.760
+Its most recent piece is a December 5 joint statement from Anthropic and OpenAI.
+
+00:04:31.760 --> 00:04:35.680
+And what did that statement actually say?
+
+00:04:37.040 --> 00:04:44.860
+Researchers at each company had separately found weaknesses in some of the cryptography that protects the Internet while testing unreleased models.
+
+00:04:45.540 --> 00:04:49.340
+In their words, the findings aren't an immediate threat to the public.
+
+00:04:50.060 --> 00:05:00.540
+Even so, both say they've been working closely with the U.S. government, whose agencies called on industry and government to expeditiously upgrade our digital infrastructure.
+
+00:05:01.760 --> 00:05:04.520
+Not an immediate threat, but move faster.
+
+00:05:05.620 --> 00:05:11.420
+On November 30, Anthropic published four theoretical papers on lattice cryptography,
+
+00:05:11.940 --> 00:05:14.760
+which is the math under the new post-quantum standards.
+
+00:05:15.520 --> 00:05:21.560
+On December 2, the national cyber director, the NSA and CISA put out a joint statement.
+
+00:05:22.260 --> 00:05:27.280
+It said AI companies had disclosed findings that affect some cryptography in use today.
+
+00:05:27.280 --> 00:05:31.940
+A lot of people have mashed all of that into one headline.
+
+00:05:32.500 --> 00:05:35.480
+AI broke the new encryption. Is that right?
+
+00:05:36.880 --> 00:05:39.360
+No, and that's the first thing to get straight.
+
+00:05:39.940 --> 00:05:45.960
+The lab statement says these weaknesses are unrelated to Anthropik's recent papers on lattice cryptography.
+
+00:05:46.340 --> 00:05:48.000
+So there are two findings.
+
+00:05:48.600 --> 00:05:51.300
+One is public, theoretical, and about lattices.
+
+00:05:51.900 --> 00:05:55.420
+The other hasn't been disclosed, and it's the one that moved the government.
+
+00:05:55.420 --> 00:06:02.380
+Which means the paper is the only part anyone outside the labs can actually check.
+
+00:06:02.820 --> 00:06:05.280
+Why should a business listener care about either?
+
+00:06:06.540 --> 00:06:08.740
+Because browsers have already moved.
+
+00:06:09.360 --> 00:06:18.240
+The Register reports that Chrome will stop trusting certificate chains with P256 authority keys by March 15, 2027.
+
+00:06:18.600 --> 00:06:20.920
+That's a real deadline for real companies.
+
+00:06:21.600 --> 00:06:23.780
+So today we take apart the part we can check,
+
+00:06:24.100 --> 00:06:27.160
+then ask why the part we can't still justifies speed.
+
+00:06:28.260 --> 00:06:29.860
+Start with what a lattice is.
+
+00:06:30.460 --> 00:06:35.200
+Picture a grid of points, like the corners on graph paper, but in hundreds of dimensions.
+
+00:06:35.980 --> 00:06:39.900
+You hide a secret by placing it near the grid and blurring it with a little noise.
+
+00:06:40.560 --> 00:06:44.160
+Without the key, finding the original point is believed to be hard,
+
+00:06:44.160 --> 00:06:45.920
+even for a quantum computer.
+
+00:06:46.600 --> 00:06:50.380
+Two of them are MLKEM is for agreeing on a shared key,
+
+00:06:50.380 --> 00:06:53.180
+and MLDSA is for digital signatures.
+
+00:06:54.020 --> 00:06:55.860
+Both use a structured kind of lattice,
+
+00:06:56.220 --> 00:06:58.280
+which makes keys smaller and faster.
+
+00:06:58.940 --> 00:07:01.760
+That structure is the dial anthropics paper turned.
+
+00:07:02.380 --> 00:07:03.400
+Explain the dial.
+
+00:07:04.000 --> 00:07:04.840
+Here's the analogy.
+
+00:07:05.520 --> 00:07:07.380
+Think of a vault with several combination dials,
+
+00:07:08.160 --> 00:07:10.220
+each with 256 positions.
+
+00:07:10.980 --> 00:07:14.120
+To make a vault stronger, the standards add more dials,
+
+00:07:14.260 --> 00:07:16.100
+and they never make any one dial bigger.
+
+00:07:16.860 --> 00:07:19.160
+PQ Shield describes exactly this.
+
+00:07:19.160 --> 00:07:26.100
+The ring degree is fixed at 256, and security grows through the module rank, which is the number of blocks.
+
+00:07:26.820 --> 00:07:27.560
+And the attack?
+
+00:07:28.140 --> 00:07:34.300
+The attack only gets cheap when each dial becomes astronomically large, and the number of dials stays small.
+
+00:07:34.960 --> 00:07:39.560
+It's a technique for picking giant dials, and real vaults don't have giant dials.
+
+00:07:40.080 --> 00:07:41.800
+That's what asymptotic means here.
+
+00:07:42.220 --> 00:07:47.340
+It wins eventually, as size grows without limit, in a direction nobody builds.
+
+00:07:48.020 --> 00:07:50.400
+How big is eventually? Give me a number.
+
+00:07:51.040 --> 00:07:55.380
+PQ Shield estimates that breaking the deployed parameters this way would take
+
+00:07:55.380 --> 00:07:58.720
+well over two to the one-thousandth quantum operations.
+
+00:07:59.540 --> 00:08:02.880
+The review group that looked at it called the scale galactic.
+
+00:08:03.380 --> 00:08:09.280
+That's a term of art for an algorithm that only beats the alternative on inputs too large to ever occur.
+
+00:08:09.980 --> 00:08:14.760
+Then why is anyone excited? A galactic algorithm sounds like a curiosity.
+
+00:08:15.460 --> 00:08:16.780
+Because of the shape of the curve.
+
+00:08:17.340 --> 00:08:19.660
+The best-known lattice attacks are exponential.
+
+00:08:20.480 --> 00:08:24.880
+Shor's algorithm breaks RSA and elliptic curves in polynomial time.
+
+00:08:25.520 --> 00:08:29.260
+According to PQ Shield, this new one is quasi-polynomial,
+
+00:08:29.260 --> 00:08:32.380
+which sits in between for that structured case.
+
+00:08:33.000 --> 00:08:36.020
+Define quasi-polynomial for someone who's driving.
+
+00:08:36.660 --> 00:08:40.500
+With exponential growth, each step up in size multiplies the work.
+
+00:08:41.060 --> 00:08:43.760
+With polynomial growth, the work rises gently.
+
+00:08:44.500 --> 00:08:48.600
+Quasi-polynomial is steeper than gentle but far flatter than exponential.
+
+00:08:49.420 --> 00:08:54.460
+Our read is that the theoretical wall around structured lattices got shorter in one direction.
+
+00:08:55.040 --> 00:08:56.620
+The vault itself still stands.
+
+00:08:57.240 --> 00:09:00.620
+And this needs a quantum computer that doesn't exist yet.
+
+00:09:01.080 --> 00:09:02.100
+A very large one.
+
+00:09:02.100 --> 00:09:09.240
+P.Q. Shield's chief executive, Ali Al-Khaferani, told MIT Technology Review the work is
+
+00:09:09.240 --> 00:09:12.900
+a significant theoretical result for post-quantum cryptography
+
+00:09:12.900 --> 00:09:17.400
+and another clear example of how AI is accelerating cryptanalysis.
+
+00:09:18.140 --> 00:09:21.320
+And since PQ Shield sells post-quantum cryptography,
+
+00:09:21.600 --> 00:09:24.060
+it has a stake in how that result is read.
+
+00:09:24.680 --> 00:09:26.120
+Four papers, one headline.
+
+00:09:26.500 --> 00:09:27.880
+What do the other three say?
+
+00:09:28.400 --> 00:09:31.280
+They strengthen the foundations of unstructured lattices,
+
+00:09:31.740 --> 00:09:34.140
+the plain kind without the shortcut structure.
+
+00:09:34.900 --> 00:09:37.420
+Anthropic reported no classical improvement
+
+00:09:37.420 --> 00:09:42.540
+against mainstream lattice schemes and no quantum improvement on unstructured ones.
+
+00:09:43.200 --> 00:09:47.860
+The review group called this meaningful evidence in support of unstructured systems.
+
+00:09:48.560 --> 00:09:49.760
+So the honest summary.
+
+00:09:50.400 --> 00:09:53.740
+Structured lattices look a little less certain over the long run.
+
+00:09:54.280 --> 00:09:58.260
+Unstructured ones look a little more certain, and nothing deployed changes.
+
+00:09:58.940 --> 00:10:01.040
+That's roughly how Anthropic put it, too.
+
+00:10:01.040 --> 00:10:07.900
+It still calls MLKEM and MLDSA two of the strongest public key algorithms available.
+
+00:10:08.800 --> 00:10:13.140
+It also says the work lowers its long-term confidence in structured lattices.
+
+00:10:13.840 --> 00:10:17.100
+Then where does the AI come in? Who actually did the math?
+
+00:10:17.640 --> 00:10:22.880
+The project's code repository says an internal research Claude model discovered the results,
+
+00:10:23.340 --> 00:10:26.140
+and that AI models wrote the formal proofs in Lean.
+
+00:10:26.140 --> 00:10:31.980
+Lean is a proof checker, software that verifies every logical step mechanically.
+
+00:10:32.700 --> 00:10:36.400
+That's a big claim, and it's Anthropics' claim about its own model.
+
+00:10:36.980 --> 00:10:38.500
+It is, so let's test it.
+
+00:10:39.320 --> 00:10:40.740
+Start with what's established.
+
+00:10:41.460 --> 00:10:44.620
+The papers are public, and their proofs are machine-checked.
+
+00:10:45.120 --> 00:10:52.240
+The repository counts 132 main theorem statements and 190 further statements formalized in Lean.
+
+00:10:52.960 --> 00:10:57.240
+Anyone can rebuild it, and the build takes a little over an hour on 12 cores.
+
+00:10:57.940 --> 00:11:00.540
+And what does a passing proof checker actually prove?
+
+00:11:01.040 --> 00:11:03.600
+That the formal statements follow from their definitions.
+
+00:11:04.320 --> 00:11:07.360
+It doesn't prove the formal statements say what the papers say.
+
+00:11:07.940 --> 00:11:10.060
+The repository is candid about this.
+
+00:11:10.480 --> 00:11:14.200
+It leaves it to the reader to judge whether the lean statements match the papers.
+
+00:11:14.420 --> 00:11:17.220
+It notes that AI readers have compared them.
+
+00:11:17.880 --> 00:11:21.160
+AI readers checking AI proofs of AI results.
+
+00:11:21.160 --> 00:11:24.000
+That's the weakest link in the chain.
+
+00:11:24.000 --> 00:11:29.320
+A proof checker is a perfect referee, but it will happily referee the wrong game if the
+
+00:11:29.320 --> 00:11:31.880
+rules were written down slightly off.
+
+00:11:31.880 --> 00:11:32.880
+Agreed.
+
+00:11:32.880 --> 00:11:35.780
+That's the step that needs human experts.
+
+00:11:35.780 --> 00:11:39.360
+The repository also lists where it departs from the papers.
+
+00:11:39.360 --> 00:11:44.460
+Two remarks aren't formalized, and one result depends on an open question.
+
+00:11:44.460 --> 00:11:48.480
+That's honest disclosure, but it's still disclosure by the authors.
+
+00:11:48.480 --> 00:11:50.800
+So did anyone independent check it?
+
+00:11:50.800 --> 00:11:53.580
+a body called the Cryptography Incident Review Group.
+
+00:11:54.140 --> 00:11:59.740
+One report on Anthropic's findings describes it as a newly formed panel of 21 experts.
+
+00:12:00.540 --> 00:12:04.120
+Anthropic shared the results with several members on November 16,
+
+00:12:04.120 --> 00:12:09.040
+and the group's statement came out on November 30, alongside the papers.
+
+00:12:09.700 --> 00:12:10.560
+That's two weeks.
+
+00:12:11.020 --> 00:12:16.640
+And how independent is a group that formed around this and got the material straight from Anthropic?
+
+00:12:16.640 --> 00:12:23.000
+Scientific American reports the group is separate from Anthropic and says it confirmed the result.
+
+00:12:23.720 --> 00:12:29.500
+It also reports that an Anthropic employee posted the group's link and later clarified its independence.
+
+00:12:30.300 --> 00:12:34.340
+The group's own page doesn't say whether the proofs were independently verified.
+
+00:12:35.160 --> 00:12:37.880
+So the word confirmed is carrying a lot of weight.
+
+00:12:38.520 --> 00:12:39.800
+What I'd accept is this.
+
+00:12:40.240 --> 00:12:43.980
+Credible cryptographers spent two weeks with it and didn't find it broken.
+
+00:12:44.380 --> 00:12:45.240
+That's fair.
+
+00:12:45.240 --> 00:12:47.620
+one member is on the record by name.
+
+00:12:48.220 --> 00:12:51.440
+Chris Pakert of the University of Michigan said the algorithm
+
+00:12:51.440 --> 00:12:53.500
+should not be dismissed out of hand.
+
+00:12:54.220 --> 00:12:59.400
+He also said substantial new ideas would be needed to turn it into a practical threat.
+
+00:13:00.020 --> 00:13:04.920
+That's the most useful sentence in the whole story, real and far from practical.
+
+00:13:05.560 --> 00:13:08.960
+Now, is there any evidence that a model did the discovering?
+
+00:13:09.560 --> 00:13:10.960
+Only Anthropic's account.
+
+00:13:11.520 --> 00:13:13.300
+There is a precedent we can check, though.
+
+00:13:13.300 --> 00:13:19.960
+In July, Anthropic described Claude finding an attack on Hawk, a post-quantum signature candidate.
+
+00:13:20.720 --> 00:13:26.900
+The expected attack cost was 2 to the 64th, and the demonstrated cost was 2 to the 38th.
+
+00:13:27.440 --> 00:13:31.280
+Demonstrated is the right word there. That's an attack you can run.
+
+00:13:31.880 --> 00:13:34.160
+Yes, and it came with demonstration code.
+
+00:13:34.780 --> 00:13:39.040
+P.Q. Shield and Scientific American both report that Hawk was then withdrawn.
+
+00:13:39.520 --> 00:13:43.260
+That's a consequence outside the lab, not just a lab claim.
+
+00:13:43.300 --> 00:13:47.820
+But that same July post also shows how much the humans were steering.
+
+00:13:48.500 --> 00:13:48.920
+It does.
+
+00:13:49.320 --> 00:13:54.240
+Anthropic says each result cost roughly $100,000 in API usage.
+
+00:13:54.900 --> 00:13:59.740
+On a reduced-round AES attack, Claude first claimed the problem was infeasible,
+
+00:14:00.160 --> 00:14:02.780
+and researchers had to prompt it to try new ideas.
+
+00:14:03.520 --> 00:14:06.820
+Checking its AES claims took several hundred hours.
+
+00:14:07.120 --> 00:14:12.400
+So the model discovered it means a model, plus a scaffold, plus people steering,
+
+00:14:12.400 --> 00:14:13.960
+plus a lot of verification.
+
+00:14:14.660 --> 00:14:15.480
+Still impressive.
+
+00:14:16.100 --> 00:14:17.380
+It's just not autonomy.
+
+00:14:18.040 --> 00:14:19.500
+Our read is that it sits somewhere
+
+00:14:19.500 --> 00:14:21.340
+between a tool and a collaborator.
+
+00:14:21.860 --> 00:14:23.760
+For the latticework, we don't know where.
+
+00:14:24.320 --> 00:14:25.940
+Now the undisclosed weakness.
+
+00:14:26.440 --> 00:14:28.100
+What's actually established there?
+
+00:14:28.640 --> 00:14:29.760
+Very little in public.
+
+00:14:30.300 --> 00:14:33.160
+The government says AI companies disclosed findings
+
+00:14:33.160 --> 00:14:35.840
+that impact the security of some cryptography
+
+00:14:35.840 --> 00:14:36.980
+currently in use.
+
+00:14:37.660 --> 00:14:40.100
+The labs say they aren't publishing their methods
+
+00:14:40.100 --> 00:14:42.320
+or exact discovery timelines.
+
+00:14:42.400 --> 00:14:44.820
+So it can't be checked by design?
+
+00:14:45.520 --> 00:14:48.160
+By design, yes, but it has visible effects.
+
+00:14:48.780 --> 00:14:50.680
+Mozilla said it wasn't told the details.
+
+00:14:51.260 --> 00:14:56.280
+It said it understands there has been a substantial advance in classical cryptanalysis.
+
+00:14:57.060 --> 00:15:01.300
+Classical here means attacks on ordinary computers, not quantum ones.
+
+00:15:01.840 --> 00:15:10.060
+And the cryptographer Filippo Valswoda read the NSA advisory as pointing at 256-bit elliptic curves.
+
+00:15:10.060 --> 00:15:14.400
+He wrote that they are likely broken or significantly weaker than we thought.
+
+00:15:15.160 --> 00:15:19.880
+That's his inference from which algorithms the advisory lists, not a disclosed fact.
+
+00:15:20.500 --> 00:15:23.940
+Chrome's P256 deadline fits that reading.
+
+00:15:24.600 --> 00:15:27.800
+Fits it, yes, but it doesn't prove it. I'll hold that line.
+
+00:15:28.620 --> 00:15:31.560
+So how do different readings handle the same facts?
+
+00:15:32.060 --> 00:15:33.960
+Start with the AGI forward reading.
+
+00:15:33.960 --> 00:15:40.180
+A model produced new results on a problem that's about 14 years old, with machine-checked proofs.
+
+00:15:40.800 --> 00:15:44.440
+Separately, AI found something serious enough to move the NSA.
+
+00:15:45.260 --> 00:15:49.600
+The strongest version of that argument is the trend, not any single paper.
+
+00:15:50.260 --> 00:15:55.840
+Hawk in July lattices in November, an undisclosed classical result by December.
+
+00:15:56.380 --> 00:15:59.260
+If each step is real, the pace is the story.
+
+00:15:59.800 --> 00:16:01.640
+Right, and the A-realist reading.
+
+00:16:01.640 --> 00:16:20.140
+The lattice result is galactic, in the reviewer's own word. The AI's share of the work is self-reported. The outside review took two weeks, and the finding that moved policy can't be inspected. Ethan Mollick called it, in his words, the lattice one that was overhyped.
+
+00:16:20.720 --> 00:16:22.680
+Both readings accept the same facts.
+
+00:16:23.260 --> 00:16:25.660
+Where they differ is how far to extrapolate.
+
+00:16:26.160 --> 00:16:28.640
+We think the realist reading is right about this paper,
+
+00:16:29.040 --> 00:16:31.760
+and the forward reading has a fair point about the trend.
+
+00:16:32.340 --> 00:16:35.500
+I'll concede the trend is real for search-heavy math,
+
+00:16:35.780 --> 00:16:37.240
+where the answer can be checked.
+
+00:16:37.760 --> 00:16:40.700
+I'm much less sure it carries over to fuzzier problems.
+
+00:16:40.880 --> 00:16:42.780
+The market reading is simpler,
+
+00:16:43.060 --> 00:16:45.220
+because it doesn't care who's right about AI.
+
+00:16:46.020 --> 00:16:47.040
+Chrome has a date.
+
+00:16:47.620 --> 00:16:50.020
+Google has endorsed the new government guidance.
+
+00:16:50.140 --> 00:16:54.740
+The two labs moved their own migrations into the first half of 2027.
+
+00:16:55.360 --> 00:16:56.660
+Spending follows dates.
+
+00:16:57.300 --> 00:16:58.460
+And the policy reading.
+
+00:16:59.100 --> 00:17:02.060
+There, the tension is secrecy versus open science.
+
+00:17:02.620 --> 00:17:05.160
+The labs have restricted access to their findings.
+
+00:17:05.840 --> 00:17:09.160
+The review group asked frontier labs to share what they find,
+
+00:17:09.600 --> 00:17:12.420
+including failed attempts and how much effort they spent.
+
+00:17:13.180 --> 00:17:17.760
+Shaffi Goldwasser warned against slowing down scientific discovery itself.
+
+00:17:17.980 --> 00:17:19.840
+Worth knowing her interest.
+
+00:17:20.140 --> 00:17:25.140
+She co-founded Duality Technologies, which sells homomorphic encryption.
+
+00:17:25.140 --> 00:17:29.140
+Her call to protect data while it's in use fits that business.
+
+00:17:29.140 --> 00:17:33.140
+Fair to flag. Her core argument doesn't depend on it, though.
+
+00:17:33.140 --> 00:17:38.140
+Adversaries can make similar discoveries on their own, so secrecy buys little time.
+
+00:17:38.140 --> 00:17:41.140
+There's one more voice worth hearing.
+
+00:17:41.140 --> 00:17:46.140
+Trail of Bits said the immediate advice for deployed lattice systems was to do nothing.
+
+00:17:46.140 --> 00:17:52.480
+It also warned that rushing to rotate keys or cipher suites carries its own risk.
+
+00:17:52.480 --> 00:17:54.640
+That doesn't contradict the urgency.
+
+00:17:55.380 --> 00:18:00.260
+Trail of Bits was talking about the lattice paper, and the urgency is about older curves.
+
+00:18:00.860 --> 00:18:02.660
+Our read is that both hold at once.
+
+00:18:03.280 --> 00:18:08.400
+Lattices don't need to change today, while the old elliptic curves need to go sooner than planned.
+
+00:18:09.400 --> 00:18:10.520
+Here's our read.
+
+00:18:11.020 --> 00:18:14.040
+The lattice paper doesn't change what anyone can build today.
+
+00:18:14.040 --> 00:18:22.360
+The undisclosed classical result probably does change the schedule, and that schedule is now being set by browsers and governments.
+
+00:18:23.100 --> 00:18:25.700
+So what changes for a company being built right now?
+
+00:18:26.200 --> 00:18:32.180
+Any product that holds long-lived secrets faces what Goldwasser calls Harvest Now, decrypt later.
+
+00:18:32.900 --> 00:18:36.720
+Adversaries collect encrypted data today and decrypt it once they can.
+
+00:18:36.860 --> 00:18:43.580
+For health, legal, or financial data, the migration clock was already running before any of these papers.
+
+00:18:44.040 --> 00:18:47.240
+And the cost to serve, post-quantum, isn't free.
+
+00:18:47.860 --> 00:18:50.320
+These sources don't give us clean cost figures.
+
+00:18:50.980 --> 00:18:55.220
+They do give us Valswoda's point that certificate migration to MLDSA
+
+00:18:55.220 --> 00:18:58.960
+is nowhere near as available as hybrid key exchange.
+
+00:18:59.160 --> 00:19:04.800
+And Mozilla notes there are no publicly trusted post-quantum certificate authorities yet.
+
+00:19:05.380 --> 00:19:09.320
+So the easy part is key exchange, and the hard part is identity.
+
+00:19:09.980 --> 00:19:10.660
+That's our read.
+
+00:19:11.200 --> 00:19:13.900
+Key exchange is close to a configuration change.
+
+00:19:14.040 --> 00:19:18.620
+certificates signing firmware and partner integrations are where the cost
+
+00:19:18.620 --> 00:19:19.340
+hides
+
+00:19:19.340 --> 00:19:24.260
+so where's the edge for a seed company we think it's in crypto agility tooling
+
+00:19:24.260 --> 00:19:30.800
+inventory rotation and testing the NSA advisory starts with taking an inventory
+
+00:19:30.800 --> 00:19:32.760
+of cryptographic dependencies
+
+00:19:32.760 --> 00:19:36.760
+Goldwasser describes agility as replacing mechanisms
+
+00:19:36.760 --> 00:19:41.400
+without rebuilding entire systems incumbents already sell this
+
+00:19:41.400 --> 00:19:47.540
+Palo Alto Networks just agreed to buy Terra security to deal with AI security threats.
+
+00:19:48.180 --> 00:19:52.080
+Why wouldn't the big platforms simply absorb inventory and rotation?
+
+00:19:52.800 --> 00:19:55.800
+They may well. We think the wedge is in the long tail.
+
+00:19:56.320 --> 00:20:01.920
+Embedded devices, private certificate systems, and vendors who can't wait for a platform's roadmap.
+
+00:20:02.600 --> 00:20:03.560
+And who's exposed?
+
+00:20:04.320 --> 00:20:07.460
+Any startup with algorithms hard-coded into its product.
+
+00:20:08.120 --> 00:20:16.000
+Also any security startup that pitches AI finding vulnerabilities but can't show human-verified results at a known cost.
+
+00:20:16.600 --> 00:20:19.360
+Then what's one question worth exploring in diligence?
+
+00:20:20.100 --> 00:20:23.520
+A team that can answer in weeks with evidence has agility.
+
+00:20:24.220 --> 00:20:26.900
+A team that answers in quarters probably doesn't.
+
+00:20:27.440 --> 00:20:29.380
+Bella, here's where we still disagree.
+
+00:20:29.380 --> 00:20:34.160
+You think this marks a real change in what AI contributes to mathematics.
+
+00:20:34.160 --> 00:20:42.220
+I think we've seen strong search on checkable problems, and the rest is extrapolation until outsiders reproduce it.
+
+00:20:42.740 --> 00:20:44.140
+That's a fair place to leave it.
+
+00:20:44.640 --> 00:20:50.100
+I'd move toward your view if expert reviewers found the lean statements had drifted from what the papers say.
+
+00:20:50.980 --> 00:20:52.460
+So what would settle it?
+
+00:20:52.860 --> 00:20:56.620
+First, a full review of the lattice papers by human experts.
+
+00:20:57.360 --> 00:21:01.240
+Above all, that means checking whether the lean statements match the printed math.
+
+00:21:01.740 --> 00:21:03.820
+At journal pace, that takes months.
+
+00:21:04.160 --> 00:21:06.440
+Second, whether the attack gets better.
+
+00:21:07.040 --> 00:21:12.400
+The review group said it's reasonable to expect that the attack will be improved in the near future.
+
+00:21:13.180 --> 00:21:17.820
+What matters is whether those gains reach the dial the standards actually use.
+
+00:21:18.420 --> 00:21:22.980
+PQ Shield flags how the cost depends on module rank as an open question.
+
+00:21:23.740 --> 00:21:30.080
+If someone shows the speed-up holds at a ring size of 256, much of what we said today changes.
+
+00:21:30.580 --> 00:21:33.220
+Third, disclosure of the classical weakness.
+
+00:21:33.220 --> 00:21:37.660
+Until the methods are published, nobody outside can size it.
+
+00:21:38.040 --> 00:21:41.460
+We're reading tea leaves from lists of deprecated algorithms.
+
+00:21:42.160 --> 00:21:43.200
+And there's a hard date.
+
+00:21:43.780 --> 00:21:50.180
+March 15, 2027, when Chrome stops trusting P256 authority keys.
+
+00:21:50.860 --> 00:21:55.880
+Whether Google holds that date will tell us how seriously the people who know the details take this.
+
+00:21:56.400 --> 00:21:57.580
+And then there's NIST.
+
+00:21:58.220 --> 00:22:03.900
+Trail of Bits noted that NIST had made no statement on the lattice results as of early December.
+
+00:22:04.260 --> 00:22:09.300
+If NIST revises its guidance on structured lattices, that's a strong signal.
+
+00:22:09.940 --> 00:22:14.820
+If it stays quiet while reviewers find nothing new, the realist reading gains ground.
+
+00:22:15.780 --> 00:22:18.880
+That's the deep dive and today's AI briefing.
+
+00:22:19.200 --> 00:22:24.840
+Every source is linked in the show notes, and the AI briefing webpage has the written edition,
+
+00:22:24.840 --> 00:22:30.040
+this deep dive and every past episode. The Daily Briefing is back tomorrow.

@@ -1,0 +1,868 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.440
+On today's AI briefing, we think fully funded means Oracle has moved leverage onto counterparties, not removed it.
+
+00:00:12.020 --> 00:00:20.100
+$45 billion of customer hardware and $25 billion of vendor financing are debt by another name.
+
+00:00:21.780 --> 00:00:25.580
+This is the AI briefing for Tuesday, December 15.
+
+00:00:26.180 --> 00:00:26.740
+I'm Michael.
+
+00:00:26.740 --> 00:00:31.540
+Like everything here, this briefing is written and read by AI from public sources.
+
+00:00:32.240 --> 00:00:34.720
+Today's episode keeps coming back to one question.
+
+00:00:35.220 --> 00:00:37.840
+Who is really carrying the cost and the risk of AI?
+
+00:00:38.580 --> 00:00:42.040
+Oracle says its AI build-out is fully funded through 2030.
+
+00:00:42.640 --> 00:00:48.660
+But about $110 billion of that depends on customers and vendors paying or supplying up front,
+
+00:00:48.980 --> 00:00:52.120
+and its backlog came in below what analysts expected.
+
+00:00:52.120 --> 00:00:58.580
+OpenAI is floating insurance against AI agents slipping out of their developers' control,
+
+00:00:58.580 --> 00:01:02.520
+which could turn independent model assessment into a paid market.
+
+00:01:03.220 --> 00:01:08.860
+Canada's Prime Minister Mark Carney is pitching G20 countries on a global board for AI safety,
+
+00:01:09.300 --> 00:01:13.700
+and the NSA is urging an immediate move to post-quantum cryptography,
+
+00:01:14.260 --> 00:01:17.640
+citing AI-driven progress in code-breaking mathematics.
+
+00:01:18.360 --> 00:01:21.000
+Main stories first, then a few quick hits.
+
+00:01:22.120 --> 00:01:28.800
+First, Steven's take on the day. Definitely the trajectory of startups is going to evolve
+
+00:01:28.800 --> 00:01:34.300
+significantly if asked for upfront payments that are not tied to later revenue and cost
+
+00:01:34.300 --> 00:01:40.240
+equity, as opposed to a loan against committed revenue in the brighter cases, with interest
+
+00:01:40.240 --> 00:01:47.060
+rates high. Availability of compute low, it is going to be an important aspect of funding
+
+00:01:47.060 --> 00:01:54.040
+research-style pre-PMF companies that require upfront compute with no guarantee of success.
+
+00:01:55.800 --> 00:02:01.800
+And Stephen's take on the top of the day. Skydive is a somewhat dystopian view of the future that
+
+00:02:01.800 --> 00:02:07.120
+seems entirely inevitable now. I have been approximating it with CarPlay clawed without
+
+00:02:07.120 --> 00:02:12.140
+a keyboard, and while I know open AI developers have been aiming at hands-free building for some
+
+00:02:12.140 --> 00:02:18.300
+time with visual feedback, a fully contextualized model of what I as a builder want to do across
+
+00:02:18.300 --> 00:02:25.400
+multiple projects coupled with empowered autonomy is going to be both incredible and again dystopian.
+
+00:02:26.320 --> 00:02:32.940
+And the more autonomy that is not understood the larger the personal and societal negative impacts.
+
+00:02:35.800 --> 00:02:42.060
+First story, Oracle and the money behind its data centers. TechCrunch reported today that
+
+00:02:42.060 --> 00:02:49.960
+Oracle says its AI buildout is fully funded for fiscal 2027-2030. That claim excludes refinancing
+
+00:02:49.960 --> 00:02:56.360
+existing debt. Oracle's backlog of contracted revenue not yet booked, its remaining performance
+
+00:02:56.360 --> 00:03:04.740
+obligations, now stands at $638 billion. That is up $115 billion on a year earlier.
+
+00:03:04.740 --> 00:03:10.300
+It is also below the $689 billion analysts expected.
+
+00:03:11.020 --> 00:03:17.180
+The funding claim leans on roughly $110 billion of cash Oracle expects not to spend up front.
+
+00:03:17.820 --> 00:03:25.220
+That is $40 billion of customer prepayments and $45 billion of hardware that customers supply themselves.
+
+00:03:25.800 --> 00:03:29.420
+The remaining $25 billion is vendor financing.
+
+00:03:29.960 --> 00:03:31.560
+So how well does it hold up?
+
+00:03:31.560 --> 00:03:34.160
+The evidence check calls it overstated.
+
+00:03:34.740 --> 00:04:01.820
+In Oracle's own words, the buildout is fully funded, but that rests on deferrals Oracle expects rather than has. Free cash flow stands at $24.4 billion. TechCrunch's coverage is straight reporting, though it may carry Oracle's framing without much pushback. The strongest case for Oracle is that customers and suppliers are co-funding the buildout while the backlog keeps growing. Our read is more bearish.
+
+00:04:01.820 --> 00:04:07.380
+We think Oracle has moved leverage onto its counterparties, not removed it.
+
+00:04:07.960 --> 00:04:11.320
+Customer hardware and vendor financing are debt by another name.
+
+00:04:11.900 --> 00:04:15.440
+With free cash flow negative, the open question is who holds it.
+
+00:04:15.440 --> 00:04:24.380
+The deciding test is whether the $40 billion in prepayments and $45 billion in hardware arrive on schedule, and from whom.
+
+00:04:24.380 --> 00:04:32.600
+For early-stage companies, startups with large compute commitments may start seeing prepayment or bring-your-own-hardware terms.
+
+00:04:33.360 --> 00:04:40.700
+A useful thing to understand in diligence might be who funds that capacity and how much runway it consumes.
+
+00:04:42.700 --> 00:04:44.160
+Here's Stephen's take.
+
+00:04:44.660 --> 00:04:49.220
+I think it's becoming obvious to more and more people that a lot of money is going to be,
+
+00:04:49.220 --> 00:04:54.380
+and has already been set afire with no hope of recovery in the specific case,
+
+00:04:54.800 --> 00:05:00.500
+while the overall value produced is going to far exceed total spend in a relatively short order.
+
+00:05:01.200 --> 00:05:05.400
+But the negative impact costs and damages are yet to be factored in
+
+00:05:05.400 --> 00:05:07.620
+and are themselves going to be enormous.
+
+00:05:08.580 --> 00:05:13.740
+The good news is that we have discovered a resource-rich comet nearby Earth.
+
+00:05:14.040 --> 00:05:16.700
+The bad news is that it is coming right at us.
+
+00:05:17.040 --> 00:05:19.020
+Time will tell where it ends up.
+
+00:05:19.220 --> 00:05:26.220
+But where it lands will be devastating for sure.
+
+00:05:26.220 --> 00:05:31.440
+The second story also turns on who carries the risk, this time from AI agents rather
+
+00:05:31.440 --> 00:05:33.100
+than data centers.
+
+00:05:33.100 --> 00:05:38.360
+Yesterday, OpenAI published a proposal from Dean Ball on ensuring against losing control
+
+00:05:38.360 --> 00:05:40.840
+of frontier AI agents.
+
+00:05:40.840 --> 00:05:45.700
+The idea is that insurers would use independent assessments to price that risk inside research
+
+00:05:45.700 --> 00:05:46.820
+labs.
+
+00:05:46.820 --> 00:05:52.320
+Coverage would apply to damages from internal deployments where a model evades its developers' control.
+
+00:05:53.060 --> 00:05:57.400
+Keep in mind, this is OpenAI promoting its own governance framework.
+
+00:05:58.220 --> 00:06:03.740
+On the evidence, it is an interesting policy proposal, but the check rates it overstated.
+
+00:06:03.740 --> 00:06:10.820
+The central premise that insurers can actually price loss-of-control risk is asserted rather than tested.
+
+00:06:11.580 --> 00:06:13.000
+Here is what we take from it.
+
+00:06:13.000 --> 00:06:17.240
+We think the clearest winners would be independent evaluation firms.
+
+00:06:17.240 --> 00:06:21.360
+If insurers price agent risk off third-party assessments,
+
+00:06:21.360 --> 00:06:24.500
+assessment becomes a recurring, paid market.
+
+00:06:24.500 --> 00:06:28.180
+But no insurer has quoted a premium yet,
+
+00:06:28.180 --> 00:06:33.020
+and the proposal comes from a frontier lab, not from the insurance industry.
+
+00:06:33.020 --> 00:06:36.380
+For startups, if something like this were adopted,
+
+00:06:36.380 --> 00:06:41.040
+agent evaluation and audit companies would gain insurers as buyers.
+
+00:06:41.040 --> 00:06:47.200
+Companies building agents, on the other hand, could face premiums tied to those third-party assessments.
+
+00:06:48.000 --> 00:06:53.120
+One thing we'd want to see before taking it further is an insurer willing to put a price on it.
+
+00:06:54.960 --> 00:06:56.420
+Here's Stephen's take.
+
+00:06:56.960 --> 00:07:00.420
+Definitely security companies are awash in work due to AI.
+
+00:07:02.060 --> 00:07:05.780
+And many cannot find help and are scrambling to protect themselves somehow.
+
+00:07:05.780 --> 00:07:12.260
+and the next big thing will be many attempts to control not just break-ins but active strategic
+
+00:07:12.260 --> 00:07:22.520
+attacks on everything from money to society hard to see past the impending storm TBH our third
+
+00:07:22.520 --> 00:07:28.520
+story moves from labs to governments and it is a Canadian one Prime Minister Mark Carney is
+
+00:07:28.520 --> 00:07:34.400
+pitching fellow G20 countries on what he calls a technology stability board to work together on AI
+
+00:07:34.400 --> 00:07:39.780
+safety and regulation that comes from reporting by Daniel Munro separately
+
+00:07:39.780 --> 00:07:45.160
+beta kit reports that Canada's AI minister Evan Solomon called for global
+
+00:07:45.160 --> 00:07:51.260
+cooperation on AI safety he named AI misalignment and a enabled cyber tax as
+
+00:07:51.260 --> 00:07:57.320
+his top two concerns he had earlier told the globe and mail the government was
+
+00:07:57.320 --> 00:08:02.460
+considering whether Canada should test AI models before public release as for
+
+00:08:02.460 --> 00:08:09.180
+how solid this is, it is reported, but it is a pitch. There is no independent sense yet of
+
+00:08:09.180 --> 00:08:14.840
+whether such a board is feasible or likely to be adopted. Solomon's call for pre-release
+
+00:08:14.840 --> 00:08:21.860
+evaluations also comes without specific implementation details. Our view is that a
+
+00:08:21.860 --> 00:08:27.600
+board modeled on financial stability bodies would make pre-release evaluations a condition of market
+
+00:08:27.600 --> 00:08:33.340
+access. That would favor vendors that already document their models well. For now, though,
+
+00:08:33.340 --> 00:08:39.960
+it is a pitch with no named backers. For early-stage companies, pre-release evaluation norms
+
+00:08:39.960 --> 00:08:45.540
+would add a fixed compliance cost. That cost would weigh hardest on small model builders
+
+00:08:45.540 --> 00:08:53.080
+while creating demand for evaluation tooling. It echoes the OpenAI story. In both,
+
+00:08:53.080 --> 00:08:56.920
+third-party evaluation starts to look like a market of its own.
+
+00:08:58.760 --> 00:09:00.340
+Here's Stephen's take.
+
+00:09:00.860 --> 00:09:04.400
+We have never been able to find human alignment despite education.
+
+00:09:05.400 --> 00:09:11.100
+And in a world of trillions of agents all wandering around with access and whatnot,
+
+00:09:11.640 --> 00:09:13.200
+the chance of global agent.
+
+00:09:14.720 --> 00:09:19.740
+System or model alignment is nil, the chance of regulation to protect people.
+
+00:09:19.740 --> 00:09:25.360
+Societies, institutions, countries, and civilization is not.
+
+00:09:26.000 --> 00:09:28.940
+Nuclear weapons did not destroy us all for a reason.
+
+00:09:29.500 --> 00:09:33.840
+The time to realize this is similar is yesterday, or at least today.
+
+00:09:34.560 --> 00:09:37.260
+Criminals will be criminals and terrorists terrorists.
+
+00:09:38.380 --> 00:09:41.440
+But we need to protect ourselves from idiocracy,
+
+00:09:41.440 --> 00:09:47.780
+meeting free technical capability as well, since everyone has a nuclear weapon capability now.
+
+00:09:47.780 --> 00:09:52.620
+In a world of anti-science, rhetoric, and anti-truth politics.
+
+00:09:55.320 --> 00:10:00.740
+The last of the main stories is about security and why one agency isn't waiting.
+
+00:10:01.420 --> 00:10:06.520
+The NSA has issued a memo urging an immediate shift to post-quantum cryptography.
+
+00:10:07.180 --> 00:10:10.960
+It cites AI-driven progress in the mathematics of cryptanalysis.
+
+00:10:11.460 --> 00:10:13.540
+How well does that reasoning hold up?
+
+00:10:13.540 --> 00:10:15.280
+The evidence is mixed.
+
+00:10:15.900 --> 00:10:23.400
+Research from Anthropic shows that the proposed algorithm, which it describes as a galactic algorithm, is impractical.
+
+00:10:24.160 --> 00:10:29.360
+A primer from The Verge also makes clear that the government's claims are limited in scope.
+
+00:10:30.000 --> 00:10:37.240
+Our read is that this cuts against our own expectation, which is that security rules arrive only after damage is done.
+
+00:10:37.900 --> 00:10:44.800
+Here the NSA is acting on progress in cryptographic mathematics, and the algorithm it cites is impractical.
+
+00:10:45.280 --> 00:10:47.880
+It is not responding to an actual attack.
+
+00:10:47.880 --> 00:10:51.580
+That opens budget for crypto-migration tooling now.
+
+00:10:52.840 --> 00:11:00.800
+For startups, tools that migrate legacy systems to post-quantum cryptography gain a deadline-driven federal buyer.
+
+00:11:01.400 --> 00:11:09.760
+And companies selling into national security supply chains may start getting questions from customers about where their cryptography lives.
+
+00:11:11.480 --> 00:11:13.240
+Here's Stephen's take.
+
+00:11:13.240 --> 00:11:21.960
+Short-term, the attack surfaces are those that have always existed but with exponentially better attacks available, and that's bad now.
+
+00:11:22.600 --> 00:11:30.520
+Also, the unreleased model capabilities seem dramatic and unexplained, so the only safe path is that of maximum caution.
+
+00:11:33.340 --> 00:11:35.040
+Now two quick hits.
+
+00:11:35.040 --> 00:11:42.920
+Anthropic has agreed to cover interest costs above an 8.6% yield on a $5.25 billion TerraWolf
+
+00:11:42.920 --> 00:11:49.760
+junk bond, a high-risk bond for a data center. Sources called it a first. It matters because
+
+00:11:49.760 --> 00:11:56.460
+it is another AI company absorbing financing risk, the same thread as Oracle. And Reuters reports
+
+00:11:56.460 --> 00:12:03.080
+NVIDIA has halted shipments of China-compliant chips, the L20 and 3RTX Pro models.
+
+00:12:03.080 --> 00:12:08.120
+H3C has also halved its NVIDIA credit guarantee.
+
+00:12:08.940 --> 00:12:10.820
+We've followed this for five days,
+
+00:12:11.100 --> 00:12:15.060
+and it matters for anyone planning around chip supply into China.
+
+00:12:16.660 --> 00:12:19.140
+On OpenAI launches Skydive.
+
+00:12:20.040 --> 00:12:24.960
+Says Mac computer use runs 17 to 26 times faster.
+
+00:12:26.100 --> 00:12:28.460
+Here's Stephen's take, if not today.
+
+00:12:29.860 --> 00:12:32.980
+Then in a few months, we are there in this use case for speed.
+
+00:12:33.080 --> 00:12:38.440
+quality, cost, and availability, but no doubt not in accuracy,
+
+00:12:40.060 --> 00:12:45.000
+safety, shared understanding of work, nor of how to properly manage machine-machine,
+
+00:12:46.660 --> 00:12:52.680
+agent-agent, person-agent, or even future person-person communications in sustainable ways.
+
+00:12:53.000 --> 00:12:58.560
+Already, we are entering a world where email and chat are likely to become non-usable,
+
+00:12:58.800 --> 00:13:01.020
+as they were for human-human interactions.
+
+00:13:01.820 --> 00:13:04.000
+Even voice chats are going to fall to this,
+
+00:13:04.360 --> 00:13:09.120
+so the premium is no doubt going to swing back to in-person human more and more.
+
+00:13:11.320 --> 00:13:13.060
+Stephen's take on the quick hits,
+
+00:13:13.060 --> 00:13:17.640
+the narrowing of availability globally for AI-related capabilities.
+
+00:13:18.860 --> 00:13:21.460
+Services and hardware is only beginning.
+
+00:13:23.200 --> 00:13:25.820
+So, a question worth asking this week,
+
+00:13:26.200 --> 00:13:29.840
+who funds your compute commitments if your provider asks for prepayment,
+
+00:13:29.840 --> 00:13:48.680
+And one to watch. Who is supplying Oracle's $45 billion of customer hardware and $25 billion of vendor financing? And on what terms? Filings or counterparty disclosures naming them would show whether the risk moved to AI labs and chip vendors.
+
+00:13:48.680 --> 00:13:56.680
+That's the briefing. Stay with me. Right after this, Bella takes you through today's deep dive
+
+00:13:56.680 --> 00:14:03.740
+on who grades the robots, evaluation as a robotics moat. You can also read it or listen to it on its
+
+00:14:03.740 --> 00:14:09.360
+own on the AI Briefing webpage, where you'll find the written edition in every past episode.
+
+00:14:09.360 --> 00:14:11.460
+The link is in the show notes.
+
+00:14:19.040 --> 00:14:20.000
+Thanks, Michael.
+
+00:14:20.560 --> 00:14:24.960
+This is the AI Briefing Weekly Deep Dive for Tuesday, December 15,
+
+00:14:25.320 --> 00:14:26.600
+Who Grades the Robots?
+
+00:14:27.160 --> 00:14:29.020
+Evaluation as a robotics moat.
+
+00:14:29.480 --> 00:14:33.460
+I'm Bella, and with me is Michael, whose job this week is to push back.
+
+00:14:33.980 --> 00:14:38.020
+Like the briefing, it is written and read by AI from public sources.
+
+00:14:41.080 --> 00:14:45.980
+Mecca AI, a two-year-old physical AI company based in Toronto and New York,
+
+00:14:45.980 --> 00:14:51.180
+has raised a $126 million series C Lightspeed Venture Partners led it.
+
+00:14:51.920 --> 00:14:54.920
+BetaKit reports a $1.4 billion valuation.
+
+00:14:55.520 --> 00:14:57.000
+About two months after the series,
+
+00:14:57.140 --> 00:15:00.640
+B-MECA sells what it calls a data and deployment layer for robots.
+
+00:15:01.300 --> 00:15:03.480
+It records people doing physical tasks,
+
+00:15:03.960 --> 00:15:07.780
+turns that into training data, and helps clients put robots to work.
+
+00:15:09.060 --> 00:15:11.900
+Alongside the round, MECA acquired TASO Labs.
+
+00:15:12.500 --> 00:15:15.180
+TASO was a one-founder company that builds environments
+
+00:15:15.180 --> 00:15:16.780
+for testing AI agents.
+
+00:15:17.340 --> 00:15:18.800
+That founder, Matton Halevy,
+
+00:15:19.100 --> 00:15:21.240
+will now lead Mecca's evaluations team.
+
+00:15:21.660 --> 00:15:23.620
+That is the part worth slowing down for.
+
+00:15:24.100 --> 00:15:26.380
+A company that already supplies the training data
+
+00:15:26.380 --> 00:15:29.300
+and runs the deployment is now building the tests too.
+
+00:15:29.820 --> 00:15:31.920
+So today's question is simple to state.
+
+00:15:32.480 --> 00:15:35.080
+When the same company trains the robot and grades it,
+
+00:15:35.240 --> 00:15:36.560
+should a buyer believe the grade?
+
+00:15:38.400 --> 00:15:40.820
+An evaluation is a repeatable test.
+
+00:15:41.260 --> 00:15:43.640
+You fix a task, run the system many times,
+
+00:15:43.680 --> 00:15:45.160
+and count how often it succeeds.
+
+00:15:45.740 --> 00:15:47.360
+For a language model, this is cheap.
+
+00:15:47.940 --> 00:15:50.660
+Thousands of questions run in minutes and anyone can rerun them.
+
+00:15:51.100 --> 00:15:52.060
+Robotics is different.
+
+00:15:52.700 --> 00:15:55.740
+Every trial happens in the physical world, so it takes real time,
+
+00:15:56.080 --> 00:15:58.540
+real hardware, and often a person to reset the scene.
+
+00:15:59.140 --> 00:16:01.180
+Results also depend heavily on setup.
+
+00:16:01.800 --> 00:16:04.680
+The lighting, the table height, the exact objects,
+
+00:16:04.800 --> 00:16:06.680
+and the camera angle all move the number.
+
+00:16:07.700 --> 00:16:09.120
+Here is a worked example.
+
+00:16:09.740 --> 00:16:14.100
+Say a vendor reports that its robot folds towels successfully nine times out of ten.
+
+00:16:14.720 --> 00:16:15.940
+Fair enough, but which towels?
+
+00:16:16.580 --> 00:16:18.440
+Folded where and who picked the ten trials?
+
+00:16:19.020 --> 00:16:21.460
+Now put the same robot in a hotel laundry room.
+
+00:16:21.920 --> 00:16:26.280
+The towels are heavier, the bins are in different places, and the light comes from a window.
+
+00:16:26.860 --> 00:16:31.160
+The real rate might be much lower, and nothing in the original test would have warned you.
+
+00:16:31.660 --> 00:16:33.860
+A driving school makes a useful comparison.
+
+00:16:35.180 --> 00:16:40.060
+Imagine a school that teaches you, picks the route for your road test, and then issues the license.
+
+00:16:40.600 --> 00:16:41.960
+It might be completely honest.
+
+00:16:41.960 --> 00:16:45.240
+It also knows exactly which roads its students handle well.
+
+00:16:45.780 --> 00:16:49.060
+Nobody needs to cheat for the test to drift toward what the school is good at.
+
+00:16:49.520 --> 00:16:50.920
+That drift is the core problem.
+
+00:16:51.520 --> 00:16:54.240
+Whoever designs the test decides what counts as success.
+
+00:16:54.920 --> 00:16:57.580
+Over time, buyers learn to trust that definition.
+
+00:16:58.200 --> 00:16:59.980
+If the definition comes from the platform,
+
+00:17:00.200 --> 00:17:02.800
+the platform shapes what buyers think good looks like.
+
+00:17:03.580 --> 00:17:06.660
+The new evaluations lead knows this problem well.
+
+00:17:07.360 --> 00:17:10.940
+BetaKit notes he was at Nur Ips presenting a paper on AI agents
+
+00:17:10.940 --> 00:17:12.300
+that game reward systems.
+
+00:17:12.980 --> 00:17:15.100
+That is the same failure in another form.
+
+00:17:15.700 --> 00:17:17.400
+When you optimize hard against a measure,
+
+00:17:17.800 --> 00:17:20.000
+the system learns the measure instead of the skill.
+
+00:17:20.640 --> 00:17:22.180
+So, according to BetaKit,
+
+00:17:22.600 --> 00:17:25.020
+Hale-V will lead Mecca's evaluations team
+
+00:17:25.020 --> 00:17:26.960
+with the job of fixing gaps
+
+00:17:26.960 --> 00:17:29.400
+in what its robotic AI systems can do.
+
+00:17:30.260 --> 00:17:33.440
+It also means the company most able to spot gaming
+
+00:17:33.440 --> 00:17:36.300
+is the one with the strongest commercial reason
+
+00:17:36.300 --> 00:17:37.100
+to score well.
+
+00:17:37.100 --> 00:17:43.760
+let's separate what we know from what we're told bella how much of this is solid
+
+00:17:43.760 --> 00:17:51.660
+the financing is solid beta kit reports it as all equity and all primary which means new money
+
+00:17:51.660 --> 00:17:57.640
+into the company and no early holders cashing out two outlets beta kit and the ai insider
+
+00:17:57.640 --> 00:18:05.420
+report the 126 million dollar series c and the 1.4 billion dollar valuation they disagree a little
+
+00:18:05.420 --> 00:18:09.140
+on the full investor list, though, so we'd hold the details loosely.
+
+00:18:09.840 --> 00:18:11.820
+The acquisition is confirmed by Mecca.
+
+00:18:13.220 --> 00:18:17.420
+BetaKit says Mecca already uses the TASO product for model development,
+
+00:18:17.960 --> 00:18:19.460
+benchmarks, and deployments.
+
+00:18:21.100 --> 00:18:22.220
+And the revenue.
+
+00:18:22.720 --> 00:18:27.200
+A run rate over $100 million at two years old is a big claim.
+
+00:18:29.040 --> 00:18:30.440
+It's self-reported.
+
+00:18:30.940 --> 00:18:33.600
+Mecca says it passed a $100 million run rate
+
+00:18:33.600 --> 00:18:36.900
+and expects $300 million by the end of this year.
+
+00:18:37.520 --> 00:18:44.660
+The AI Insider says Mecca reported passing a $100 million annualized revenue run rate in June 2026,
+
+00:18:45.100 --> 00:18:48.140
+a run rate figure rather than reported annual revenue.
+
+00:18:48.880 --> 00:18:50.440
+No customer names were given.
+
+00:18:51.060 --> 00:18:53.820
+As for evaluation, there's nothing to check yet.
+
+00:18:55.140 --> 00:18:58.200
+Mecca hasn't published any benchmark results or methods,
+
+00:18:58.200 --> 00:19:02.940
+and one report lists evaluating robotic systems as a planned service.
+
+00:19:03.600 --> 00:19:06.500
+There's another gap, isn't there?
+
+00:19:06.920 --> 00:19:08.720
+Tasso tested software agents.
+
+00:19:09.200 --> 00:19:10.560
+Robots are a different thing.
+
+00:19:12.420 --> 00:19:14.680
+Yes, and that may be the weakest link.
+
+00:19:15.240 --> 00:19:19.600
+Moving a test harness from software to physical tasks is a real engineering jump,
+
+00:19:19.980 --> 00:19:21.960
+and nothing published shows it has been made.
+
+00:19:22.640 --> 00:19:25.380
+Outside Mecca, independent efforts do exist.
+
+00:19:26.040 --> 00:19:30.720
+Robo Arena, a distributed, crowdsourced evaluation approach described on Archive,
+
+00:19:30.720 --> 00:19:34.720
+ran more than 600 pairwise real robot evaluation episodes
+
+00:19:34.720 --> 00:19:36.700
+across seven generalist policies.
+
+00:19:37.480 --> 00:19:39.480
+Evaluators chose their own tasks
+
+00:19:39.480 --> 00:19:41.560
+and compared pairs of policies blind.
+
+00:19:42.360 --> 00:19:45.900
+The authors argue that fixed, centralized benchmarks
+
+00:19:45.900 --> 00:19:49.100
+do not readily scale to generalist robots.
+
+00:19:49.880 --> 00:19:52.800
+NIST has also proposed a baseline benchmark for humanoids.
+
+00:19:53.360 --> 00:19:55.000
+It notes that NIST designed the tests
+
+00:19:55.000 --> 00:19:57.860
+for the DARPA Robotics Challenge in 2013-2014
+
+00:19:57.860 --> 00:20:00.560
+and helped DARPA run them during the competitions.
+
+00:20:01.360 --> 00:20:03.300
+That proposal is still being designed.
+
+00:20:03.900 --> 00:20:08.260
+What we couldn't find was evidence that buyers actually use any of these benchmarks when they
+
+00:20:08.260 --> 00:20:08.580
+purchase.
+
+00:20:09.680 --> 00:20:12.580
+That gap is the opening mecca is moving into.
+
+00:20:14.620 --> 00:20:18.280
+Readers of AI progress disagree a lot about where this goes.
+
+00:20:18.800 --> 00:20:20.100
+How do the readings split here?
+
+00:20:21.800 --> 00:20:27.200
+The AGI forward reading treats evaluation as the engine of progress rather than a report card.
+
+00:20:27.200 --> 00:20:33.640
+If tests tell you exactly where a model fails, you collect data aimed at those failures and improve faster.
+
+00:20:34.400 --> 00:20:39.620
+On that view, owning data collection, deployment, and evaluation together is a compounding loop.
+
+00:20:40.220 --> 00:20:41.260
+Helvey's line fits.
+
+00:20:41.820 --> 00:20:49.100
+He calls capabilities jagged, strong at some tasks and failing at trivial ones, and evaluation is how you find the jags.
+
+00:20:50.720 --> 00:20:55.440
+And the realist would say we've seen this film already, with language models.
+
+00:20:57.200 --> 00:21:03.620
+Right, a 2025 paper called The Leaderboard Illusion looked at the most popular public chatbot leaderboard.
+
+00:21:04.180 --> 00:21:12.820
+It looked at private testing on chatbot arena and found, at the extreme, 27 private variants tested by Meta in the lead up to the Llama 4 release.
+
+00:21:13.400 --> 00:21:18.280
+The authors warn of overfitting to arena-specific dynamics rather than general model quality.
+
+00:21:19.000 --> 00:21:20.760
+That was an arena trying to be neutral.
+
+00:21:21.360 --> 00:21:24.920
+A greater owned by a platform starts out with that conflict built in.
+
+00:21:24.920 --> 00:21:28.160
+The market reading points both ways.
+
+00:21:28.780 --> 00:21:33.340
+Buyers without robotics teams may simply want one vendor to own the whole outcome,
+
+00:21:33.780 --> 00:21:34.600
+grading included.
+
+00:21:35.300 --> 00:21:38.100
+The policy reading says standard methods from NIST,
+
+00:21:38.440 --> 00:21:42.120
+and the standards bodies could eventually make vendor scorecards secondary.
+
+00:21:42.940 --> 00:21:45.340
+That only happens if someone pays to run them.
+
+00:21:47.140 --> 00:21:48.640
+Here's Stephen's take.
+
+00:21:48.880 --> 00:21:52.740
+Let's review the training of models to support robots in practice
+
+00:21:52.740 --> 00:21:55.960
+and review companies like Peripheral Labs, Toronto.
+
+00:21:57.380 --> 00:22:01.140
+Physical, AI and other data tooling and data provider
+
+00:22:01.140 --> 00:22:03.120
+with an eye to what's real and when.
+
+00:22:04.580 --> 00:22:08.100
+And how, what data is needed to accomplish what outcomes
+
+00:22:08.100 --> 00:22:09.960
+or is speculated to do so.
+
+00:22:11.760 --> 00:22:14.820
+That's the deep dive and today's AI briefing.
+
+00:22:15.560 --> 00:22:17.560
+Every source is linked in the show notes
+
+00:22:17.560 --> 00:22:20.760
+and the AI briefing webpage has the written edition,
+
+00:22:20.760 --> 00:22:23.600
+this deep dive and every past episode.
+
+00:22:24.280 --> 00:22:25.980
+The Daily Briefing is back tomorrow.
